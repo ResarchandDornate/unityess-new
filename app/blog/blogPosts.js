@@ -4,6 +4,126 @@
 // picks up new slugs automatically on the next build.
 const blogPosts = [
   {
+    slug: "unityess-battery-energy-storage-solution-india-exhibitions",
+    title: "Made in India UnityESS Battery Storage System Featured at Major Energy Exhibitions",
+    metaTitle: "UnityESS BESS Expands Reach Across India's Energy Expos",
+    metaDescription:
+      "UnityESS, a Made in India Battery Energy Storage Solution by Ornate Solar, builds visibility at major Renewable Energy expos in India.",
+    keyword: "UnityESS Battery Energy Storage Solution",
+    category: "Company News",
+    date: "2026-11-30",
+    dateLabel: "November 30, 2026",
+    readTime: "4 min read",
+    coverImage: "/assets/img/unityess-container-and-cabinet-systems-on-site.webp",
+    coverAlt: "Made in India UnityESS Battery Energy Storage System featured at major renewable energy exhibitions",
+    sidebarAds: [
+      {
+        src: "/blogs/aura%20blog.jpeg",
+        alt: "Unity Aura — air cooled, commercial & industrial, 100 kWh to 260 kWh",
+        href: "/aura",
+      },
+      {
+        src: "/blogs/aqua%20blog.jpeg",
+        alt: "Unity Aqua — liquid cooled, open access & industrial, 261 kWh to 3000 kWh",
+        href: "/aqua",
+      },
+      {
+        src: "/blogs/ultima%20bolg.jpeg",
+        alt: "Unity Ultima — containerised, utility scale, 3.34 MWh to 5.016 MWh",
+        href: "/ultima",
+      },
+    ],
+    excerpt:
+      "UnityESS made its debut at REI 2025 and has since expanded its presence across India's premier renewable energy and energy storage exhibitions, demonstrating indigenous BESS capabilities.",
+    ctaText: "Connect with our engineering team for your energy storage project.",
+    ctaLabel: "Talk to Our BESS Experts",
+    ctaHref: "/contact",
+    body: [
+      {
+        type: "p",
+        html: 'UnityESS made its official debut at REI 2025 and has since been showcased at other major renewable energy and energy storage exhibitions across India. Manufactured in India through a collaboration between <a href="https://ornatesolar.com/" target="_blank" rel="noopener noreferrer">Ornate Solar</a> and Inverted Energy, UnityESS represents a commitment to strengthening India\'s domestic <a href="/">battery energy storage</a> manufacturing capabilities. Learn more about our manufacturing footprint and joint venture background on our <a href="/about">About Us page</a>.',
+      },
+      {
+        type: "h2",
+        text: "UnityESS Across India's Leading Energy Exhibitions",
+      },
+      {
+        type: "p",
+        html: 'Over the past year, UnityESS has been showcased at leading industry platforms, connecting with solar developers, EPC professionals, businesses and energy storage stakeholders across different regions of India.',
+      },
+      {
+        type: "p",
+        html: 'The journey included its official launch at Renewable Energy India (REI) 2025, followed by appearances at Bharat Renewable Expo in Jaipur, RenewX Chennai, Uttar Pradesh Energy Expo in Lucknow, India Energy Storage Week in New Delhi, and REI 2026 in Greater Noida. Throughout these events, industry leaders explored how our modular BESS architecture provides scalable power continuity and peak management.',
+      },
+      {
+        type: "h2",
+        text: "Exhibition Journey at a Glance",
+      },
+      {
+        type: "table",
+        headers: ["Exhibition", "Location", "Dates", "Key Milestone"],
+        rows: [
+          [
+            "REI 2025",
+            "Greater Noida",
+            "30 Oct – 1 Nov 2025",
+            'Official launch of UnityESS and debut of the <a href="/aura">Aura</a> cabinet storage system',
+          ],
+          [
+            "Bharat Renewable Expo 2026",
+            "Jaipur",
+            "16–18 Jan 2026",
+            'Showcased the complete <a href="/products">UnityESS product range</a> (<a href="/aura">Aura</a>, <a href="/aqua">Aqua</a>, <a href="/ultima">Ultima</a>)',
+          ],
+          [
+            "RenewX Chennai 2026",
+            "Chennai",
+            "27–29 Apr 2026",
+            'Engaged with South India\'s renewable energy industry and commercial consumers',
+          ],
+          [
+            "Uttar Pradesh Energy Expo 2026",
+            "Lucknow",
+            "7–9 May 2026",
+            'Expanded regional market visibility for <a href="/applications/industrial">industrial BESS applications</a>',
+          ],
+          [
+            "India Energy Storage Week 2026",
+            "New Delhi",
+            "8–10 Jul 2026",
+            'Connected with the national energy storage ecosystem and grid planners',
+          ],
+          [
+            "REI 2026",
+            "Greater Noida",
+            "22–24 Oct 2026",
+            'Returned to the exhibition where UnityESS debuted with multi-site deployment milestones',
+          ],
+        ],
+      },
+      {
+        type: "p",
+        html: 'Across these exhibitions, our engineering and commercial teams engaged with visitors, renewable energy developers, EPC companies and potential customers interested in battery storage technologies. Discussions focused on product technology, <a href="/applications/industrial">commercial and industrial applications</a>, system capabilities and the growing role of <a href="/">battery energy storage systems</a> in <a href="/blog/why-bess-is-no-longer-optional-for-india">India\'s clean energy transition</a>.',
+      },
+      {
+        type: "p",
+        html: 'These interactions provided invaluable opportunities to understand real-world site requirements, build lasting industry relationships, and showcase the capabilities of an indigenously developed, intelligent energy storage solution managed by the <a href="/how-it-works">Unity EMS platform</a>.',
+      },
+      {
+        type: "h2",
+        text: "Driving India's Clean Energy Future",
+      },
+      {
+        type: "p",
+        html: 'From its debut at REI 2025 to its return in October 2026, UnityESS has continued to build industry visibility and connect with stakeholders shaping India\'s clean energy future. With operational installations across Rajasthan, Maharashtra, and Tamil Nadu, UnityESS continues to substantiate its ethos: <em>Proven Before Promised</em>.',
+      },
+      {
+        type: "p",
+        html: 'To explore how UnityESS can support your site with dependable energy storage, explore our <a href="/products">product range</a>, review our <a href="/projects">commissioned project deployments</a>, or <a href="/contact">reach out to our engineering team</a>.',
+      },
+    ],
+  },
+  {
     slug: "unityess-aura-commercial-industrial-battery-storage",
     title: "UnityESS Aura: A Commercial and Industrial Battery Storage System for Business Continuity",
     metaTitle: "UnityESS Aura: Commercial and Industrial Battery Storage System",
