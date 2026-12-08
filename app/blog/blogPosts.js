@@ -23,6 +23,8 @@ const blogPosts = [
     readTime: "7 min read",
     coverImage: "/assets/img/unityess-bess-substation-at-a-desert-solar-site.webp",
     coverAlt: "UnityESS battery energy storage substation at a desert solar site in Rajasthan",
+    bannerImage: "/blogs/rajasthan-battery-energy-storage-policy-banner.webp",
+    bannerAlt: "Rajasthan's Battery Storage Push: Policy, Incentives and What It Means for BESS Buyers — UnityESS blog banner",
     sidebarAds: [
       {
         src: "/blogs/aura%20blog.jpeg",
@@ -244,6 +246,8 @@ const blogPosts = [
     readTime: "7 min read",
     coverImage: "/assets/img/unity-equinox-hybrid-solar-grid-and-storage-platform.webp",
     coverAlt: "UnityESS hybrid solar, grid and battery energy storage architecture",
+    bannerImage: "/blogs/how-does-a-bess-work-banner.webp",
+    bannerAlt: "How Does a BESS Work? Charging, Discharging and the Technology Inside — UnityESS blog banner",
     sidebarAds: [
       {
         src: "/blogs/aura%20blog.jpeg",
@@ -508,6 +512,8 @@ const blogPosts = [
     readTime: "6 min read",
     coverImage: "/assets/img/unityess-cabinets-on-site.webp",
     coverAlt: "UnityESS battery energy storage system cabinets installed on site",
+    bannerImage: "/blogs/what-is-a-bess-banner.webp",
+    bannerAlt: "What Is a Battery Energy Storage System (BESS)? A Complete Guide for Beginners — UnityESS blog banner",
     sidebarAds: [
       {
         src: "/blogs/aura%20blog.jpeg",
