@@ -4,6 +4,689 @@
 // picks up new slugs automatically on the next build.
 const blogPosts = [
   {
+    slug: "rajasthan-battery-energy-storage-policy",
+    title: "Rajasthan's Battery Storage Push: Policy, Incentives and What It Means for BESS Buyers",
+    metaTitle: "Rajasthan Battery Energy Storage Policy 2026: Rules and Incentives",
+    metaDescription:
+      "Rajasthan's battery energy storage policy is in force: RERC BESS Regulations 2026, an open-access storage mandate, RIPS 2024 incentives and record-low tariffs.",
+    keyword: "Rajasthan battery energy storage policy",
+    secondaryKeywords: [
+      "RERC BESS regulations 2026",
+      "Rajasthan battery storage tender",
+      "Rajasthan battery storage tariff",
+      "green energy open access Rajasthan",
+      "RIPS 2024 BESS exemption",
+    ],
+    category: "Industry Insights",
+    date: "2026-11-27",
+    dateLabel: "November 27, 2026",
+    readTime: "7 min read",
+    coverImage: "/assets/img/unityess-bess-substation-at-a-desert-solar-site.webp",
+    coverAlt: "UnityESS battery energy storage substation at a desert solar site in Rajasthan",
+    sidebarAds: [
+      {
+        src: "/blogs/aura%20blog.jpeg",
+        alt: "Unity Aura — air cooled, commercial & industrial, 100 kWh to 225 kWh",
+        href: "/aura",
+      },
+      {
+        src: "/blogs/aqua%20blog.jpeg",
+        alt: "Unity Aqua — liquid cooled, open access & industrial, 261 kWh to 3000 kWh",
+        href: "/aqua",
+      },
+      {
+        src: "/blogs/ultima%20bolg.jpeg",
+        alt: "Unity Ultima — containerised, utility scale, 3.0 MWh to 6.6 MWh",
+        href: "/ultima",
+      },
+    ],
+    excerpt:
+      "Rajasthan's battery energy storage policy is in force: RERC BESS Regulations 2026, mandatory open-access storage above 5 MW, RIPS 2024 incentives and record-low standalone tariffs.",
+    ctaText: "Planning a commercial, open-access or utility-scale BESS project in Rajasthan?",
+    ctaLabel: "Talk to Our BESS Experts",
+    ctaHref: "/contact",
+    faqs: [
+      {
+        q: "Is Rajasthan's BESS policy still in draft, or already in force?",
+        a: "It is in force. RERC published a draft in 2025, finalised the regulations by order in March 2026, and notified them in the Rajasthan Official Gazette on May 13, 2026, the step that legally brought them into effect.",
+      },
+      {
+        q: "Is battery storage mandatory in Rajasthan?",
+        a: "Yes, for larger open-access projects. Rajasthan's Green Energy Open Access rules mandate BESS for renewable open-access projects above 5 MW (at least 5% of capacity, two-hour duration) and for captive open-access plants exceeding their contract demand.",
+      },
+      {
+        q: "What incentives does Rajasthan offer for BESS projects?",
+        a: "Under RIPS 2024, standalone BESS gets a 100% exemption from transmission and wheeling charges for seven years on power supplied during peak or non-solar hours, plus a 100% electricity duty exemption for seven years. Renewable projects with attached storage get a 75% transmission and wheeling exemption, scaling to 100% at 30% storage under the GEOA rules.",
+      },
+      {
+        q: "What is the BESS tariff in Rajasthan?",
+        a: "The approved standalone storage tariff for the 500 MW/1,000 MWh tender (June 2025) was Rs 2.21-2.24 lakh per MW per month, the lowest in India at the time. A 1,000 MW/2,000 MWh project approved in January 2026 set a new record low; the exact figure is in RERC's tariff adoption order.",
+      },
+      {
+        q: "How much renewable energy has Rajasthan curtailed due to grid limits?",
+        a: "The state curtailed 11.5 GW of renewable energy since January 2026, with March alone accounting for 8.3 GW, according to state load despatch data reported by Mercom India. Curtailment is a key driver behind the state's storage push.",
+      },
+    ],
+    body: [
+      { type: "h2", text: "Quick answer" },
+      {
+        type: "p",
+        html: 'Rajasthan\'s battery energy storage policy is in force, not in draft. The RERC (Battery Energy Storage Systems) Regulations, 2026 were notified in the Official Gazette on May 13, 2026, and the state\'s Green Energy Open Access rules make <a href="/blog/what-is-a-battery-energy-storage-system-bess">BESS</a> mandatory for renewable open-access projects above 5 MW. On top of the mandate, RIPS 2024 offers up to 100% exemption on transmission and wheeling charges for standalone BESS, and Rajasthan has approved some of India\'s lowest standalone storage tariffs. For a business evaluating <a href="/products">BESS in Rajasthan</a>, the framework is mature enough to plan around, not wait on.',
+      },
+      { type: "h2", text: "What Do the RERC BESS Regulations 2026 Cover?" },
+      {
+        type: "p",
+        text: "The RERC (Battery Energy Storage Systems) Regulations, 2026 went through a full public process before taking effect: a 2025 draft open for comments, consultations with 11 stakeholders including state utilities and industrial consumers, a final order in March 2026, and publication in the Rajasthan Official Gazette on May 13, 2026 under Notification No. RERC/Secy/Reg/164, the step that brings a regulation into legal force in India. (Source: Simpliance) The regulations are active and enforceable today.",
+      },
+      {
+        type: "p",
+        html: 'They set out how <a href="/blog/what-is-a-battery-energy-storage-system-bess">battery storage</a> is planned, deployed, owned and operated across Rajasthan\'s power value chain, covering generation, transmission and distribution. The framework is scoped to BESS alone for now; the regulator declined to include pumped hydro, which is governed by separate tariff regulations. Other provisions worth knowing:',
+      },
+      {
+        type: "ul",
+        items: [
+          "A minimum project size of 1 MW with a two-hour energy rating.",
+          "A 30-day timeline for the State Load Despatch Centre to process BESS registration, with a grievance mechanism for delays.",
+          'Multiple revenue streams allowed: a project can combine energy arbitrage with grid services such as <a href="/applications/utility-grid">frequency regulation</a>.',
+          "Environmental and safety provisions aligned with India's Battery Waste Management Rules, 2022.",
+        ],
+      },
+      {
+        type: "p",
+        text: "The regulations align with the Central Electricity Authority's definition of BESS, so developers and buyers work from one consistent technical reference.",
+      },
+      { type: "h2", text: "Is Battery Storage Mandatory in Rajasthan?" },
+      {
+        type: "p",
+        text: "Yes, for larger open-access projects. Rajasthan adopted the central Green Energy Open Access Rules through its own GEOA rules in May 2025, and according to JMK Research, Rajasthan's rules are the first in India to mandate battery storage as a required component of open-access renewable projects.",
+      },
+      {
+        type: "p",
+        text: "The mandate applies to green open-access plants above 5 MW: developers must install BESS equal to at least 5% of plant capacity, with a minimum storage duration of two hours. It also applies to captive open-access plants that exceed the consumer's contract demand.",
+      },
+      {
+        type: "p",
+        text: "The same rules carry a scaled exemption on transmission and wheeling charges: 75% for projects installing BESS at 5% of capacity, rising to 100% when BESS reaches 30%. This exemption applies to the first 2,000 MW of BESS, or to projects set up by 2030, whichever comes first.",
+      },
+      {
+        type: "p",
+        html: 'For an <a href="/applications/industrial">industrial or commercial consumer</a> sourcing power through green energy open access in Rajasthan at that scale, a <a href="/aqua">BESS built for open-access duty</a> is now part of how the project must be structured.',
+      },
+      { type: "h2", text: "What Incentives Does Rajasthan Offer for BESS?" },
+      {
+        type: "p",
+        text: "Rajasthan backs the mandate with financial incentives, delivered mainly through the Rajasthan Investment Promotion Scheme (RIPS) 2024:",
+      },
+      {
+        type: "ul",
+        items: [
+          "Transmission and wheeling charges: 100% exemption for standalone BESS, on power supplied during peak or non-solar hours, for seven years. Projects integrating BESS with renewable energy get a 75% exemption under RIPS, with the GEOA rules scaling this to 100% at 30% attached storage.",
+          "Electricity duty: 100% exemption for seven years on qualifying renewable and storage investments.",
+          "State tax reimbursement: 75% of net SGST paid, reimbursed for seven years for eligible renewable energy enterprises. (Source: RIPS 2024)",
+          'Viability gap funding: the 1,000 MW/2,000 MWh standalone tender floated in June 2025 carried VGF of about Rs 18 lakh per MWh, funded from the Power System Development Fund under the Ministry of Power\'s <a href="https://ornatesolar.com/blog/bess-viability-gap-funding-india-2026-14500-crore-scheme-explained" title="BESS VGF scheme India 2026 explained" target="_blank" rel="noopener noreferrer">VGF scheme</a>.',
+        ],
+      },
+      {
+        type: "p",
+        text: "Together these make Rajasthan one of the more financially attractive states in India to deploy BESS in, on top of whatever a project separately qualifies for under central schemes.",
+      },
+      { type: "h2", text: "Rajasthan Battery Storage Tenders and Tariffs" },
+      {
+        type: "p",
+        text: "Rajasthan's storage push is backed by real procurement activity:",
+      },
+      {
+        type: "ul",
+        items: [
+          "June 2025: RERC approved tariffs for a 500 MW/1,000 MWh standalone BESS tender at Rs 2.21-2.24 lakh per MW per month, the lowest standalone storage tariff in India at that time.",
+          "January 2026: RERC adopted tariffs for a 1,000 MW/2,000 MWh standalone project after competitive bidding that drew 50 bidders, at a new record-low tariff, with VGF support.",
+          "March 2026: RERC approved tariffs for a further 500 MW/2,000 MWh of standalone storage.",
+        ],
+      },
+      {
+        type: "p",
+        text: "The state has also set firm commissioning deadlines: an aggregate 6,000 MWh of battery storage is to be completed by November 2027, with individual project deadlines running from December 2026 onward.",
+      },
+      {
+        type: "p",
+        text: "That pace matters to a buyer because it signals a tariff environment and a regulatory process already tested at scale, not a framework still finding its footing.",
+      },
+      { type: "h2", text: "Why Is Rajasthan Moving So Fast on Storage?" },
+      {
+        type: "p",
+        html: 'Rajasthan\'s curtailment numbers explain the urgency. The state <a href="/blog/why-bess-is-no-longer-optional-for-india">curtailed 11.5 GW of renewable energy</a> since January 2026, with March alone accounting for 8.3 GW, according to state load despatch data reported by Mercom India. That is renewable generation the grid could not absorb, a direct financial loss that storage is built to capture instead, and developers have sought government intervention as curtailment ranged from 30% to 80% at some substations.',
+      },
+      {
+        type: "p",
+        html: 'The economics point the same way. A 2026 assessment, the Sunrise State report by Climate Risk Horizons, estimates Rajasthan could save about Rs 5,500 crore a year by meeting new demand with <a href="/applications/solar-hybrid">solar-plus-storage</a> instead of building new coal capacity.',
+      },
+      { type: "h2", text: "Frequently Asked Questions" },
+      { type: "h3", text: "1. Is Rajasthan's BESS policy still in draft, or already in force?" },
+      {
+        type: "p",
+        text: "It is in force. RERC published a draft in 2025, finalised the regulations by order in March 2026, and notified them in the Rajasthan Official Gazette on May 13, 2026, the step that legally brought them into effect.",
+      },
+      { type: "h3", text: "2. Is battery storage mandatory in Rajasthan?" },
+      {
+        type: "p",
+        text: "Yes, for larger open-access projects. Rajasthan's Green Energy Open Access rules mandate BESS for renewable open-access projects above 5 MW (at least 5% of capacity, two-hour duration) and for captive open-access plants exceeding their contract demand.",
+      },
+      { type: "h3", text: "3. What incentives does Rajasthan offer for BESS projects?" },
+      {
+        type: "p",
+        text: "Under RIPS 2024, standalone BESS gets a 100% exemption from transmission and wheeling charges for seven years on power supplied during peak or non-solar hours, plus a 100% electricity duty exemption for seven years. Renewable projects with attached storage get a 75% transmission and wheeling exemption, scaling to 100% at 30% storage under the GEOA rules.",
+      },
+      { type: "h3", text: "4. What is the BESS tariff in Rajasthan?" },
+      {
+        type: "p",
+        text: "The approved standalone storage tariff for the 500 MW/1,000 MWh tender (June 2025) was Rs 2.21-2.24 lakh per MW per month, the lowest in India at the time. A 1,000 MW/2,000 MWh project approved in January 2026 set a new record low; the exact figure is in RERC's tariff adoption order.",
+      },
+      { type: "h3", text: "5. How much renewable energy has Rajasthan curtailed due to grid limits?" },
+      {
+        type: "p",
+        text: "The state curtailed 11.5 GW of renewable energy since January 2026, with March alone accounting for 8.3 GW, according to state load despatch data reported by Mercom India. Curtailment is a key driver behind the state's storage push.",
+      },
+      { type: "h2", text: "Energy, when you need it" },
+      {
+        type: "p",
+        html: 'UnityESS builds battery storage in <a href="/about">Ghiloth, Rajasthan</a>, from the <a href="/aura" title="UnityESS Aura battery storage, 100-225 kWh">Aura cabinet</a> for commercial sites to the <a href="/ultima" title="UnityESS Ultima utility-scale BESS, 3-6.6 MWh">Ultima container</a> for utility scale. Proven before promised. Always with you. Explore the <a href="/products">UnityESS product range</a>, review our <a href="/projects">Rajasthan deployments in Phalodi and Bikaner</a>, or <a href="/contact">talk to our team</a> about storage for your Rajasthan project.',
+      },
+      { type: "h2", text: "Related reading" },
+      {
+        type: "ul",
+        items: [
+          '<a href="https://ornatesolar.com/blog/bess-viability-gap-funding-india-2026-14500-crore-scheme-explained" title="BESS VGF scheme India 2026 explained" target="_blank" rel="noopener noreferrer">BESS Viability Gap Funding: India\'s Rs 14,500 crore scheme explained</a>',
+          '<a href="/blog/why-bess-is-no-longer-optional-for-india">Why BESS is no longer optional for India\'s renewable growth (Rajasthan curtailment analysis)</a>',
+          '<a href="/blog/what-is-a-battery-energy-storage-system-bess">What Is a Battery Energy Storage System (BESS)? A Complete Guide for Beginners</a>',
+          '<a href="/blog/how-does-a-bess-work">How Does a BESS Work? Charging, Discharging and the Technology Inside</a>',
+        ],
+      },
+      { type: "h2", text: "Explore UnityESS Battery Storage Solutions for Rajasthan" },
+      {
+        type: "p",
+        text: "As Rajasthan expands its battery storage infrastructure, businesses and project developers can explore integrated BESS solutions from UnityESS:",
+      },
+      {
+        type: "ul",
+        items: [
+          '<a href="/aura" title="UnityESS Aura battery storage, 100-225 kWh">UnityESS Aura (100–225 kWh)</a>: Commercial battery storage for buildings, hotels, <a href="/applications/data-centres">data centres</a> and <a href="/blog/battery-storage-for-ev-charging-in-india">EV charging stations</a>.',
+          '<a href="/aqua" title="UnityESS Aqua battery storage, 250 kWh to 2.5 MWh">UnityESS Aqua (261–3,000 kWh)</a>: Commercial and industrial energy storage designed for <a href="/applications/solar-hybrid">renewable energy integration</a> and open-access applications.',
+          '<a href="/ultima" title="UnityESS Ultima utility-scale BESS, 3-6.6 MWh">UnityESS Ultima (3.0–6.25 MWh current SKU; up to 6.6 MWh in the 4-hour configuration)</a>: Containerised battery storage for <a href="/applications/utility-grid">utility-scale solar, hybrid projects and grid applications</a>.',
+        ],
+      },
+      {
+        type: "p",
+        text: "Whether you are planning commercial battery storage, industrial energy storage or a utility-scale BESS project in Rajasthan, UnityESS offers solutions across different capacities and applications.",
+      },
+      {
+        type: "p",
+        html: 'Explore the complete <a href="/products">UnityESS Battery Energy Storage System range</a> or <a href="/contact">contact our team</a> to discuss your project\'s energy storage requirements.',
+      },
+    ],
+  },
+  {
+    slug: "how-does-a-bess-work",
+    title: "How Does a BESS Work? Charging, Discharging and the Technology Inside",
+    metaTitle: "How Does a BESS Work? Charging, Discharging and Cycle Life",
+    metaDescription:
+      "A BESS charges when power is cheap and supplies stored energy when needed. See how charging and discharging work, what the BMS does and how cells degrade.",
+    keyword: "how does a BESS work",
+    secondaryKeywords: [
+      "BESS charging and discharging",
+      "battery management system (BMS)",
+      "BESS switching time",
+      "BESS cycle life",
+      "BESS degradation",
+    ],
+    category: "Industry Insights",
+    date: "2026-11-26",
+    dateLabel: "November 26, 2026",
+    readTime: "7 min read",
+    coverImage: "/assets/img/unity-equinox-hybrid-solar-grid-and-storage-platform.webp",
+    coverAlt: "UnityESS hybrid solar, grid and battery energy storage architecture",
+    sidebarAds: [
+      {
+        src: "/blogs/aura%20blog.jpeg",
+        alt: "Unity Aura — air cooled, commercial & industrial, 100 kWh to 225 kWh",
+        href: "/aura",
+      },
+      {
+        src: "/blogs/aqua%20blog.jpeg",
+        alt: "Unity Aqua — liquid cooled, open access & industrial, 261 kWh to 3000 kWh",
+        href: "/aqua",
+      },
+      {
+        src: "/blogs/ultima%20bolg.jpeg",
+        alt: "Unity Ultima — containerised, utility scale, 3.0 MWh to 6.6 MWh",
+        href: "/ultima",
+      },
+    ],
+    excerpt:
+      "A BESS charges when power is cheap and supplies stored energy when needed. Understand how PCS, BMS, EMS, thermal management and cycle degradation work together.",
+    ctaText: "Want to see how UnityESS integrates BMS, PCS and EMS for your site?",
+    ctaLabel: "Talk to Our BESS Experts",
+    ctaHref: "/contact",
+    faqs: [
+      {
+        q: "How does a BESS work?",
+        a: "A BESS stores electrical energy in battery cells during charging and releases it during discharging. The PCS manages AC and DC power conversion, the BMS monitors battery conditions, and the EMS coordinates charging and discharging based on operating requirements.",
+      },
+      {
+        q: "How does a BESS charge and discharge?",
+        a: "During charging, electricity from solar, the grid or another compatible source is converted into the appropriate DC form and stored in battery cells. During discharging, the stored DC energy is converted into AC electricity by the PCS for connected loads.",
+      },
+      {
+        q: "What is the difference between BMS and EMS?",
+        a: "The BMS monitors and protects the battery by tracking parameters such as voltage, current, temperature and State of Charge. The EMS manages the overall operation of the energy storage system, including charging schedules, discharging decisions and energy utilisation.",
+      },
+      {
+        q: "What is the role of a PCS in a BESS?",
+        a: "The PCS converts electrical power between AC and DC. It converts incoming AC power into DC during charging in AC-coupled systems and converts stored DC power into AC during discharging.",
+      },
+      {
+        q: "Can a BESS charge directly from solar panels?",
+        a: "Yes. A BESS can store solar energy through an appropriately designed AC-coupled or DC-coupled configuration. The conversion equipment and system architecture determine how electricity flows from solar panels to the battery.",
+      },
+    ],
+    body: [
+      { type: "h2", text: "Quick answer" },
+      {
+        type: "p",
+        html: 'A <a href="/blog/what-is-a-battery-energy-storage-system-bess">Battery Energy Storage System (BESS)</a> stores electricity in battery cells and supplies it when required. During charging, electricity from solar panels, the grid or another compatible source is converted into the appropriate form for storage. During discharging, the stored energy is released and converted into usable electricity for connected loads.',
+      },
+      {
+        type: "p",
+        html: 'Four key technologies make this process possible: the <a href="/how-it-works">Battery Management System (BMS)</a> monitors battery health and safety, the Power Conversion System (PCS) manages AC and DC conversion, the <a href="/how-it-works">Energy Management System (EMS)</a> controls energy flow, and the thermal management system regulates battery temperature.',
+      },
+      { type: "h2", text: "How Does the Charging and Discharging Process Work?" },
+      {
+        type: "p",
+        html: 'Charging is the process of storing electrical energy inside battery cells for future use. A BESS can receive electricity from <a href="/applications/solar-hybrid">solar installations</a>, the electricity grid or a combination of sources.',
+      },
+      { type: "p", text: "Here is how the process works:" },
+      {
+        type: "ul",
+        items: [
+          "<strong>Electricity enters the system:</strong> Power is supplied from solar panels, the grid or another compatible source.",
+          "<strong>Power conversion takes place:</strong> In an AC-coupled system, the Power Conversion System (PCS) converts incoming AC electricity into DC electricity. In a DC-coupled configuration, solar energy can be routed through compatible DC conversion equipment.",
+          "<strong>Energy is stored in battery cells:</strong> Electrical energy is stored through electrochemical reactions inside the battery cells.",
+          "<strong>The BMS monitors battery conditions:</strong> It tracks parameters such as cell voltage, current, temperature and State of Charge (SoC).",
+          "<strong>The EMS manages charging:</strong> It coordinates charging according to the system's operating settings, available energy and electricity requirements.",
+        ],
+      },
+      {
+        type: "p",
+        html: 'For example, a commercial building with a <a href="/applications/solar-hybrid">solar roof</a> can store surplus electricity generated during the day instead of immediately using or exporting all of it. The stored energy can then be used later when solar generation decreases or electricity demand increases.',
+      },
+      { type: "h2", text: "What Are the Main Components Inside a BESS?" },
+      {
+        type: "p",
+        text: "A Battery Energy Storage System consists of several interconnected components. Each performs a specific function, and their coordination determines how effectively the system stores, manages and delivers electricity.",
+      },
+      { type: "h3", text: "Battery Cells" },
+      {
+        type: "p",
+        html: 'Battery cells are the core energy storage units of a BESS. They store electricity through electrochemical reactions and release it when needed. Multiple cells form modules and packs, while LFP chemistry is widely used in <a href="/products">commercial and industrial battery storage systems</a> for its thermal stability, safety and cycle-life characteristics.',
+      },
+      {
+        type: "p",
+        html: 'Read more about <a href="/how-it-works">UnityESS 314Ah LFP battery architecture and 3-tier BMS technology</a> and explore our <a href="/white-paper/voltage-levels-bess">technical white paper on BESS voltage levels</a>.',
+      },
+      { type: "h3", text: "Battery Management System (BMS)" },
+      {
+        type: "p",
+        text: "The Battery Management System (BMS) monitors battery voltage, current, temperature, SoC and SoH. It protects the battery from overcharging, deep discharging, overheating and electrical faults. It also balances cells to support safe operation and longer battery life.",
+      },
+      { type: "h3", text: "Power Conversion System (PCS)" },
+      {
+        type: "p",
+        text: "The Power Conversion System (PCS) converts electricity between AC and DC. It converts AC to DC during charging and DC to AC during discharging. It also controls power flow and helps connect the battery energy storage system to a building's electrical supply.",
+      },
+      { type: "h3", text: "Energy Management System (EMS)" },
+      {
+        type: "p",
+        html: 'The <a href="/how-it-works">Energy Management System (EMS)</a> controls when the BESS charges and discharges. It uses electricity demand, solar generation and tariff rates to manage energy flow. It can charge batteries when solar power is available or tariffs are low, and discharge them during peak demand. This helps reduce energy costs and improve power management.',
+      },
+      { type: "h3", text: "Thermal Management System" },
+      {
+        type: "p",
+        text: "Battery cells generate heat during charging and discharging. Maintaining suitable operating temperatures is important for battery performance, safety and service life.",
+      },
+      {
+        type: "p",
+        text: "A thermal management system regulates battery temperature using suitable cooling technologies. Common approaches include:",
+      },
+      {
+        type: "ul",
+        items: [
+          '<strong>Air cooling:</strong> Uses controlled airflow to remove heat from battery components (used in compact systems like <a href="/aura">UnityESS Aura</a>).',
+          '<strong>Liquid cooling:</strong> Circulates coolant through a thermal management circuit to transfer heat away from battery components (used in continuous-duty systems like <a href="/aqua">UnityESS Aqua</a> and <a href="/ultima">UnityESS Ultima</a>).',
+        ],
+      },
+      {
+        type: "p",
+        text: "The appropriate cooling arrangement depends on the battery design, system capacity and operating environment.",
+      },
+      { type: "h3", text: "Safety and Protection Systems" },
+      {
+        type: "p",
+        text: "Safety systems protect the BESS when something goes wrong. Depending on the design, they can include:",
+      },
+      {
+        type: "ul",
+        items: [
+          "Circuit breakers and overcurrent protection",
+          "Temperature and smoke detection",
+          "Fire detection and suppression",
+          "Emergency shutdown",
+          "A protective battery enclosure",
+        ],
+      },
+      {
+        type: "p",
+        text: "Together with the BMS, they keep the system running safely.",
+      },
+      { type: "h2", text: "What Triggers BESS Charging and Discharging?" },
+      {
+        type: "p",
+        text: "A BESS does not necessarily charge and discharge continuously. Its operating schedule depends on electricity availability, energy demand, tariffs and the system's configured objectives. The EMS coordinates these operations based on predefined settings and available system information.",
+      },
+      {
+        type: "table",
+        headers: ["Operating condition", "BESS action", "Purpose"],
+        rows: [
+          ["Surplus solar generation", "Charges", "Stores excess solar electricity for later use"],
+          ["Off-peak electricity tariff", "Charges", "Stores electricity when grid rates are lower"],
+          ["Peak electricity tariff", "Discharges", "Reduces dependence on expensive grid electricity"],
+          ["Sudden demand increase", "Discharges", "Helps manage peak power demand"],
+          ["Grid outage", "Discharges, if configured for backup", "Supplies connected loads during an interruption"],
+        ],
+      },
+      {
+        type: "p",
+        html: 'For <a href="/applications/industrial">commercial and industrial facilities</a>, these operating strategies can help manage electricity costs, improve solar energy utilisation and support power continuity.',
+      },
+      { type: "h2", text: "What Happens When the Power Grid Fails?" },
+      {
+        type: "p",
+        html: 'A battery energy storage system (BESS) can keep your power on during a grid outage, if it is designed and configured for backup. When the grid fails, the system detects it, disconnects from the grid and switches the connected loads to battery power. Unlike a <a href="/blog/battery-energy-storage-system-for-industries-in-india">diesel generator</a>, a battery has no engine to start, so the switch is fast. The exact speed depends on the PCS, switching equipment and site design.',
+      },
+      { type: "p", text: "How well it backs you up depends on a few things:" },
+      {
+        type: "ul",
+        items: [
+          "<strong>Stored energy:</strong> the battery needs enough charge",
+          "<strong>PCS capability:</strong> it must support backup operation",
+          "<strong>Islanding:</strong> the system must be able to run independently from the grid",
+          "<strong>Load size:</strong> the battery and inverter must match the equipment",
+          "<strong>Backup duration:</strong> stored energy and load decide how long the power lasts",
+        ],
+      },
+      { type: "h2", text: "How Does Battery Degradation Affect BESS Cycle Life?" },
+      {
+        type: "p",
+        text: "Like all rechargeable batteries, lithium-ion batteries gradually lose their ability to store energy over time. This process is known as battery degradation. Two important factors contribute to battery ageing:",
+      },
+      { type: "h3", text: "Cycle ageing" },
+      {
+        type: "p",
+        text: "Cycle ageing occurs through repeated charging and discharging. The number of cycles a battery can complete depends on its chemistry, depth of discharge, charging rate, operating temperature and other conditions.",
+      },
+      { type: "h3", text: "Calendar ageing" },
+      {
+        type: "p",
+        text: "Calendar ageing refers to the gradual reduction in battery performance over time, even when the battery is not being actively charged or discharged. Temperature and the battery's State of Charge can influence this process.",
+      },
+      { type: "h2", text: "How UnityESS Integrates Key Battery Storage Technologies" },
+      {
+        type: "p",
+        html: 'A Battery Energy Storage System (BESS) combines multiple technologies to store electricity, manage power flow and ensure safe, reliable operation. <a href="/">UnityESS</a> integrates these technologies into a complete energy storage solution for <a href="/applications">commercial, industrial and utility-scale applications</a>.',
+      },
+      {
+        type: "table",
+        headers: ["Key Technology", "Role in a BESS"],
+        rows: [
+          ["Battery Cells", "Store electrical energy for later use"],
+          ["Battery Management System (BMS)", "Monitors battery performance, health and safety"],
+          ["Power Conversion System (PCS)", "Converts power between AC and DC"],
+          ["Thermal Management", "Maintains optimal battery operating temperatures"],
+          ["Energy Management System (EMS)", "Monitors and optimises energy usage and system operation"],
+        ],
+      },
+      {
+        type: "p",
+        html: 'From cabinet-based <a href="/aura">UnityESS Aura</a> to liquid-cooled <a href="/aqua">UnityESS Aqua</a> and containerised <a href="/ultima">UnityESS Ultima</a>, the <a href="/products">UnityESS product range</a> offers integrated battery energy storage solutions for diverse capacity requirements across commercial, industrial and utility-scale applications. <a href="/contact">Contact our engineering team</a> to discuss your site requirements.',
+      },
+      { type: "h2", text: "Frequently Asked Questions" },
+      { type: "h3", text: "How does a BESS work?" },
+      {
+        type: "p",
+        text: "A BESS stores electrical energy in battery cells during charging and releases it during discharging. The PCS manages AC and DC power conversion, the BMS monitors battery conditions, and the EMS coordinates charging and discharging based on operating requirements.",
+      },
+      { type: "h3", text: "How does a BESS charge and discharge?" },
+      {
+        type: "p",
+        text: "During charging, electricity from solar, the grid or another compatible source is converted into the appropriate DC form and stored in battery cells. During discharging, the stored DC energy is converted into AC electricity by the PCS for connected loads.",
+      },
+      { type: "h3", text: "What is the difference between BMS and EMS?" },
+      {
+        type: "p",
+        text: "The BMS monitors and protects the battery by tracking parameters such as voltage, current, temperature and State of Charge. The EMS manages the overall operation of the energy storage system, including charging schedules, discharging decisions and energy utilisation.",
+      },
+      { type: "h3", text: "What is the role of a PCS in a BESS?" },
+      {
+        type: "p",
+        text: "The PCS converts electrical power between AC and DC. It converts incoming AC power into DC during charging in AC-coupled systems and converts stored DC power into AC during discharging.",
+      },
+      { type: "h3", text: "Can a BESS charge directly from solar panels?" },
+      {
+        type: "p",
+        text: "Yes. A BESS can store solar energy through an appropriately designed AC-coupled or DC-coupled configuration. The conversion equipment and system architecture determine how electricity flows from solar panels to the battery.",
+      },
+      { type: "h2", text: "Related reading" },
+      {
+        type: "ul",
+        items: [
+          '<a href="/blog/what-is-a-battery-energy-storage-system-bess">What Is a Battery Energy Storage System (BESS)? A Complete Guide for Beginners</a>',
+          '<a href="/blog/unityess-aura-commercial-industrial-battery-storage">UnityESS Aura: A Commercial and Industrial Battery Storage System for Business Continuity</a>',
+          '<a href="/blog/rajasthan-battery-energy-storage-policy">Rajasthan\'s Battery Storage Push: Policy, Incentives and What It Means for BESS Buyers</a>',
+        ],
+      },
+    ],
+  },
+  {
+    slug: "what-is-a-battery-energy-storage-system-bess",
+    title: "What Is a Battery Energy Storage System (BESS)? A Complete Guide for Beginners",
+    metaTitle: "What Is a Battery Energy Storage System (BESS)? A Complete Guide for Beginners",
+    metaDescription:
+      "A battery energy storage system (BESS) stores electricity and releases it on demand. Learn what is inside one, how it compares with a UPS and diesel, and where it is used.",
+    keyword: "battery energy storage system",
+    secondaryKeywords: ["bess", "what is bess", "battery energy storage system guide"],
+    category: "Industry Insights",
+    date: "2026-11-25",
+    dateLabel: "November 25, 2026",
+    readTime: "6 min read",
+    coverImage: "/assets/img/unityess-cabinets-on-site.webp",
+    coverAlt: "UnityESS battery energy storage system cabinets installed on site",
+    sidebarAds: [
+      {
+        src: "/blogs/aura%20blog.jpeg",
+        alt: "Unity Aura — air cooled, commercial & industrial, 100 kWh to 225 kWh",
+        href: "/aura",
+      },
+      {
+        src: "/blogs/aqua%20blog.jpeg",
+        alt: "Unity Aqua — liquid cooled, open access & industrial, 261 kWh to 3000 kWh",
+        href: "/aqua",
+      },
+      {
+        src: "/blogs/ultima%20bolg.jpeg",
+        alt: "Unity Ultima — containerised, utility scale, 3.0 MWh to 6.6 MWh",
+        href: "/ultima",
+      },
+    ],
+    excerpt:
+      "A battery energy storage system (BESS) is an integrated package of LFP cells, power electronics and software that stores electricity and releases it on demand. Learn what is inside, how it compares with a UPS and diesel, and where it is used.",
+    ctaText: "Need help sizing a BESS for backup, solar storage or peak shaving?",
+    ctaLabel: "Talk to Our BESS Experts",
+    ctaHref: "/contact",
+    faqs: [
+      {
+        q: "What does BESS stand for?",
+        a: "BESS stands for Battery Energy Storage System: a battery bank, power electronics, a battery management system and software, integrated to store electricity and release it on demand.",
+      },
+      {
+        q: "Is a BESS the same as a generator?",
+        a: "No. A generator makes electricity by burning fuel and needs time to start. NFPA 110's fastest class, Type 10, allows up to 10 seconds. A BESS releases stored electricity in milliseconds, with no fuel and no emissions at the point of use.",
+      },
+      {
+        q: "Is a BESS the same as a UPS?",
+        a: "No. A UPS bridges an outage for minutes, enough to ride out a blink or start a generator. A BESS stores hours of energy and also shaves peaks, cuts demand charges and shifts cheap power to expensive hours every day.",
+      },
+      {
+        q: "What size BESS does my business need?",
+        a: "It depends on your peak load, how many hours of backup you want, and whether the goal is backup, peak shaving or both. A site energy audit usually answers it in one visit.",
+      },
+      {
+        q: "Is a BESS safe?",
+        a: "A certified system is built to contain faults. LFP cells are more thermally stable than other lithium chemistries, and a BESS adds cell-level monitoring, detection and suppression. Ask for UL 9540 and UL 9540A documentation for any system you consider.",
+      },
+    ],
+    body: [
+      { type: "h2", text: "Quick answer" },
+      {
+        type: "p",
+        html: 'A <a href="/">battery energy storage system</a> (BESS) is a packaged system of battery cells, power electronics and software that stores electricity when it is cheap or plentiful and releases it when it is needed. It can charge from solar, from the grid, or both, and discharge during a power cut, a tariff peak or a demand spike.',
+      },
+      { type: "p", text: "Key facts:" },
+      {
+        type: "ul",
+        items: [
+          "<strong>What it is:</strong> an integrated system, not a single battery.",
+          "<strong>What it replaces or supports:</strong> diesel backup, and the peak-hour power a site buys from the grid.",
+          '<strong>Who uses it:</strong> hotels, <a href="/applications/hospitals">hospitals</a>, <a href="/applications/data-centres">data centres</a>, <a href="/applications/industrial">factories</a> and <a href="/applications/utility-grid">utilities</a>.',
+        ],
+      },
+      { type: "h2", text: "What Does BESS Mean?" },
+      {
+        type: "p",
+        html: 'BESS stands for <a href="/">Battery Energy Storage System</a>. It is one integrated system: battery cells grouped into packs and racks, a power conversion system (PCS) that changes DC to AC and back, a battery management system (BMS) that watches every cell, and software that decides when to charge, hold and discharge. Take away any one of these and you have a box of cells, not a working BESS.',
+      },
+      { type: "h2", text: "What Is Inside a BESS?" },
+      {
+        type: "ul",
+        items: [
+          "<strong>Battery cells:</strong> Almost always lithium iron phosphate (LFP) at commercial and industrial scale, chosen for thermal stability and long cycle life.",
+          "<strong>Battery management system (BMS):</strong> Monitors cell voltage, current, temperature and state of charge, and protects the pack from overcharge, overheating and imbalance.",
+          "<strong>Power conversion system (PCS):</strong> The inverter and switching hardware that moves power between the battery, the solar array and the grid.",
+          "<strong>Thermal management:</strong> Air cooling for smaller commercial units, liquid cooling for larger systems. Tighter temperature control extends cycle life, which matters in Indian summers.",
+          "<strong>Fire safety:</strong> Temperature and smoke detection, aerosol suppression, and in some systems automatic flooding, built in at cell and system level.",
+          "<strong>Energy management software:</strong> The dispatch logic that decides when to charge, hold or discharge.",
+        ],
+      },
+      {
+        type: "p",
+        html: 'For a deeper look at charging, discharging and how these subsystems coordinate, see our guide on <a href="/blog/how-does-a-bess-work">how a BESS works</a>.',
+      },
+      { type: "h2", text: "BESS vs UPS vs diesel generator" },
+      {
+        type: "p",
+        text: "Each one does a different job. A BESS is the only one of the three that also cuts your power bill every day.",
+      },
+      {
+        type: "table",
+        headers: ["Feature", "BESS", "UPS", "Diesel generator"],
+        rows: [
+          ["Main job", "Backup, peak shaving, solar storage", "Bridge a short outage", "Long backup"],
+          ["Backup duration", "Hours, sized to the site", "Minutes", "As long as there is fuel"],
+          ["Response to a grid cut", "Milliseconds", "Milliseconds", "Up to 10 seconds (NFPA 110 Type 10 limit)"],
+          ["Fuel and local emissions", "None at the point of use", "None at the point of use", "Diesel, with emissions and noise"],
+          ["Daily savings use", "Yes: peak shaving and tariff shifting", "No", "No"],
+        ],
+      },
+      { type: "h2", text: "Why does BESS matter for Indian businesses?" },
+      {
+        type: "p",
+        text: "Three pressures meet at once. Grid power is not guaranteed in every state at every hour, and an outage costs more than the electricity when it stops a line, spoils cold storage or interrupts a guest's stay. Diesel backup depends on fuel prices, storage and delivery. And demand charges, the part of a commercial bill set by a site's single highest load spike in a billing month, can be flattened by a battery that discharges the moment a spike starts.",
+      },
+      {
+        type: "p",
+        html: 'India is also building storage at scale. On November 4, 2026 the Union Cabinet approved a Rs 14,500 crore <a href="https://ornatesolar.com/blog/bess-viability-gap-funding-india-2026-14500-crore-scheme-explained" title="BESS VGF scheme India 2026 explained" target="_blank" rel="noopener noreferrer">viability gap funding scheme</a> for 92 GWh of grid-scale storage, including 30 GWh of BESS, with a mandatory domestic content requirement. CEA data shows 63,124.90 MW / 198,441.66 MWh of BESS projects at some stage of development, so most of the market is still ahead. These pipeline figures include projects in operation, under construction, awarded and at tender stage, not commissioned capacity alone.',
+      },
+      { type: "h2", text: "Where Is a BESS Used?" },
+      {
+        type: "ul",
+        items: [
+          '<strong>Commercial and Industrial:</strong> Hotels, <a href="/applications/hospitals">hospitals</a>, <a href="/applications/data-centres">data centres</a> and <a href="/applications/industrial">factories</a> using <a href="/aura" title="UnityESS Aura battery storage, 100-225 kWh">compact air-cooled battery energy storage system</a> cabinets sized to backup and peak-shaving needs.',
+          '<strong>Heavy industrial and open access:</strong> Larger manufacturers, cement plants and campuses with high energy costs, usually on <a href="/aqua" title="UnityESS Aqua battery storage, 250 kWh to 2.5 MWh">liquid-cooled energy storage systems</a> in the megawatt-hour range.',
+          '<strong>Utility-scale:</strong> <a href="/ultima" title="UnityESS Ultima utility-scale BESS, 3-6.6 MWh">Containerized energy storage systems feeding the grid</a> for frequency regulation, <a href="/applications/solar-hybrid">renewable integration</a> and peak shaving.',
+        ],
+      },
+      {
+        type: "p",
+        html: 'UnityESS covers all of these under one <a href="/products">product family</a>:',
+      },
+      {
+        type: "ul",
+        items: [
+          '<a href="/aura" title="UnityESS Aura battery storage, 100-225 kWh">Aura</a> (air-cooled, 100 to 225 kWh)',
+          '<a href="/aqua" title="UnityESS Aqua battery storage, 250 kWh to 2.5 MWh">Aqua</a> (liquid-cooled, 250 kWh to 2.5 MWh)',
+          '<a href="/ultima" title="UnityESS Ultima utility-scale BESS, 3-6.6 MWh">Ultima</a> (containerized, 3 to 6.6 MWh)',
+        ],
+      },
+      { type: "h2", text: "What should you check before buying a BESS?" },
+      {
+        type: "ul",
+        items: [
+          "<strong>Safety certification.</strong> Ask for UL 9540 (system) and UL 9540A (thermal runaway propagation test) reports, and IEC 62619 for the cells.",
+          "<strong>Cycle life and warranty.</strong> Ask for the test standard behind the cycle count, and what capacity the warranty guarantees at the end.",
+          "<strong>Cooling method.</strong> Match air or liquid cooling to your site's load and ambient temperature.",
+          '<strong>Local support.</strong> Ask who commissions, monitors and services the system after install. UnityESS builds every system through <a href="/how-it-works" title="How UnityESS battery systems are built, in five stages">five engineering stages</a>, from cell selection to commissioning.',
+        ],
+      },
+      { type: "h2", text: "Related reading" },
+      {
+        type: "ul",
+        items: [
+          '<a href="/blog/why-bess-is-no-longer-optional-for-india">Why BESS is no longer optional for India’s renewable growth</a>',
+          '<a href="/blog/battery-energy-storage-system-for-industries-in-india">Battery Energy Storage System for 20 Indian industries that need to quit diesel</a>',
+          '<a href="/blog/how-does-a-bess-work">How Does a BESS Work? Charging, Discharging and the Technology Inside</a>',
+          '<a href="/blog/rajasthan-battery-energy-storage-policy">Rajasthan\'s Battery Storage Push: Policy, Incentives and What It Means for BESS Buyers</a>',
+        ],
+      },
+      { type: "h2", text: "Frequently Asked Questions" },
+      { type: "h3", text: "What does BESS stand for?" },
+      {
+        type: "p",
+        text: "BESS stands for Battery Energy Storage System: a battery bank, power electronics, a battery management system and software, integrated to store electricity and release it on demand.",
+      },
+      { type: "h3", text: "Is a BESS the same as a generator?" },
+      {
+        type: "p",
+        text: "No. A generator makes electricity by burning fuel and needs time to start. NFPA 110's fastest class, Type 10, allows up to 10 seconds. A BESS releases stored electricity in milliseconds, with no fuel and no emissions at the point of use.",
+      },
+      { type: "h3", text: "Is a BESS the same as a UPS?" },
+      {
+        type: "p",
+        text: "No. A UPS bridges an outage for minutes, enough to ride out a blink or start a generator. A BESS stores hours of energy and also shaves peaks, cuts demand charges and shifts cheap power to expensive hours every day.",
+      },
+      { type: "h3", text: "What size BESS does my business need?" },
+      {
+        type: "p",
+        html: 'It depends on your peak load, how many hours of backup you want, and whether the goal is backup, peak shaving or both. A <a href="/contact" title="Talk to UnityESS about sizing a BESS">site energy audit</a> usually answers it in one visit.',
+      },
+      { type: "h3", text: "Is a BESS safe?" },
+      {
+        type: "p",
+        text: "A certified system is built to contain faults. LFP cells are more thermally stable than other lithium chemistries, and a BESS adds cell-level monitoring, detection and suppression. Ask for UL 9540 and UL 9540A documentation for any system you consider.",
+      },
+      {
+        type: "p",
+        text: "Energy, when you need it.",
+      },
+    ],
+  },
+  {
     slug: "unityess-battery-energy-storage-solution-india-exhibitions",
     title: "Made in India UnityESS Battery Storage System Featured at Major Energy Exhibitions",
     metaTitle: "UnityESS BESS Expands Reach Across India's Energy Expos",

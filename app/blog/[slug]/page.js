@@ -14,8 +14,16 @@ export async function generateMetadata({ params }) {
   return {
     title: post.metaTitle,
     description: post.metaDescription,
-    keywords: [post.keyword, "unityess", "bess"],
+    keywords: [post.keyword, ...(post.secondaryKeywords || []), "unityess", "bess"],
     alternates: { canonical: `/blog/${post.slug}/` },
+    openGraph: {
+      title: post.metaTitle,
+      description: post.metaDescription,
+      type: "article",
+      publishedTime: post.date,
+      url: `https://unityess.ai/blog/${post.slug}/`,
+      images: post.coverImage ? [{ url: post.coverImage, alt: post.coverAlt || post.title }] : undefined,
+    },
   };
 }
 
@@ -90,8 +98,55 @@ export default async function BlogPostPage({ params }) {
   const post = getPostBySlug(slug);
   if (!post) notFound();
 
+  const liveUrl = `https://unityess.ai/blog/${post.slug}/`;
+  const articleSchema = {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    headline: post.title,
+    description: post.metaDescription,
+    datePublished: post.date,
+    dateModified: post.date,
+    image: post.coverImage ? `https://unityess.ai${post.coverImage}` : undefined,
+    author: {
+      "@type": "Organization",
+      name: "UnityESS Engineering Team",
+      url: "https://unityess.ai",
+    },
+    publisher: {
+      "@type": "Organization",
+      name: "UnityESS",
+      url: "https://unityess.ai",
+    },
+    mainEntityOfPage: liveUrl,
+  };
+
+  const faqSchema = post.faqs?.length
+    ? {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        mainEntity: post.faqs.map((item) => ({
+          "@type": "Question",
+          name: item.q,
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: item.a,
+          },
+        })),
+      }
+    : null;
+
   return (
     <div className="kc">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }}
+      />
+      {faqSchema && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+        />
+      )}
       <main className="wrap kc-article">
         <div className="kc-breadcrumb">
           <a href="/">Home</a> <span className="sep">/</span> <a href="/blog">Blog</a> <span className="sep">/</span> {post.category}
