@@ -819,8 +819,8 @@ const blogPosts = [
     readTime: "6 min read",
     coverImage: "/assets/img/aura-4-261-kwh-bess.webp",
     coverAlt: "UnityESS Aura commercial and industrial battery storage system cabinet",
-    bannerImage: "/blogs/aura%20blog.jpeg",
-    bannerAlt: "UnityESS Aura — Commercial and Industrial Battery Storage System",
+    bannerImage: "/blogs/unityess-aura-commercial-industrial-banner.webp",
+    bannerAlt: "UnityESS Aura: A Commercial and Industrial Battery Energy Storage System — UnityESS blog banner",
     sidebarAds: [
       {
         src: "/blogs/aura%20blog.jpeg",
@@ -1383,6 +1383,8 @@ const blogPosts = [
     readTime: "8 min read",
     coverImage: "/assets/img/solar-energy-for-manufacturing-plants.webp",
     coverAlt: "Battery energy storage supporting an industrial manufacturing facility",
+    bannerImage: "/blogs/bess-for-20-indian-industries-banner.webp",
+    bannerAlt: "Battery Energy Storage System for 20 Indian Industries That Need to Quit Diesel — UnityESS blog banner",
     sidebarAds: [
       {
         src: "/blogs/aura%20blog.jpeg",
