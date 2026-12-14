@@ -104,7 +104,7 @@ export default function IndustrialApplicationPage() {
             <div className="glass-panel prod-rec reveal">
               <div className="badge">Air cooled · Commercial &amp; Industrial</div>
               <h3>Unity Aura</h3>
-              <div className="cap">100 kWh – 225 kWh · 25 kW – 65 kW load range</div>
+              <div className="cap">100 kWh – 260 kWh · 25 kW – 65 kW load range</div>
               <p className="desc">The standard choice for factories, warehouses, and industrial operations with load profiles between 25 kW and 65 kW. Outdoor-rated IP54 cabinet. Built for Indian ambient conditions.</p>
               <div className="specs">
                 <div className="spec-row"><span>Switchover speed</span><span>&lt;20 ms</span></div>
@@ -121,7 +121,7 @@ export default function IndustrialApplicationPage() {
             <div className="glass-panel prod-rec reveal">
               <div className="badge">Liquid cooled · Large industrial</div>
               <h3>Unity Aqua</h3>
-              <div className="cap">261 kWh – 2,170 kWh · 125 kW – 1,000 kW</div>
+              <div className="cap">269 kWh – 3,000 kWh · 125 kW – 1,000 kW</div>
               <p className="desc">For larger industrial sites — foundries, large manufacturers, industrial campuses — where the load profile demands more than a single Aura cabinet. Liquid cooled, IP66 rated, scalable to 12 units in parallel.</p>
               <div className="specs">
                 <div className="spec-row"><span>Cooling method</span><span>Liquid cooled</span></div>

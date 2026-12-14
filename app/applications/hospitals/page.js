@@ -104,7 +104,7 @@ export default function HospitalsApplicationPage() {
             <div className="glass-panel prod-rec reveal">
               <div className="badge">Air cooled · Commercial &amp; Healthcare</div>
               <h3>Unity Aura</h3>
-              <div className="cap">100 kWh – 225 kWh · 25 kW – 65 kW</div>
+              <div className="cap">100 kWh – 260 kWh · 25 kW – 65 kW</div>
               <p className="desc">The standard choice for clinics, smaller hospitals, and critical-load isolation within a larger facility. Sub-20ms switchover. IP54 rated. Designed to run for 20 years in Indian ambient conditions.</p>
               <div className="specs">
                 <div className="spec-row"><span>Switchover</span><span>&lt;20 ms</span></div>
@@ -121,7 +121,7 @@ export default function HospitalsApplicationPage() {
             <div className="glass-panel prod-rec reveal">
               <div className="badge">Liquid cooled · Large healthcare facilities</div>
               <h3>Unity Aqua</h3>
-              <div className="cap">261 kWh – 2,170 kWh · 125 kW – 1,000 kW</div>
+              <div className="cap">269 kWh – 3,000 kWh · 125 kW – 1,000 kW</div>
               <p className="desc">For larger hospitals and multi-building healthcare campuses where the load profile exceeds a single Aura cabinet. Liquid cooled, IP66 rated, scalable to 12 units. Covers the full facility without gaps.</p>
               <div className="specs">
                 <div className="spec-row"><span>Cooling</span><span>Liquid cooled</span></div>

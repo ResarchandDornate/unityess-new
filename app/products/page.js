@@ -110,7 +110,7 @@ export default function ProductsPage() {
                   </tr>
                 </thead>
                 <tbody>
-                  <tr><th>Range</th><td>100 &ndash; 225 kWh</td><td>261 &ndash; 3000 kWh</td><td>5 &ndash; 6.25 MWh</td></tr>
+                  <tr><th>Range</th><td>100 &ndash; 260 kWh</td><td>269 &ndash; 3000 kWh</td><td>3 &ndash; 6.25 MWh</td></tr>
                   <tr><th>Power output</th><td>50 kW &ndash; 100 kW</td><td>125 kW &ndash; 1500 kW</td><td>Up to 2.5 MW</td></tr>
                   <tr><th>Discharge duration</th><td>2hr / 4hr configs</td><td>2hr / 4hr configs</td><td>2hr / 4hr configs</td></tr>
                   <tr><th>Cell chemistry</th><td>LFP (314Ah )</td><td>LFP (314Ah )</td><td>LFP (314Ah / 350Ah / 587Ah)</td></tr>

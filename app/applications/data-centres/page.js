@@ -104,7 +104,7 @@ export default function DataCentresApplicationPage() {
             <div className="glass-panel prod-rec reveal">
               <div className="badge">Air cooled · Critical infrastructure</div>
               <h3>Unity Aura</h3>
-              <div className="cap">100 kWh – 225 kWh · 25 kW – 65 kW per unit · Scalable</div>
+              <div className="cap">100 kWh – 260 kWh · 25 kW – 65 kW per unit · Scalable</div>
               <p className="desc">The standard choice for data centre UPS replacement and peak demand management. Sub-20ms transfer, LFP cells with 8,000+ cycle life, and 94%+ round-trip efficiency. Outdoor-rated IP54 for flexible placement. Multiple units scale to full-facility backup.</p>
               <div className="specs">
                 <div className="spec-row"><span>Switchover</span><span>&lt;20 ms</span></div>

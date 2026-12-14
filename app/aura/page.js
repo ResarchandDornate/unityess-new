@@ -4,7 +4,7 @@ import ModelSelector from "./ModelSelector";
 export const metadata = {
   title: "Unity Aura | C&I Energy Storage System | UnityESS",
   description:
-    "Unity Aura is a 100–225 kWh air-cooled energy storage system for commercial & industrial use, LFP cells, 8,000+ cycles. www.unityess.ai",
+    "Unity Aura is a 100–260 kWh air-cooled energy storage system for commercial & industrial use, LFP cells, 8,000+ cycles. www.unityess.ai",
   keywords: ["energy storage system", "bess", "battery energy storage solution"],
   alternates: { canonical: "/aura/" },
 };
@@ -26,7 +26,7 @@ export default function AuraPage() {
           <div className="eyebrow">UnityESS · Commercial Series</div>
           <h1>Aura</h1>
           <div className="badge-row">
-            <div className="badge"><div className="num">100–225kWh</div><div className="label">Capacity </div></div>
+            <div className="badge"><div className="num">100–260kWh</div><div className="label">Capacity </div></div>
             <div className="badge"><div className="num">50-100kW</div><div className="label">Power</div></div>
             <div className="badge"><div className="num">8,000</div><div className="label">Cycles</div></div>
             <div className="badge"><div className="num">94%</div><div className="label">DC RTE</div></div>

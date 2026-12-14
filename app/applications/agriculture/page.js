@@ -104,7 +104,7 @@ export default function AgricultureApplicationPage() {
             <div className="glass-panel prod-rec reveal">
               <div className="badge">Air cooled · Agricultural &amp; Rural</div>
               <h3>Unity Aura</h3>
-              <div className="cap">100 kWh – 225 kWh · 25 kW – 65 kW load range</div>
+              <div className="cap">100 kWh – 260 kWh · 25 kW – 65 kW load range</div>
               <p className="desc">The standard choice for cold storage facilities, irrigation pumping, and post-harvest protection. IP54 rated outdoor cabinet. Operating range -30 to 55°C. Designed to run without an on-site operator — monitored remotely by our operations centre.</p>
               <div className="specs">
                 <div className="spec-row"><span>Switchover</span><span>&lt;20 ms</span></div>

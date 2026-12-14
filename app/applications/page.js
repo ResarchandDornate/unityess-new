@@ -150,12 +150,12 @@ export default function ApplicationsPage() {
                   <tr><th>Hospitals &amp; Healthcare</th><td>Aura / Aqua</td><td>100&ndash;3000 kWh</td><td>Aura for the facility, Reserve for critical-room-level backup</td></tr>
                   <tr><th>Data Centers</th><td>Aura</td><td>100&ndash;6250 kWh</td><td>&gt;94% round-trip efficiency and &lt;20ms switchover for load continuity</td></tr>
                   <tr><th>Factories &amp; Manufacturing</th><td>Aura / Aqua</td><td>100&ndash;3000 kWh</td><td>Outdoor-rated, IP54 enclosure built for industrial environments</td></tr>
-                  <tr><th>Commercial Buildings</th><td>Aura</td><td>100&ndash;6250 kWh</td><td>100&ndash;225 kWh range fits most commercial building load profiles</td></tr>
+                  <tr><th>Commercial Buildings</th><td>Aura</td><td>100&ndash;260 kWh</td><td>100&ndash;260 kWh range fits most commercial building load profiles</td></tr>
                   <tr><th>EV Charging Infrastructure</th><td>Aura / Ultima</td><td>100&ndash;3000 kWh</td><td>Depends on charging site scale &mdash; depot vs. utility-fed hub</td></tr>
-                  <tr><th>Utility-Scale, IPP &amp; EPC</th><td>Ultima</td><td>3000&ndash;6250 kWh</td><td>Containerised, up to 6.60 MWh, built for 20-year asset life</td></tr>
+                  <tr><th>Utility-Scale, IPP &amp; EPC</th><td>Ultima</td><td>3000&ndash;6250 kWh</td><td>Containerised, up to 6.25 MWh, built for 20-year asset life</td></tr>
                   <tr><th>Renewable Project Developers</th><td>Ultima</td><td>3000&ndash;6250 kWh</td><td>Utility-scale capacity matched to solar plant output</td></tr>
-                  <tr><th>Homes &amp; Clinics</th><td>Aqua</td><td>100&ndash;3000 kWh</td><td>Portable, &le;10 kg, sized for single-room or single-building backup</td></tr>
-                  <tr><th>Small Businesses &amp; Retail</th><td>Aqua</td><td>100&ndash;3000 kWh</td><td>Compact footprint, no dedicated electrical infrastructure required</td></tr>
+                  <tr><th>Homes &amp; Clinics</th><td>Aqua</td><td>269&ndash;3000 kWh</td><td>Portable, &le;10 kg, sized for single-room or single-building backup</td></tr>
+                  <tr><th>Small Businesses &amp; Retail</th><td>Aqua</td><td>269&ndash;3000 kWh</td><td>Compact footprint, no dedicated electrical infrastructure required</td></tr>
                   <tr><th>CPOs</th><td>Aura</td><td>100&ndash;6250 kWh</td><td>Fast switchable and multi-source combination</td></tr>
                 </tbody>
               </table>

@@ -4,7 +4,7 @@ import ModelSelector from "./ModelSelector";
 export const metadata = {
   title: "Unity Ultima | Utility-Scale BESS in India | UnityESS",
   description:
-    "Unity Ultima is a containerized battery energy storage system for utility-scale projects in India — 5–6.25 MWh, up to 2.5 MW. www.unityess.ai",
+    "Unity Ultima is a containerized battery energy storage system for utility-scale projects in India — 3–6.25 MWh, up to 2.5 MW. www.unityess.ai",
   keywords: ["battery energy storage system in india", "energy storage system", "bess manufacturer in india"],
   alternates: { canonical: "/ultima/" },
 };
@@ -26,7 +26,7 @@ export default function UltimaPage() {
           <div className="eyebrow">UnityESS · Utility Series</div>
           <h1>Ultima</h1>
           <div className="badge-row">
-            <div className="badge"><div className="num">3.0 -6.25 MWh</div><div className="label">Capacity (current SKU)</div></div>
+            <div className="badge"><div className="num">3 – 6.25 MWh</div><div className="label">Capacity (current SKU)</div></div>
             <div className="badge"><div className="num">2.5 MW</div><div className="label">Power</div></div>
             <div className="badge"><div className="num">20ft</div><div className="label">Form Factor</div></div>
             <div className="badge"><div className="num">C3</div><div className="label">Corrosion Rated</div></div>

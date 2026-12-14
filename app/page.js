@@ -110,7 +110,7 @@ export default function Home() {
             <a className="card reveal" href="/aura" data-hot>
               <div className="media"><img src="/assets/img/aura.webp?v=4" alt="Unity Aura commercial cabinet" /></div>
               <div className="body">
-                <div className="tag">100 kWh – 225 kWh</div>
+                <div className="tag">100 kWh – 260 kWh</div>
                 <div className="cap">A standardized outdoor cabinet integrating long-life battery cells, advanced BMS, high-performance PCS, intelligent cooling and active fire protection.</div>
                 <span className="go">
                   Discover Aura
@@ -121,7 +121,7 @@ export default function Home() {
             <a className="card reveal" href="/aqua" data-hot>
               <div className="media"><img src="/assets/img/aqua.webp?v=4" alt="Unity Aqua hybrid solar, grid and storage platform" /></div>
               <div className="body">
-                <div className="tag">250 kWh – 2500 kWh</div>
+                <div className="tag">269 kWh – 3000 kWh</div>
                 <div className="cap">Optimize your operations with an Energy Storage System designed for Open Access Applications. It stores low cost renewable energy for utilization and delivers reliable power.</div>
                 <span className="go">
                   Discover Aqua
@@ -132,7 +132,7 @@ export default function Home() {
             <a className="card reveal" href="/ultima" data-hot>
               <div className="media"><img src="/assets/img/unity-ultima-containerised-utility-system.webp?v=3" alt="Unity Ultima containerised utility system" /></div>
               <div className="body">
-                <div className="tag">3.00 MWh – 6.60 MWh</div>
+                <div className="tag">3.00 MWh – 6.25 MWh</div>
                 <div className="cap">An integrated containerized Energy Storage System combining batteries, PCS, thermal management, fire protection and advanced energy management for safe and reliable operation.</div>
                 <span className="go">
                   Discover Ultima

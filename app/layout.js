@@ -9,7 +9,7 @@ export const metadata = {
   metadataBase: new URL("https://unityess.ai"),
   title: "UnityESS — Energy, when you need it | Battery Energy Storage, India",
   description:
-    "Unity ESS — battery energy storage built for India's grid by Ornate Solar and Inverted Energy. Commissioned in under 48 hours, monitored 24/7, from 1 kWh homes to 6.60 MWh utility systems.",
+    "Unity ESS — battery energy storage built for India's grid by Ornate Solar and Inverted Energy. Commissioned in under 48 hours, monitored 24/7, from 1 kWh homes to 6.25 MWh utility systems.",
   icons: { icon: "/assets/img/favicon.webp" },
 };
 

@@ -104,7 +104,7 @@ export default function UtilityGridApplicationPage() {
             <div className="glass-panel prod-rec reveal">
               <div className="badge">Containerised · Utility scale · C4 rated</div>
               <h3>Unity Ultima</h3>
-              <div className="cap">3.34 MWh – 6.23 MWh per container · 2.5 MVA · 690V</div>
+              <div className="cap">3 MWh – 6.25 MWh per container · 2.5 MVA · 690V</div>
               <p className="desc">A fully integrated 20ft containerised BESS — batteries, PCS, liquid thermal management, fire protection, and Unity EMS in one deployable unit. Engineered for demanding site conditions and high-irradiance zones. Three sub-series: C314, C350, C587.</p>
               <div className="specs">
                 <div className="spec-row"><span>Form factor</span><span>20ft container</span></div>

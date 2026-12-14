@@ -104,7 +104,7 @@ export default function SolarHybridApplicationPage() {
             <div className="glass-panel prod-rec reveal">
               <div className="badge">Liquid cooled · C&amp;I solar hybrid</div>
               <h3>Unity Aqua</h3>
-              <div className="cap">261 kWh – 2,170 kWh · 125 kW – 1,000 kW · 415V</div>
+              <div className="cap">269 kWh – 3,000 kWh · 125 kW – 1,000 kW · 415V</div>
               <p className="desc">The standard choice for commercial and industrial solar hybrid sites. Integrates with existing rooftop or ground-mount solar. DC or AC coupled. Liquid cooled for efficient operation in high-temperature environments. Scalable to 12 units in parallel.</p>
               <div className="specs">
                 <div className="spec-row"><span>Coupling</span><span>AC or DC</span></div>
@@ -121,7 +121,7 @@ export default function SolarHybridApplicationPage() {
             <div className="glass-panel prod-rec reveal">
               <div className="badge">Containerised · Utility-scale solar hybrid</div>
               <h3>Unity Ultima</h3>
-              <div className="cap">3.34 MWh – 6.23 MWh per container · 2.5 MVA</div>
+              <div className="cap">3 MWh – 6.25 MWh per container · 2.5 MVA</div>
               <p className="desc">For utility-scale solar plants requiring firm power commitment, ramp-rate control, or evening peak shifting at scale. Fully integrated containerised BESS with PCS, EMS, and thermal management in a single 20ft unit.</p>
               <div className="specs">
                 <div className="spec-row"><span>Form factor</span><span>20ft container</span></div>

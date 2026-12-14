@@ -28,17 +28,17 @@ const blogPosts = [
     sidebarAds: [
       {
         src: "/blogs/aura%20blog.jpeg",
-        alt: "Unity Aura — air cooled, commercial & industrial, 100 kWh to 225 kWh",
+        alt: "Unity Aura — air cooled, commercial & industrial, 100 kWh to 260 kWh",
         href: "/aura",
       },
       {
         src: "/blogs/aqua%20blog.jpeg",
-        alt: "Unity Aqua — liquid cooled, open access & industrial, 261 kWh to 3000 kWh",
+        alt: "Unity Aqua — liquid cooled, open access & industrial, 269 kWh to 3000 kWh",
         href: "/aqua",
       },
       {
         src: "/blogs/ultima%20bolg.jpeg",
-        alt: "Unity Ultima — containerised, utility scale, 3.0 MWh to 6.6 MWh",
+        alt: "Unity Ultima — containerised, utility scale, 3 MWh to 6.25 MWh",
         href: "/ultima",
       },
     ],
@@ -191,7 +191,7 @@ const blogPosts = [
       { type: "h2", text: "Energy, when you need it" },
       {
         type: "p",
-        html: 'UnityESS builds battery storage in <a href="/about">Ghiloth, Rajasthan</a>, from the <a href="/aura" title="UnityESS Aura battery storage, 100-225 kWh">Aura cabinet</a> for commercial sites to the <a href="/ultima" title="UnityESS Ultima utility-scale BESS, 3-6.6 MWh">Ultima container</a> for utility scale. Proven before promised. Always with you. Explore the <a href="/products">UnityESS product range</a>, review our <a href="/projects">Rajasthan deployments in Phalodi and Bikaner</a>, or <a href="/contact">talk to our team</a> about storage for your Rajasthan project.',
+        html: 'UnityESS builds battery storage in <a href="/about">Ghiloth, Rajasthan</a>, from the <a href="/aura" title="UnityESS Aura battery storage, 100-260 kWh">Aura cabinet</a> for commercial sites to the <a href="/ultima" title="UnityESS Ultima utility-scale BESS, 3-6.25 MWh">Ultima container</a> for utility scale. Proven before promised. Always with you. Explore the <a href="/products">UnityESS product range</a>, review our <a href="/projects">Rajasthan deployments in Phalodi and Bikaner</a>, or <a href="/contact">talk to our team</a> about storage for your Rajasthan project.',
       },
       { type: "h2", text: "Related reading" },
       {
@@ -211,9 +211,9 @@ const blogPosts = [
       {
         type: "ul",
         items: [
-          '<a href="/aura" title="UnityESS Aura battery storage, 100-225 kWh">UnityESS Aura (100–225 kWh)</a>: Commercial battery storage for buildings, hotels, <a href="/applications/data-centres">data centres</a> and <a href="/blog/battery-storage-for-ev-charging-in-india">EV charging stations</a>.',
-          '<a href="/aqua" title="UnityESS Aqua battery storage, 250 kWh to 2.5 MWh">UnityESS Aqua (261–3,000 kWh)</a>: Commercial and industrial energy storage designed for <a href="/applications/solar-hybrid">renewable energy integration</a> and open-access applications.',
-          '<a href="/ultima" title="UnityESS Ultima utility-scale BESS, 3-6.6 MWh">UnityESS Ultima (3.0–6.25 MWh current SKU; up to 6.6 MWh in the 4-hour configuration)</a>: Containerised battery storage for <a href="/applications/utility-grid">utility-scale solar, hybrid projects and grid applications</a>.',
+          '<a href="/aura" title="UnityESS Aura battery storage, 100-260 kWh">UnityESS Aura (100–260 kWh)</a>: Commercial battery storage for buildings, hotels, <a href="/applications/data-centres">data centres</a> and <a href="/blog/battery-storage-for-ev-charging-in-india">EV charging stations</a>.',
+          '<a href="/aqua" title="UnityESS Aqua battery storage, 269 kWh to 3,000 kWh">UnityESS Aqua (269–3,000 kWh)</a>: Commercial and industrial energy storage designed for <a href="/applications/solar-hybrid">renewable energy integration</a> and open-access applications.',
+          '<a href="/ultima" title="UnityESS Ultima utility-scale BESS, 3-6.25 MWh">UnityESS Ultima (3–6.25 MWh)</a>: Containerised battery storage for <a href="/applications/utility-grid">utility-scale solar, hybrid projects and grid applications</a>.',
         ],
       },
       {
@@ -251,17 +251,17 @@ const blogPosts = [
     sidebarAds: [
       {
         src: "/blogs/aura%20blog.jpeg",
-        alt: "Unity Aura — air cooled, commercial & industrial, 100 kWh to 225 kWh",
+        alt: "Unity Aura — air cooled, commercial & industrial, 100 kWh to 260 kWh",
         href: "/aura",
       },
       {
         src: "/blogs/aqua%20blog.jpeg",
-        alt: "Unity Aqua — liquid cooled, open access & industrial, 261 kWh to 3000 kWh",
+        alt: "Unity Aqua — liquid cooled, open access & industrial, 269 kWh to 3000 kWh",
         href: "/aqua",
       },
       {
         src: "/blogs/ultima%20bolg.jpeg",
-        alt: "Unity Ultima — containerised, utility scale, 3.0 MWh to 6.6 MWh",
+        alt: "Unity Ultima — containerised, utility scale, 3 MWh to 6.25 MWh",
         href: "/ultima",
       },
     ],
@@ -517,17 +517,17 @@ const blogPosts = [
     sidebarAds: [
       {
         src: "/blogs/aura%20blog.jpeg",
-        alt: "Unity Aura — air cooled, commercial & industrial, 100 kWh to 225 kWh",
+        alt: "Unity Aura — air cooled, commercial & industrial, 100 kWh to 260 kWh",
         href: "/aura",
       },
       {
         src: "/blogs/aqua%20blog.jpeg",
-        alt: "Unity Aqua — liquid cooled, open access & industrial, 261 kWh to 3000 kWh",
+        alt: "Unity Aqua — liquid cooled, open access & industrial, 269 kWh to 3000 kWh",
         href: "/aqua",
       },
       {
         src: "/blogs/ultima%20bolg.jpeg",
-        alt: "Unity Ultima — containerised, utility scale, 3.0 MWh to 6.6 MWh",
+        alt: "Unity Ultima — containerised, utility scale, 3 MWh to 6.25 MWh",
         href: "/ultima",
       },
     ],
@@ -623,9 +623,9 @@ const blogPosts = [
       {
         type: "ul",
         items: [
-          '<strong>Commercial and Industrial:</strong> Hotels, <a href="/applications/hospitals">hospitals</a>, <a href="/applications/data-centres">data centres</a> and <a href="/applications/industrial">factories</a> using <a href="/aura" title="UnityESS Aura battery storage, 100-225 kWh">compact air-cooled battery energy storage system</a> cabinets sized to backup and peak-shaving needs.',
-          '<strong>Heavy industrial and open access:</strong> Larger manufacturers, cement plants and campuses with high energy costs, usually on <a href="/aqua" title="UnityESS Aqua battery storage, 250 kWh to 2.5 MWh">liquid-cooled energy storage systems</a> in the megawatt-hour range.',
-          '<strong>Utility-scale:</strong> <a href="/ultima" title="UnityESS Ultima utility-scale BESS, 3-6.6 MWh">Containerized energy storage systems feeding the grid</a> for frequency regulation, <a href="/applications/solar-hybrid">renewable integration</a> and peak shaving.',
+          '<strong>Commercial and Industrial:</strong> Hotels, <a href="/applications/hospitals">hospitals</a>, <a href="/applications/data-centres">data centres</a> and <a href="/applications/industrial">factories</a> using <a href="/aura" title="UnityESS Aura battery storage, 100-260 kWh">compact air-cooled battery energy storage system</a> cabinets sized to backup and peak-shaving needs.',
+          '<strong>Heavy industrial and open access:</strong> Larger manufacturers, cement plants and campuses with high energy costs, usually on <a href="/aqua" title="UnityESS Aqua battery storage, 269 kWh to 3,000 kWh">liquid-cooled energy storage systems</a> in the megawatt-hour range.',
+          '<strong>Utility-scale:</strong> <a href="/ultima" title="UnityESS Ultima utility-scale BESS, 3-6.25 MWh">Containerized energy storage systems feeding the grid</a> for frequency regulation, <a href="/applications/solar-hybrid">renewable integration</a> and peak shaving.',
         ],
       },
       {
@@ -635,9 +635,9 @@ const blogPosts = [
       {
         type: "ul",
         items: [
-          '<a href="/aura" title="UnityESS Aura battery storage, 100-225 kWh">Aura</a> (air-cooled, 100 to 225 kWh)',
-          '<a href="/aqua" title="UnityESS Aqua battery storage, 250 kWh to 2.5 MWh">Aqua</a> (liquid-cooled, 250 kWh to 2.5 MWh)',
-          '<a href="/ultima" title="UnityESS Ultima utility-scale BESS, 3-6.6 MWh">Ultima</a> (containerized, 3 to 6.6 MWh)',
+          '<a href="/aura" title="UnityESS Aura battery storage, 100-260 kWh">Aura</a> (air-cooled, 100 to 260 kWh)',
+          '<a href="/aqua" title="UnityESS Aqua battery storage, 269 kWh to 3,000 kWh">Aqua</a> (liquid-cooled, 269 kWh to 3,000 kWh)',
+          '<a href="/ultima" title="UnityESS Ultima utility-scale BESS, 3-6.25 MWh">Ultima</a> (containerized, 3 to 6.25 MWh)',
         ],
       },
       { type: "h2", text: "What should you check before buying a BESS?" },
@@ -713,12 +713,12 @@ const blogPosts = [
       },
       {
         src: "/blogs/aqua%20blog.jpeg",
-        alt: "Unity Aqua — liquid cooled, open access & industrial, 261 kWh to 3000 kWh",
+        alt: "Unity Aqua — liquid cooled, open access & industrial, 269 kWh to 3000 kWh",
         href: "/aqua",
       },
       {
         src: "/blogs/ultima%20bolg.jpeg",
-        alt: "Unity Ultima — containerised, utility scale, 3.34 MWh to 5.016 MWh",
+        alt: "Unity Ultima — containerised, utility scale, 3 MWh to 6.25 MWh",
         href: "/ultima",
       },
     ],
@@ -835,12 +835,12 @@ const blogPosts = [
       },
       {
         src: "/blogs/aqua%20blog.jpeg",
-        alt: "Unity Aqua — liquid cooled, open access & industrial, 261 kWh to 3000 kWh",
+        alt: "Unity Aqua — liquid cooled, open access & industrial, 269 kWh to 3000 kWh",
         href: "/aqua",
       },
       {
         src: "/blogs/ultima%20bolg.jpeg",
-        alt: "Unity Ultima — containerised, utility scale, 3.34 MWh to 5.016 MWh",
+        alt: "Unity Ultima — containerised, utility scale, 3 MWh to 6.25 MWh",
         href: "/ultima",
       },
     ],
@@ -1098,17 +1098,17 @@ const blogPosts = [
     sidebarAds: [
       {
         src: "/blogs/aura%20blog.jpeg",
-        alt: "Unity Aura — air cooled, commercial & industrial, 100 kWh to 225 kWh",
+        alt: "Unity Aura — air cooled, commercial & industrial, 100 kWh to 260 kWh",
         href: "/aura",
       },
       {
         src: "/blogs/aqua%20blog.jpeg",
-        alt: "Unity Aqua — liquid cooled, open access & industrial, 261 kWh to 3000 kWh",
+        alt: "Unity Aqua — liquid cooled, open access & industrial, 269 kWh to 3000 kWh",
         href: "/aqua",
       },
       {
         src: "/blogs/ultima%20bolg.jpeg",
-        alt: "Unity Ultima — containerised, utility scale, 3.34 MWh to 5.016 MWh",
+        alt: "Unity Ultima — containerised, utility scale, 3 MWh to 6.25 MWh",
         href: "/ultima",
       },
     ],
@@ -1275,17 +1275,17 @@ const blogPosts = [
     sidebarAds: [
       {
         src: "/blogs/aura%20blog.jpeg",
-        alt: "Unity Aura — air cooled, commercial & industrial, 100 kWh to 225 kWh",
+        alt: "Unity Aura — air cooled, commercial & industrial, 100 kWh to 260 kWh",
         href: "/aura",
       },
       {
         src: "/blogs/aqua%20blog.jpeg",
-        alt: "Unity Aqua — liquid cooled, open access & industrial, 261 kWh to 3000 kWh",
+        alt: "Unity Aqua — liquid cooled, open access & industrial, 269 kWh to 3000 kWh",
         href: "/aqua",
       },
       {
         src: "/blogs/ultima%20bolg.jpeg",
-        alt: "Unity Ultima — containerised, utility scale, 3.34 MWh to 5.016 MWh",
+        alt: "Unity Ultima — containerised, utility scale, 3 MWh to 6.25 MWh",
         href: "/ultima",
       },
     ],
@@ -1399,12 +1399,12 @@ const blogPosts = [
       },
       {
         src: "/blogs/aqua%20blog.jpeg",
-        alt: "Unity Aqua — liquid cooled, open access & industrial, 261 kWh to 3000 kWh",
+        alt: "Unity Aqua — liquid cooled, open access & industrial, 269 kWh to 3000 kWh",
         href: "/aqua",
       },
       {
         src: "/blogs/ultima%20bolg.jpeg",
-        alt: "Unity Ultima — containerised, utility scale, 3.34 MWh to 5.016 MWh",
+        alt: "Unity Ultima — containerised, utility scale, 3 MWh to 6.25 MWh",
         href: "/ultima",
       },
     ],
@@ -1673,7 +1673,7 @@ const blogPosts = [
       },
       {
         type: "p",
-        html: '• <a href="/aura">UnityESS Aura</a> suits commercial and industrial sites that need 100–260 kWh of air-cooled backup: <a href="/applications/hospitals">hospitals</a>, telecom towers, malls, hospitality. Read our detailed <a href="/blog/unityess-aura-commercial-industrial-battery-storage">UnityESS Aura product spotlight</a> for complete specifications.<br/>• <a href="/aqua">UnityESS Aqua</a> suits industrial and open-access consumers running 261 kWh to 3 MWh, liquid-cooled for continuous duty: cold chain, textiles, pharma, <a href="/applications/data-centres">data centres</a>, <a href="/blog/battery-storage-for-ev-charging-in-india">EV charging</a>.<br/>• <a href="/ultima">UnityESS Ultima</a> suits the utility-scale load, 5–6.25 MWh per container, built for ports, railways, mining and <a href="/applications/utility-grid">grid-adjacent heavy industry</a>.',
+        html: '• <a href="/aura">UnityESS Aura</a> suits commercial and industrial sites that need 100–260 kWh of air-cooled backup: <a href="/applications/hospitals">hospitals</a>, telecom towers, malls, hospitality. Read our detailed <a href="/blog/unityess-aura-commercial-industrial-battery-storage">UnityESS Aura product spotlight</a> for complete specifications.<br/>• <a href="/aqua">UnityESS Aqua</a> suits industrial and open-access consumers running 269 kWh to 3,000 kWh, liquid-cooled for continuous duty: cold chain, textiles, pharma, <a href="/applications/data-centres">data centres</a>, <a href="/blog/battery-storage-for-ev-charging-in-india">EV charging</a>.<br/>• <a href="/ultima">UnityESS Ultima</a> suits the utility-scale load, 3–6.25 MWh per container, built for ports, railways, mining and <a href="/applications/utility-grid">grid-adjacent heavy industry</a>.',
       },
       {
         type: "p",

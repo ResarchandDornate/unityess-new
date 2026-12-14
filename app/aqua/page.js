@@ -4,7 +4,7 @@ import ModelSelector from "./ModelSelector";
 export const metadata = {
   title: "Unity Aqua | Battery Energy Storage Solution | UnityESS",
   description:
-    "Unity Aqua is a liquid-cooled battery energy storage solution, 261–3,000 kWh, for industrial & open-access sites in India. www.unityess.ai",
+    "Unity Aqua is a liquid-cooled battery energy storage solution, 269–3,000 kWh, for industrial & open-access sites in India. www.unityess.ai",
   keywords: ["battery energy storage solution", "energy storage solution", "bess"],
   alternates: { canonical: "/aqua/" },
 };
@@ -26,7 +26,7 @@ export default function AquaPage() {
           <div className="eyebrow">UnityESS · Commercial &amp; Industrial Series</div>
           <h1>Aqua</h1>
           <div className="badge-row">
-            <div className="badge"><div className="num">261 – 3000 kWh</div><div className="label">Capacity</div></div>
+            <div className="badge"><div className="num">269 – 3000 kWh</div><div className="label">Capacity</div></div>
             <div className="badge"><div className="num">125 - 1000 kW</div><div className="label">Power</div></div>
             <div className="badge"><div className="num">10,000</div><div className="label">Cycles</div></div>
             <div className="badge"><div className="num">Hybrid</div><div className="label">Solar · Grid · Storage</div></div>
