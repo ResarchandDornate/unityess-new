@@ -12,6 +12,8 @@ export default function Footer() {
         <div>
           <h5>Our Products</h5>
           <ul>
+            <li><a href="/terra" data-hot>Terra</a></li>
+            <li><a href="/dura" data-hot>Dura</a></li>
             <li><a href="/aura" data-hot>Aura</a></li>
             <li><a href="/aqua" data-hot>Aqua</a></li>
             <li><a href="/ultima" data-hot>Ultima</a></li>

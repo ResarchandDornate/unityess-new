@@ -4,7 +4,7 @@ import HomeEffects from "@/components/HomeEffects";
 export const metadata = {
   title: "BESS Manufacturer in India | UnityESS",
   description:
-    "UnityESS is a BESS manufacturer in India building Aura, Aqua & Ultima — LFP battery storage with 8,000+ cycle life. www.unityess.ai",
+    "UnityESS is a BESS manufacturer in India building Terra, Dura, Aura, Aqua & Ultima — LFP battery storage with 8,000+ cycle life. www.unityess.ai",
   keywords: ["UnityESS", "bess", "battery energy storage system"],
   alternates: { canonical: "/" },
 };
@@ -102,11 +102,33 @@ export default function Home() {
           <div className="prod-head">
             <div className="sec-head">
               <div className="eyebrow fade">The Collection</div>
-              <h2 className="h2"><span className="line-mask"><span>Three systems. One family.</span></span></h2>
+              <h2 className="h2"><span className="line-mask"><span>Five systems. One family.</span></span></h2>
             </div>
             <a href="/contact" className="btn ghost reveal" data-hot><span>Not sure which? Ask us</span></a>
           </div>
           <div className="prod-grid g4">
+            <a className="card reveal" href="/terra" data-hot>
+              <div className="media"><img src="/assets/img/terra-card.webp" alt="Unity Terra residential hybrid energy storage system" /></div>
+              <div className="body">
+                <div className="tag">2.64 kWh – 48 kWh</div>
+                <div className="cap">A plug-and-play single-phase hybrid BESS for homes, apartments, villas, shops, and clinics — pairing an inverter and LFP battery with &lt;10 ms switchover and DVT technology.</div>
+                <span className="go">
+                  Discover Terra
+                  <svg width="18" height="12" viewBox="0 0 18 12" fill="none"><path d="M1 6h15M12 1l5 5-5 5" stroke="currentColor" strokeWidth="1.4" /></svg>
+                </span>
+              </div>
+            </a>
+            <a className="card reveal" href="/dura" data-hot>
+              <div className="media"><img src="/assets/img/dura-card.webp" alt="Unity Dura modular three-phase C&I energy storage system" /></div>
+              <div className="body">
+                <div className="tag">90 kWh – 675 kWh</div>
+                <div className="cap">A modular three-phase C&amp;I system built to scale by stacking LFP battery towers, with 0 ms switchover and shared AC input for grid and diesel generators.</div>
+                <span className="go">
+                  Discover Dura
+                  <svg width="18" height="12" viewBox="0 0 18 12" fill="none"><path d="M1 6h15M12 1l5 5-5 5" stroke="currentColor" strokeWidth="1.4" /></svg>
+                </span>
+              </div>
+            </a>
             <a className="card reveal" href="/aura" data-hot>
               <div className="media"><img src="/assets/img/aura.webp?v=4" alt="Unity Aura commercial cabinet" /></div>
               <div className="body">

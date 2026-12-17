@@ -11,6 +11,8 @@ export default function Nav() {
             Our Products
           </a>
           <div className="nav-dropdown">
+            <a href="/terra" data-hot>Terra</a>
+            <a href="/dura" data-hot>Dura</a>
             <a href="/aura" data-hot>Aura</a>
             <a href="/aqua" data-hot>Aqua</a>
             <a href="/ultima" data-hot>Ultima</a>

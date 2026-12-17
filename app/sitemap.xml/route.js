@@ -8,6 +8,8 @@ const BASE_URL = "https://unityess.ai";
 const routes = [
   { path: "/", priority: "1.0", changeFrequency: "weekly" },
   { path: "/products/", priority: "0.9", changeFrequency: "monthly" },
+  { path: "/terra/", priority: "0.9", changeFrequency: "monthly" },
+  { path: "/dura/", priority: "0.9", changeFrequency: "monthly" },
   { path: "/aura/", priority: "0.9", changeFrequency: "monthly" },
   { path: "/aqua/", priority: "0.9", changeFrequency: "monthly" },
   { path: "/ultima/", priority: "0.9", changeFrequency: "monthly" },
