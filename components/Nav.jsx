@@ -1,3 +1,35 @@
+const PRODUCTS = [
+  {
+    name: "Terra",
+    desc: "Home Series · 2.64–48 kWh",
+    href: "/terra",
+    img: "/assets/img/terra-card.webp",
+  },
+  {
+    name: "Dura",
+    desc: "Modular 3-Phase C&I · 90–675 kWh",
+    href: "/dura",
+    img: "/assets/img/dura-card.webp",
+  },
+  {
+    name: "Aura",
+    desc: "Commercial Cabinet · 100–260 kWh",
+    href: "/aura",
+    img: "/assets/img/aura.webp?v=4",
+  },
+  {
+    name: "Aqua",
+    desc: "Industrial & Open Access · 269–3000 kWh",
+    href: "/aqua",
+    img: "/assets/img/aqua.webp?v=4",
+  },
+  {
+    name: "Ultima",
+    desc: "Containerised Utility Scale · 3–6.25 MWh",
+    href: "/ultima",
+    img: "/assets/img/unity-ultima-containerised-utility-system.webp?v=3",
+  },
+];
 
 export default function Nav() {
   return (
@@ -7,15 +39,29 @@ export default function Nav() {
       </a>
       <div className="nav-links">
         <div className="nav-item">
-          <a href="/products" className="hide-sm" data-hot>
+          <a href="/products" className="hide-sm nav-trigger" data-hot>
             Our Products
+            <svg className="nav-chevron" width="11" height="7" viewBox="0 0 11 7" fill="none" aria-hidden="true">
+              <path d="M1.25 1.5 5.5 5.5l4.25-4" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+            </svg>
           </a>
-          <div className="nav-dropdown">
-            <a href="/terra" data-hot>Terra</a>
-            <a href="/dura" data-hot>Dura</a>
-            <a href="/aura" data-hot>Aura</a>
-            <a href="/aqua" data-hot>Aqua</a>
-            <a href="/ultima" data-hot>Ultima</a>
+          <div className="nav-dropdown nav-products-menu">
+            <div className="nav-prod-list">
+              {PRODUCTS.map((p) => (
+                <a className="nav-prod-item" href={p.href} key={p.href} data-hot>
+                  <span className="nav-prod-thumb">
+                    <img src={p.img} alt={p.name} />
+                  </span>
+                  <span className="nav-prod-text">
+                    <span className="nav-prod-title">{p.name}</span>
+                    <span className="nav-prod-sub">{p.desc}</span>
+                  </span>
+                </a>
+              ))}
+            </div>
+            <a className="nav-prod-all" href="/products" data-hot>
+              View Full Range
+            </a>
           </div>
         </div>
         <a href="/how-it-works" className="hide-sm" data-hot>How We Work</a>

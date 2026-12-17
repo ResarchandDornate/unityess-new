@@ -235,6 +235,7 @@ function initMobileNav() {
   const menu = document.createElement("div");
   menu.className = "nav-menu";
   links.forEach((a) => {
+    if (a.classList.contains("nav-prod-all")) return;
     const c = a.cloneNode(true);
     c.classList.remove("hide-sm");
     menu.appendChild(c);
