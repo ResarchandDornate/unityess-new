@@ -58,7 +58,6 @@ export default function DuraPage() {
             <div className="mi"><div className="ml">Architecture</div><div className="mv">Three-phase modular</div></div>
             <div className="mi"><div className="ml">Stacking</div><div className="mv">4–15 modules/tower (up to 3 towers)</div></div>
             <div className="mi"><div className="ml">Switchover</div><div className="mv">Up to 0 ms (no separate ATS)</div></div>
-            <div className="mi"><div className="ml">Solar Input</div><div className="mv">Up to 250 kWp (8 MPPTs &times; 2 strings)</div></div>
             <div className="mi"><div className="ml">Discharge Rate</div><div className="mv">Up to 1C</div></div>
           </div>
 
