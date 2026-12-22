@@ -1,0 +1,10 @@
+:HL["/_next/static/chunks/1cjwli61zvf2f.css","style"]
+:HL["/_next/static/chunks/0brtv8gq51pe4.css","style"]
+:HL["/assets/img/unity-ess-logo.webp?v=4","image"]
+:HL["/assets/img/terra-card.webp","image"]
+:HL["/assets/img/dura-card.webp","image"]
+:HL["/assets/img/aura.webp?v=4","image"]
+:HL["/assets/img/aqua.webp?v=4","image"]
+:HL["/assets/img/unity-ultima-containerised-utility-system.webp?v=3","image"]
+:HL["/assets/img/unityess-cabinet-on-site-at-sunrise.webp","image"]
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"white-paper","param":null,"prefetchHints":0,"slots":{"children":{"name":"slug","param":{"type":"d","key":"voltage-levels-bess","siblings":null},"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}}}},"staleTime":300,"buildId":"xJ6D_9uaUQaia_sEfKUEp"}
