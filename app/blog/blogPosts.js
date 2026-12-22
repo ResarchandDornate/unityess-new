@@ -4,6 +4,345 @@
 // picks up new slugs automatically on the next build.
 const blogPosts = [
   {
+    slug: "bess-cost-in-india",
+    title: "Battery Energy Storage System (BESS) Cost in India 2026",
+    metaTitle: "BESS Cost in India 2026: What Drives the Price",
+    metaDescription:
+      "BESS costs in India have fallen from ₹10.18/kWh to under ₹3/kWh. Here’s what’s driving the price down and what it still depends on.",
+    keyword: "BESS cost in India",
+    secondaryKeywords: [
+      "battery storage system price India",
+      "BESS price per kWh India",
+      "viability gap funding battery storage",
+      "BESS tariff India 2026",
+    ],
+    category: "Industry Insights",
+    date: "2026-12-11",
+    dateLabel: "December 11, 2026",
+    readTime: "4 min read",
+    coverImage: "/assets/img/unityess-containers-on-a-utility-solar-site.webp",
+    excerpt:
+      "BESS costs in India have fallen over 70%—from ₹10.18/kWh in 2022–23 to ₹2.1–2.8/kWh in competitive tenders. See what drives battery storage tariffs, VGF support, and true delivered cost per kWh in 2026.",
+    highlights: [
+      "₹2.1–₹2.8/kWh discovered tariff",
+      "₹4.0–₹7.0/unit ICRA levelized cost",
+      "₹14,500 Cr Cabinet VGF scheme",
+      "40% domestic-content rule",
+    ],
+    sidebarAds: [
+      {
+        src: "/blogs/aura%20blog.jpeg",
+        alt: "Unity Aura — air cooled, commercial & industrial, 100 kWh to 260 kWh",
+        href: "/aura",
+      },
+      {
+        src: "/blogs/aqua%20blog.jpeg",
+        alt: "Unity Aqua — liquid cooled, open access & industrial, 269 kWh to 3000 kWh",
+        href: "/aqua",
+      },
+      {
+        src: "/blogs/ultima%20bolg.jpeg",
+        alt: "Unity Ultima — containerised, utility scale, 3 MWh to 6.25 MWh",
+        href: "/ultima",
+      },
+    ],
+    faqs: [
+      {
+        q: "How much does a BESS cost in India?",
+        a: "ICRA puts the levelized tariff at roughly ₹4.0–7.0 per unit for a 2–4 hour system, down from ₹8.0–9.0 in 2022. Competitively bid tariffs have fallen further still, to around ₹2.1–2.8/kWh depending on assumed cycling rate.",
+      },
+      {
+        q: "Why are BESS prices falling in India?",
+        a: "Falling LFP cell prices, more competitive tender bidding, and new government viability gap funding (VGF) support are the three main drivers, though cell prices partially rebounded in 2026.",
+      },
+      {
+        q: "What is viability gap funding (VGF) for battery storage?",
+        a: "VGF is capital support the government provides to make battery storage projects commercially viable. The original 2023 scheme offered 40% capex support; a June 2025 scheme added ₹5,400 crore for 30 GWh of battery storage; and a Cabinet approval on November 4, 2026 added a further INR 14,500 crore for 92 GWh of grid-scale storage — split into 60 GWh pumped hydro, 30 GWh batteries and 2 GWh emerging storage tech — with a 40% domestic-content requirement.",
+      },
+      {
+        q: "Does a lower levelized tariff always mean a lower effective cost?",
+        a: "No — effective cost per kWh delivered also depends on how many cycles a day the system runs. A system cycling 1.5 times a day costs meaningfully more per kWh than the same system cycling twice a day.",
+      },
+    ],
+    body: [
+      { type: "h2", text: "Quick overview" },
+      {
+        type: "p",
+        html: 'BESS costs in India have fallen sharply. Competitive bidding brought tariffs down from ₹10.18/kWh in 2022-23 to roughly ₹2.1/kWh without <a href="/blog/pli-vs-vgf-scheme-for-battery-storage-india">viability gap funding</a> (VGF), or about ₹2.8/kWh at a realistic 1.5 cycles a day, per a December 2025 Ministry of Power statement. ICRA puts the system tariff at ₹4.0–7.0 per unit for a 2–4 hour use case, down from ₹8.0–9.0 in 2022, with cell prices the biggest swing factor. A new INR 14,500 crore <a href="https://ornatesolar.com/blog/bess-viability-gap-funding-india-2026-14500-crore-scheme-explained" target="_blank" rel="noopener noreferrer">VGF scheme</a>, part of ₹97,600 crore in total project investment, was cleared by the Cabinet on November 4, 2026 for 92 GWh of grid-scale storage &amp; split into 60 GWh of pumped hydro, 30 GWh of batteries and 2 GWh of emerging storage technologies. That builds on a June 2025 scheme that committed ₹5,400 crore specifically to 30 GWh of <a href="/blog/what-is-a-battery-energy-storage-system-bess">battery energy storage system</a> capacity, part of India’s push toward 411 GWh of total energy storage system capacity needed by FY2031-32.',
+      },
+      { type: "h2", text: "How Much Does BESS Cost in India Right Now" },
+      {
+        type: "p",
+        text: "The honest answer is it depends which number you’re reading, because BESS cost gets quoted two different ways — ICRA’s levelized tariff per kWh delivered, and the Ministry of Power’s competitive-bid discovered tariff — and they tell different stories.",
+      },
+      {
+        type: "p",
+        text: "On tariff, ICRA estimates levelized costs have fallen to ₹4.0–7.0 per unit for a typical 2–4 hour storage duration, down from ₹8.0–9.0 per unit in 2022, with cell prices the biggest swing factor.",
+      },
+      {
+        type: "p",
+        html: 'On discovered tariffs — the number that matters most for project economics — the Ministry of Power’s own figures show competitive bidding pulling BESS tariffs down from ₹10.18/kWh in 2022-23 (assuming 2 cycles a day) to around ₹2.1/kWh without <a href="/blog/pli-vs-vgf-scheme-for-battery-storage-india">VGF</a> support, or close to ₹2.8/kWh at a more realistic 1.5 cycles a day, as of a December 2025 ministry statement. That’s a fall of more than 70% in under three years.',
+      },
+      {
+        type: "p",
+        html: '<strong>Note:</strong> The prices mentioned above are indicative market benchmarks for BESS in India, not fixed product prices. Actual BESS pricing may vary from one manufacturer to another depending on battery technology, system capacity, cooling technology, integrated components, features, warranty, installation requirements and project specifications. Therefore, the price of <a href="/products">UnityESS Battery Energy Storage Systems</a> may differ based on the selected configuration and application.',
+      },
+      { type: "h2", text: "What’s Driving the Price Down" },
+      {
+        type: "p",
+        text: "Three forces are doing most of the work:",
+      },
+      {
+        type: "ul",
+        items: [
+          "<strong>Cell prices</strong> — Lithium Iron Phosphate (LFP) cells, the chemistry almost all Indian BESS projects use, have fallen dramatically on the back of global manufacturing overcapacity, even with a recent partial rebound.",
+          "<strong>Competitive bidding</strong> — as more developers bid for fewer, larger tenders, tariffs get bid down toward the real cost of capital and components rather than sitting at whatever a smaller, less competitive market would bear.",
+          '<strong>Direct government support</strong> — on November 4, 2026, the Union Cabinet approved a fresh <a href="https://ornatesolar.com/blog/bess-viability-gap-funding-india-2026-14500-crore-scheme-explained" target="_blank" rel="noopener noreferrer">viability gap funding (VGF) scheme</a> worth INR 14,500 crore, part of ₹97,600 crore in total project investment, for 92 GWh of grid-scale storage — split into 60 GWh of pumped hydro, 30 GWh of batteries and 2 GWh of emerging storage technologies, with a 40% domestic-content requirement on battery projects. This builds on two earlier rounds of support: the original VGF scheme approved in September 2023, which offered 40% capital support toward a 4,000 MWh target by 2030-31, and a June 2025 scheme that committed ₹5,400 crore specifically to 30 GWh of battery storage.',
+        ],
+      },
+      {
+        type: "p",
+        html: 'Together, these schemes are aimed at closing the gap between what storage costs today and what the grid needs: India’s Central Electricity Authority puts the national storage requirement at 411 GWh by FY2031-32, of which 236.22 GWh is expected to be battery storage — on top of state-level pushes like <a href="/blog/rajasthan-battery-energy-storage-policy">Rajasthan’s battery storage policy</a>, which layers its own incentives on top of national VGF support.',
+      },
+      { type: "h2", text: "Why the Sticker Price Isn’t the Whole Story" },
+      {
+        type: "p",
+        text: "A quoted ₹/kWh levelized tariff or a discovered tariff only tells part of the story, because the real economics of BESS depend on how often the system cycles. The Ministry of Power’s own ₹2.1 vs ₹2.8/kWh comparison makes this explicit: the lower figure assumes 2 cycles a day, while the higher, more realistic figure assumes 1.5 — a 33% difference in effective cost purely from utilization. A system that cycles less than planned costs more per kWh delivered, no matter how low its capital cost was.",
+      },
+      {
+        type: "p",
+        html: 'Import costs matter too. LFP cell landed prices in India run roughly $62–67/kWh against about $54.5/kWh in China — a 13–23% premium driven by import duties and logistics, which the new VGF scheme’s 40% domestic-content requirement is explicitly designed to narrow over time by pulling cell and pack manufacturing onshore. <a href="/about">UnityESS systems are engineered and manufactured at Ghiloth, Rajasthan</a> to align directly with India’s domestic ecosystem.',
+      },
+      {
+        type: "p",
+        html: 'See how <a href="/aqua">Unity Aqua</a>’s three-tier liquid-cooled range is built for Indian C&amp;I and open access sites — read our <a href="/blog/unityess-aqua-liquid-cooled-battery-storage-system">UnityESS Aqua open access guide</a> or explore the full range at <a href="/products">www.unityess.ai</a>.',
+      },
+      { type: "h2", text: "What This Means for C&I and Open Access Buyers in India" },
+      {
+        type: "ul",
+        items: [
+          "Don’t compare tariff figures at face value — ask what cycling rate a quoted tariff assumes, since 1.5 vs 2 cycles a day can swing effective cost by a third.",
+          'Expect prices to keep moving. Cell costs rebounded in 2026 after a 2025 low, so <a href="/contact">lock in site sizing and commercial terms</a> rather than waiting indefinitely for a lower number.',
+          "VGF-backed and domestic-content-compliant projects should get cheaper over time as the new scheme pulls manufacturing onshore — worth asking any vendor where their cells are made.",
+        ],
+      },
+      { type: "h2", text: "Related reading" },
+      {
+        type: "ul",
+        items: [
+          '<a href="/blog/pli-vs-vgf-scheme-for-battery-storage-india">PLI vs VGF: How India Pays for Battery Storage Growth</a>',
+          '<a href="/blog/rajasthan-battery-energy-storage-policy">Rajasthan\'s Battery Storage Push: Policy, Incentives and What It Means for BESS Buyers</a>',
+          '<a href="/blog/unityess-aqua-liquid-cooled-battery-storage-system">UnityESS Aqua: Liquid-Cooled Battery Storage for India’s C&amp;I and Open Access</a>',
+          '<a href="/blog/why-data-centers-need-bess">Why Data Centers in India Need to Adopt Battery Energy Storage System</a>',
+          '<a href="/blog/why-bess-is-no-longer-optional-for-india">Why BESS Is No Longer Optional for India\'s Renewable Energy Growth</a>',
+          '<a href="/blog/battery-energy-storage-system-for-industries-in-india">Battery Energy Storage System for 20 Indian Industries That Need to Quit Diesel</a>',
+        ],
+      },
+      { type: "h2", text: "Frequently asked questions" },
+      { type: "h3", text: "How much does a BESS cost in India?" },
+      {
+        type: "p",
+        text: "ICRA puts the levelized tariff at roughly ₹4.0–7.0 per unit for a 2–4 hour system, down from ₹8.0–9.0 in 2022. Competitively bid tariffs have fallen further still, to around ₹2.1–2.8/kWh depending on assumed cycling rate.",
+      },
+      { type: "h3", text: "Why are BESS prices falling in India?" },
+      {
+        type: "p",
+        text: "Falling LFP cell prices, more competitive tender bidding, and new government viability gap funding (VGF) support are the three main drivers, though cell prices partially rebounded in 2026.",
+      },
+      { type: "h3", text: "What is viability gap funding (VGF) for battery storage?" },
+      {
+        type: "p",
+        text: "VGF is capital support the government provides to make battery storage projects commercially viable. The original 2023 scheme offered 40% capex support; a June 2025 scheme added ₹5,400 crore for 30 GWh of battery storage; and a Cabinet approval on November 4, 2026 added a further INR 14,500 crore for 92 GWh of grid-scale storage — split into 60 GWh pumped hydro, 30 GWh batteries and 2 GWh emerging storage tech — with a 40% domestic-content requirement.",
+      },
+      { type: "h3", text: "Does a lower levelized tariff always mean a lower effective cost?" },
+      {
+        type: "p",
+        text: "No — effective cost per kWh delivered also depends on how many cycles a day the system runs. A system cycling 1.5 times a day costs meaningfully more per kWh than the same system cycling twice a day.",
+      },
+    ],
+  },
+  {
+    slug: "why-data-centers-need-bess",
+    title: "Why Data Centers in India Need to Adopt Battery Energy Storage System",
+    metaTitle: "Why Data Centers in India Need to Adopt Battery Energy Storage",
+    metaDescription:
+      "India’s data center boom is outrunning diesel backup and grid capacity. Here’s why BESS is becoming the default answer — and who’s already deploying it.",
+    keyword: "BESS for data centers India",
+    secondaryKeywords: [
+      "battery storage for data centers",
+      "data center power backup India",
+      "data center energy storage",
+      "diesel generator alternative data center",
+    ],
+    category: "Industry Insights",
+    date: "2026-12-07",
+    dateLabel: "December 7, 2026",
+    readTime: "5 min read",
+    coverImage: "/assets/img/solar-energy-for-data-centers.webp",
+    excerpt:
+      "India's data center boom is outrunning diesel generators and grid capacity. Learn how BESS delivers instant ride-through, peak shaving, and renewable integration across 1.7 to 4.2 GWh of projected demand.",
+    highlights: [
+      "1.7 to 4.2 GWh demand by 2032",
+      "Instant sub-20 ms ride-through",
+      "Chennai 1.04 MWh deployment",
+      "Peak shaving & RE integration",
+    ],
+    sidebarAds: [
+      {
+        src: "/blogs/aura%20blog.jpeg",
+        alt: "Unity Aura — air cooled, commercial & industrial, 100 kWh to 260 kWh",
+        href: "/aura",
+      },
+      {
+        src: "/blogs/aqua%20blog.jpeg",
+        alt: "Unity Aqua — liquid cooled, open access & industrial, 269 kWh to 3000 kWh",
+        href: "/aqua",
+      },
+      {
+        src: "/blogs/ultima%20bolg.jpeg",
+        alt: "Unity Ultima — containerised, utility scale, 3 MWh to 6.25 MWh",
+        href: "/ultima",
+      },
+    ],
+    faqs: [
+      {
+        q: "Why do data centers in India need battery energy storage?",
+        a: "Grid power can fluctuate and diesel backup has response-time, emissions and cost limits at data center scale. BESS bridges outages instantly, shaves peak-tariff costs, and makes on-site renewable power usable against a constant data center load.",
+      },
+      {
+        q: "Is BESS replacing diesel generators in data centers?",
+        a: "Not entirely — diesel remains the backstop for extended outages. BESS is increasingly handling the routine dips and short interruptions that diesel used to cover, reducing fuel use and generator wear.",
+      },
+      {
+        q: "Does BESS replace a UPS in a data center?",
+        a: "Not usually. A UPS covers the split-second gap during a power transfer, while BESS works at a larger scale and for longer to bridge extended outages, shave peak-tariff costs and store renewable power. Most data centers run both together, with the UPS handling the instant switch and BESS handling everything beyond it.",
+      },
+      {
+        q: "What was an early data center BESS deployment in India?",
+        a: "One of the first publicly announced examples paired a 500 kW / 1.04 MWh liquid-cooled battery system with 870 kW of rooftop solar at a Chennai IT data center in September 2026.",
+      },
+    ],
+    body: [
+      { type: "h2", text: "Quick overview" },
+      {
+        type: "p",
+        html: 'India’s data center capacity is expanding rapidly to meet AI and cloud demand, and that growth is outrunning what diesel generators and grid connections alone can reliably support. Industry body IESA-CES projects annual battery-module demand of BESS for data centers India rising from about 1.7 GWh in 2025 to roughly 4.2 GWh by 2032, as operators adopt <a href="/blog/what-is-a-battery-energy-storage-system-bess">battery energy storage system</a> (BESS) for backup power, peak shaving and renewable integration. An Indian data center in Chennai commissioned a 1.04 MWh liquid-cooled BESS in September 2026 — one of the first publicly announced deployments of a trend that global operators have already made standard practice.',
+      },
+      { type: "h2", text: "India’s Data Center Boom and Its Power Problem" },
+      {
+        type: "p",
+        html: 'India’s data center capacity is in the middle of a build-out driven by cloud adoption, data localization rules and now AI workloads, with operators and hyperscalers announcing new campuses across Mumbai, Chennai, Hyderabad and Pune at a pace the grid wasn’t originally sized for — forcing a rethink of <a href="/applications/data-centres">BESS for data centers in India</a>. Industry coverage describes this as a genuine reliability problem, not just a capacity one. India’s data center boom needs a new reliability model, because the assumptions that worked for a handful of mid-sized facilities don’t hold at hyperscale density.',
+      },
+      {
+        type: "p",
+        text: "The core issue is that a modern data center cannot tolerate even a brief power interruption, but grid power in much of India still comes with voltage fluctuations and occasional outages that smaller facilities historically absorbed with diesel. At data center scale, that approach runs into three limits at once: diesel’s own reliability and emissions constraints, the grid connection’s finite capacity, and the sheer cost of running backup power as the default rather than the exception.",
+      },
+      { type: "h2", text: "Why Diesel Gensets Are Running Out of Road" },
+      {
+        type: "p",
+        text: "Diesel generators have backed up Indian data centers for two decades, and they still have a role, but three pressures are narrowing it:",
+      },
+      {
+        type: "ul",
+        items: [
+          "<strong>Emissions</strong> — data center diesel use draws increasing regulatory and ESG scrutiny, and multinational tenants now routinely ask operators to show a transition plan away from it.",
+          "<strong>Response time</strong> — a genset takes up to 30 seconds to start and stabilize, a gap a battery system covers instantly, which matters more as server density and the cost of any interruption both rise.",
+          "<strong>Economics</strong> — running diesel for routine grid dips rather than true emergencies burns fuel and maintenance budget on events a battery system handles for a fraction of the cost per event.",
+        ],
+      },
+      {
+        type: "p",
+        html: 'None of this means diesel disappears — it remains the backstop for extended outages. What’s changing is where the first line of defense sits. The same shift is already underway across other <a href="/blog/battery-energy-storage-system-for-industries-in-india">diesel-dependent Indian industries</a>: BESS increasingly covers the routine dips and short interruptions, with diesel reserved for the rare multi-hour event.',
+      },
+      {
+        type: "table",
+        headers: ["Factor", "Diesel Generators", "Battery Storage (BESS)"],
+        rows: [
+          [
+            "Emissions & ESG",
+            "Draws increasing regulatory and ESG scrutiny; multinational tenants now routinely ask for a transition plan away from it",
+            "No on-site emissions & nothing to transition away from",
+          ],
+          [
+            "Response time",
+            "Takes up to 30 seconds to start and stabilize",
+            "Covers a grid interruption instantly",
+          ],
+          [
+            "Economics (routine dips)",
+            "Burns fuel and maintenance budget on events that aren't true emergencies",
+            "Handles the same routine dips for a fraction of the cost per event",
+          ],
+          [
+            "Extended, multi-hour outages",
+            "Remains the last-resort backstop",
+            "Not sized or intended to replace diesel here",
+          ],
+        ],
+      },
+      { type: "h2", text: "What BESS Actually Does for a Data Center" },
+      {
+        type: "p",
+        html: 'A <a href="/how-it-works">battery energy storage system</a> (BESS) earns its place in a data center’s power stack in three distinct ways, not just as a bigger UPS. First, ride-through and backup: a BESS bridges the gap between a grid interruption and generator start instantly, and can carry critical load through short outages without the generator starting at all. Second, peak shaving: a data center’s load is relatively flat but grid tariffs aren’t, so a BESS charged during cheaper hours and discharged during tariff peaks cuts the electricity bill on a predictable daily basis. Third, renewable integration: as data center operators sign power purchase agreements for solar and wind to meet sustainability commitments, storage is what makes that intermittent power usable against a facility’s constant load — the same problem <a href="/blog/unityess-aqua-liquid-cooled-battery-storage-system">open access C&amp;I consumers</a> face elsewhere in Indian industry.',
+      },
+      {
+        type: "p",
+        html: 'Explore <a href="/aura">UnityESS Aura</a> air-cooled, high-cycle-life range (or read our <a href="/blog/unityess-aura-commercial-industrial-battery-storage">UnityESS Aura guide</a>) built for 24/7 duty at <a href="/products">www.unityess.ai</a>.',
+      },
+      { type: "h2", text: "What This Means If You Operate or Plan a Data Center in India" },
+      {
+        type: "ul",
+        items: [
+          "Plan for battery energy storage system infrastructure from the start, not as something you bolt on later. It costs less to build it in now than to add it after the data center is already running.",
+          "If you're already buying solar or wind power, add storage alongside it. Without storage, that renewable power often arrives at the wrong time of day for you to actually use it.",
+          "Pressure to cut diesel use from regulators and from your own tenants is only going to grow. Adopting battery storage early isn't just about reliability, it's a sustainability move too.",
+        ],
+      },
+      { type: "h2", text: "Related reading" },
+      {
+        type: "ul",
+        items: [
+          '<a href="/applications/data-centres">UnityESS BESS Solutions for Data Centres in India</a>',
+          '<a href="/blog/bess-cost-in-india">Battery Energy Storage System (BESS) Cost in India 2026: What Drives the Price</a>',
+          '<a href="/blog/battery-energy-storage-system-for-industries-in-india">Battery Energy Storage System for 20 Indian Industries That Need to Quit Diesel</a>',
+          '<a href="/blog/unityess-aura-commercial-industrial-battery-storage">UnityESS Aura: A Commercial and Industrial Battery Storage System for Business Continuity</a>',
+          '<a href="/blog/unityess-aqua-liquid-cooled-battery-storage-system">UnityESS Aqua: Liquid-Cooled Battery Storage for India’s C&amp;I and Open Access</a>',
+          '<a href="/blog/what-is-a-battery-energy-storage-system-bess">What Is a Battery Energy Storage System (BESS)? A Complete Guide for Beginners</a>',
+        ],
+      },
+      { type: "h2", text: "Frequently asked questions" },
+      { type: "h3", text: "Why do data centers in India need battery energy storage?" },
+      {
+        type: "p",
+        text: "Grid power can fluctuate and diesel backup has response-time, emissions and cost limits at data center scale. BESS bridges outages instantly, shaves peak-tariff costs, and makes on-site renewable power usable against a constant data center load.",
+      },
+      { type: "h3", text: "Is BESS replacing diesel generators in data centers?" },
+      {
+        type: "p",
+        text: "Not entirely — diesel remains the backstop for extended outages. BESS is increasingly handling the routine dips and short interruptions that diesel used to cover, reducing fuel use and generator wear.",
+      },
+      { type: "h3", text: "Does BESS replace a UPS in a data center?" },
+      {
+        type: "p",
+        text: "Not usually. A UPS covers the split-second gap during a power transfer, while BESS works at a larger scale and for longer to bridge extended outages, shave peak-tariff costs and store renewable power. Most data centers run both together, with the UPS handling the instant switch and BESS handling everything beyond it.",
+      },
+      { type: "h3", text: "What was an early data center BESS deployment in India?" },
+      {
+        type: "p",
+        text: "One of the first publicly announced examples paired a 500 kW / 1.04 MWh liquid-cooled battery system with 870 kW of rooftop solar at a Chennai IT data center in September 2026.",
+      },
+      { type: "h2", text: "Energy, when you need it" },
+      {
+        type: "p",
+        html: 'A data center can’t afford a backup system that’s merely theoretical — it needs energy when it needs it, with intelligence behind it, built for the facility and always with it. That’s the standard <a href="/">UnityESS</a> designs to across <a href="/aura">Aura</a>, <a href="/aqua">Aqua</a> and <a href="/ultima">Ultima</a>.',
+      },
+      {
+        type: "p",
+        html: '<a href="/contact">Talk to us at 1800 2026 252</a> about sizing battery storage into your data center’s power design.',
+      },
+    ],
+  },
+  {
     slug: "pli-vs-vgf-scheme-for-battery-storage-india",
     title: "PLI vs VGF: How India Pays for Battery Storage Growth",
     metaTitle: "PLI vs VGF Scheme: How India Pays for Battery Storage Growth",
@@ -304,6 +643,7 @@ const blogPosts = [
           '<a href="/blog/why-bess-is-no-longer-optional-for-india">Why BESS Is No Longer Optional for India\'s Renewable Energy Growth</a>',
           '<a href="/blog/battery-energy-storage-system-for-industries-in-india">Battery Energy Storage System for 20 Indian Industries That Need to Quit Diesel</a>',
           '<a href="/blog/unityess-aqua-liquid-cooled-battery-storage-system">UnityESS Aqua: Liquid-Cooled Battery Storage for India’s C&amp;I and Open Access</a>',
+          '<a href="/blog/bess-cost-in-india">Battery Energy Storage System (BESS) Cost in India 2026: What Drives the Price</a>',
         ],
       },
     ],
@@ -484,491 +824,8 @@ const blogPosts = [
           '<a href="/blog/battery-energy-storage-system-for-industries-in-india">Battery Energy Storage System for 20 Indian Industries That Need to Quit Diesel</a>',
           '<a href="/blog/rajasthan-battery-energy-storage-policy">Rajasthan\'s Battery Storage Push: Policy, Incentives and What It Means for BESS Buyers</a>',
           '<a href="/blog/pli-vs-vgf-scheme-for-battery-storage-india">PLI vs VGF: How India Pays for Battery Storage Growth</a>',
-        ],
-      },
-    ],
-  },
-  {
-    slug: "pli-vs-vgf-scheme-for-battery-storage-india",
-    title: "PLI vs VGF: How India Pays for Battery Storage Growth",
-    metaTitle: "PLI vs VGF Scheme: How India Pays for Battery Storage Growth",
-    metaDescription:
-      "India runs two battery storage schemes, PLI for manufacturing and VGF for projects. Here's what each funds, and why buyers should track both.",
-    keyword: "PLI vs VGF scheme",
-    secondaryKeywords: [
-      "PLI scheme battery storage India",
-      "VGF scheme battery storage India",
-      "BESS government incentives India",
-      "domestic battery manufacturing India",
-    ],
-    category: "Industry Insights",
-    date: "2026-12-14",
-    dateLabel: "December 14, 2026",
-    readTime: "7 min read",
-    coverImage: "/assets/img/unityess-manufacturing-facility-ghiloth-rajasthan.webp",
-    coverAlt: "UnityESS domestic battery energy storage manufacturing facility in Ghiloth, Rajasthan",
-    sidebarAds: [
-      {
-        src: "/blogs/aura%20blog.jpeg",
-        alt: "Unity Aura — air cooled, commercial & industrial, 100 kWh to 260 kWh",
-        href: "/aura",
-      },
-      {
-        src: "/blogs/aqua%20blog.jpeg",
-        alt: "Unity Aqua — liquid cooled, open access & industrial, 269 kWh to 3000 kWh",
-        href: "/aqua",
-      },
-      {
-        src: "/blogs/ultima%20bolg.jpeg",
-        alt: "Unity Ultima — containerised, utility scale, 3 MWh to 6.25 MWh",
-        href: "/ultima",
-      },
-    ],
-    excerpt:
-      "India uses two distinct government schemes to accelerate battery storage: PLI ACC for domestic cell manufacturing and Viability Gap Funding (VGF) for grid-scale projects. Here is what each funds and why C&I buyers should track both.",
-    ctaText: "Looking for domestically manufactured, proven BESS hardware for your site?",
-    ctaLabel: "Talk to Our BESS Experts",
-    ctaHref: "/contact",
-    faqs: [
-      {
-        q: "What is the PLI scheme for battery storage in India?",
-        a: "The PLI ACC scheme is a Rs 18,100 crore government initiative approved in May 2021 to establish 50 GWh of domestic Advanced Chemistry Cell manufacturing capacity. It provides production-linked incentives to eligible battery manufacturers.",
-      },
-      {
-        q: "What is the difference between PLI and VGF?",
-        a: "PLI supports battery manufacturing through production-linked incentives, while VGF provides financial assistance to improve the viability of energy storage projects. PLI supports supply, whereas VGF supports deployment.",
-      },
-      {
-        q: "How much battery manufacturing capacity has been awarded under PLI?",
-        a: "The government has awarded 40 GWh of manufacturing capacity to four beneficiary companies against the overall target of 50 GWh. The Ministry of Heavy Industries reported one 1 GWh plant in pilot production in February 2026.",
-      },
-      {
-        q: "How much battery storage capacity has received VGF support?",
-        a: "The earlier BESS VGF programme supports approximately 43,850 MWh across its Market, CPSU, State and PSDF components. A separate 92 GWh grid-scale energy storage scheme was approved in November 2026, including 30 GWh of battery storage.",
-      },
-      {
-        q: "Can commercial and industrial businesses apply for PLI or VGF funding?",
-        a: "Generally, C&I businesses cannot directly apply for these schemes as ordinary BESS buyers. PLI targets eligible battery manufacturers, while VGF supports eligible grid-scale energy storage projects through the prescribed implementation and bidding mechanisms.",
-      },
-    ],
-    body: [
-      { type: "h2", text: "Quick Answer" },
-      {
-        type: "p",
-        html: 'India uses two different government schemes to accelerate battery manufacturing and energy storage deployment: the Production Linked Incentive (PLI) scheme and <a href="https://ornatesolar.com/blog/bess-viability-gap-funding-india-2026-14500-crore-scheme-explained" target="_blank" rel="noopener noreferrer">Viability Gap Funding</a> (VGF).',
-      },
-      {
-        type: "p",
-        text: "The PLI ACC scheme supports domestic battery cell manufacturing, with an outlay of ₹18,100 crore and a target of 50 GWh. So far, 40 GWh has been awarded to four companies, while one 1 GWh plant has entered pilot production.",
-      },
-      {
-        type: "p",
-        html: 'The <a href="https://ornatesolar.com/blog/bess-viability-gap-funding-india-2026-14500-crore-scheme-explained" target="_blank" rel="noopener noreferrer">VGF scheme</a> supports energy storage projects by providing financial assistance to improve their economic viability. Earlier BESS funding tranches support approximately 43.85 GWh of battery storage. Separately, in November 2026, the Union Cabinet approved ₹14,500 crore for 92 GWh of grid-scale energy storage, including 30 GWh of battery storage.',
-      },
-      {
-        type: "p",
-        text: "In simple terms, PLI supports battery manufacturing, while VGF supports energy storage deployment. The 40% Domestic Content Requirement (DCR) under the November 2026 scheme creates an important connection between the two.",
-      },
-      { type: "h2", text: "What Is the PLI Scheme for Battery Storage in India?" },
-      {
-        type: "p",
-        html: 'The Production Linked Incentive (PLI) scheme for <a href="/blog/what-is-a-battery-energy-storage-system-bess">battery storage system</a> manufacturing is officially known as the National Programme on Advanced Chemistry Cell (ACC) Battery Storage.',
-      },
-      {
-        type: "p",
-        text: "Approved by the Union Cabinet in May 2021, the scheme has a financial outlay of ₹18,100 crore and aims to establish 50 GWh of domestic Advanced Chemistry Cell manufacturing capacity.",
-      },
-      {
-        type: "p",
-        text: "Administered by the Ministry of Heavy Industries, the PLI ACC scheme encourages domestic and international manufacturers to establish large-scale battery manufacturing facilities in India. Its broader objective is to strengthen domestic manufacturing capabilities and reduce dependence on imported battery cells.",
-      },
-      { type: "h2", text: "How Does the PLI ACC Scheme Work?" },
-      {
-        type: "p",
-        text: "Unlike VGF, the PLI scheme does not provide a direct capital grant for building an energy storage project. Instead, it provides incentives to eligible manufacturers based on battery production, sales and domestic value addition.",
-      },
-      {
-        type: "p",
-        text: "The government has awarded 40 GWh of manufacturing capacity to four beneficiary companies across two bidding rounds. As reported by the Ministry of Heavy Industries, these companies had collectively invested ₹3,237 crore and generated 1,118 direct jobs by 31 December 2025.",
-      },
-      {
-        type: "p",
-        text: "However, manufacturing capacity development has progressed more slowly than originally planned. In February 2026, the ministry reported that one beneficiary had established a 1 GWh manufacturing plant and started pilot production in March 2024. The company was still working towards stabilizing operations for full-scale commercial production.",
-      },
-      {
-        type: "p",
-        text: "The ministry identified several implementation challenges:",
-      },
-      {
-        type: "ul",
-        items: [
-          "Limited availability of technology.",
-          "Shortage of skilled manpower.",
-          "Dependence on imported critical equipment and machinery.",
-          "Limited availability of upstream battery components.",
-        ],
-      },
-      {
-        type: "p",
-        text: "These developments highlight the difference between manufacturing capacity awarded by the government and actual operational production capacity.",
-      },
-      { type: "h2", text: "What Is the VGF Scheme for Battery Storage?" },
-      {
-        type: "p",
-        html: '<a href="https://ornatesolar.com/blog/bess-viability-gap-funding-india-2026-14500-crore-scheme-explained" target="_blank" rel="noopener noreferrer">Viability Gap Funding</a> (VGF) is a government financial support mechanism designed to make infrastructure projects commercially viable.',
-      },
-      {
-        type: "p",
-        html: 'In the energy storage sector, VGF helps improve the financial viability of large-scale <a href="/blog/what-is-a-battery-energy-storage-system-bess">Battery Energy Storage System</a> (BESS) projects. This is important because revenue from electricity trading, <a href="/applications/utility-grid">grid balancing and ancillary services</a> may not always be sufficient to support project development independently.',
-      },
-      {
-        type: "p",
-        text: "Unlike PLI, which supports manufacturers, VGF provides financial assistance to eligible energy storage projects.",
-      },
-      { type: "h2", text: "How Has VGF Support for Battery Storage Expanded?" },
-      {
-        type: "p",
-        text: "India's earlier BESS VGF programme has expanded through three major funding stages.",
-      },
-      { type: "h3", text: "1. September 2023: Initial VGF Approval" },
-      {
-        type: "p",
-        text: "The Union Cabinet approved VGF support for developing 4,000 MWh of Battery Energy Storage Systems by 2030–31. The scheme had a total outlay of ₹9,400 crore, including ₹3,760 crore in budgetary support, providing financial assistance of up to 40% of the capital cost.",
-      },
-      { type: "h3", text: "2. 2024: Expansion to 13,850 MWh" },
-      {
-        type: "p",
-        text: "Following a significant decline in battery prices, the Ministry of Power extended support to 13,850 MWh of BESS capacity across the Market, CPSU and State components, enabling the government to support more storage capacity within the existing budgetary support.",
-      },
-      { type: "h3", text: "3. June 2025: Additional 30 GWh Through PSDF" },
-      {
-        type: "p",
-        html: 'The Ministry of Power extended VGF support for another 30 GWh of BESS capacity through the Power System Development Fund (PSDF). The financial support totals ₹5,400 crore, calculated at ₹18 lakh per MWh (for instance, see how <a href="/blog/rajasthan-battery-energy-storage-policy">Rajasthan\'s BESS policy and tenders</a> leverage PSDF VGF):',
-      },
-      {
-        type: "ul",
-        items: [
-          "25 GWh was allocated across 15 states.",
-          "5 GWh was allocated to NTPC.",
-        ],
-      },
-      {
-        type: "p",
-        text: "According to the Central Electricity Authority (CEA), the earlier BESS VGF programme supports approximately 43,850 MWh of storage across these components.",
-      },
-      { type: "h3", text: "November 2026: New ₹14,500 Crore VGF Scheme for 92 GWh" },
-      {
-        type: "p",
-        text: "On 4 November 2026, the Union Cabinet approved a separate Viability Gap Funding scheme for developing 92 GWh of grid-scale energy storage capacity. With financial support of ₹14,500 crore, the scheme will cover FY 2026–27 to FY 2030–31 and is backed by an estimated total investment of ₹97,600 crore.",
-      },
-      {
-        type: "p",
-        text: "The approved capacity is divided into three categories:",
-      },
-      {
-        type: "ul",
-        items: [
-          "60 GWh of pumped storage projects.",
-          "30 GWh of Battery Energy Storage Systems.",
-          "2 GWh of emerging energy storage technologies.",
-        ],
-      },
-      {
-        type: "p",
-        text: "The scheme will allocate capacity through tariff-based competitive bidding. It also introduces a minimum 40% Domestic Content Requirement for BESS projects, encouraging the use of domestically manufactured batteries and supporting India's energy storage manufacturing ecosystem.",
-      },
-      {
-        type: "p",
-        text: "Importantly, the 92 GWh approval is a separate scheme from the earlier BESS VGF tranches. Its 92 GWh capacity should not be added to the earlier 43.85 GWh figure without distinguishing the technologies and funding programmes involved.",
-      },
-      { type: "h2", text: "PLI vs VGF: What Is the Difference?" },
-      {
-        type: "p",
-        text: "Although both schemes support India's energy storage ambitions, they address different parts of the value chain.",
-      },
-      {
-        type: "table",
-        headers: ["Comparison", "PLI ACC Scheme", "VGF Scheme"],
-        rows: [
-          ["Administering ministry", "Ministry of Heavy Industries", "Ministry of Power"],
-          ["Main objective", "Develop domestic battery manufacturing", "Accelerate energy storage project deployment"],
-          ["What it supports", "Advanced Chemistry Cell manufacturing", "Grid-scale energy storage projects"],
-          ["Financial mechanism", "Production-linked incentives", "Viability gap financial assistance"],
-          ["Approved scale", "₹18,100 crore for a 50 GWh target", "Earlier BESS support of 43.85 GWh; separate November 2026 scheme of 92 GWh"],
-          ["Eligible participants", "Battery manufacturers", "Eligible public and private sector project entities"],
-          ["Current progress", "40 GWh awarded; one 1 GWh plant in pilot production", "Multiple BESS funding tranches and a new 92 GWh grid-scale approval"],
-        ],
-      },
-      {
-        type: "p",
-        text: "The key difference is straightforward: PLI strengthens the supply side by encouraging battery manufacturing, whereas VGF strengthens the demand side by supporting energy storage infrastructure.",
-      },
-      { type: "h2", text: "How Are PLI and VGF Connected?" },
-      {
-        type: "p",
-        text: "The connection between the two schemes is India's push towards domestic battery manufacturing. The November 2026 VGF scheme introduces a minimum 40% Domestic Content Requirement for supported BESS projects, meaning eligible projects must meet the specified domestic content requirement for their batteries.",
-      },
-      {
-        type: "p",
-        text: "For this policy to work effectively, India needs sufficient domestic manufacturing capacity to supply batteries for upcoming storage projects. This is where the PLI ACC scheme becomes important. While PLI encourages manufacturers to establish domestic battery production facilities, VGF creates demand for energy storage projects that can use domestically manufactured batteries.",
-      },
-      {
-        type: "p",
-        text: "However, there is an implementation challenge. Although 40 GWh of manufacturing capacity has been awarded under PLI, the Ministry of Heavy Industries reported only 1 GWh of installed capacity in its February 2026 update. This difference between awarded capacity and operational manufacturing capacity makes actual production progress an important indicator for India's energy storage industry.",
-      },
-      { type: "h2", text: "What Do PLI and VGF Mean for Businesses Buying BESS?" },
-      {
-        type: "p",
-        html: '<a href="/applications/industrial">Commercial and industrial (C&amp;I) businesses</a> generally do not apply directly for the PLI ACC scheme or the grid-scale VGF programme. However, these government policies can influence the battery storage market, domestic manufacturing ecosystem and availability of storage solutions.',
-      },
-      {
-        type: "p",
-        text: "Businesses evaluating a Battery Energy Storage System should consider the following factors:",
-      },
-      { type: "h3", text: "1. Verify Domestic Manufacturing" },
-      {
-        type: "p",
-        html: 'Check where the battery cells, battery packs and other major system components are manufactured. Do not rely only on a Made in India label. Review our <a href="/about">Ghiloth, Rajasthan manufacturing facility and joint venture track record</a> to see how domestic assembly and validation work in practice.',
-      },
-      { type: "h3", text: "2. Check Actual Manufacturing Capacity" },
-      {
-        type: "p",
-        html: 'A company\'s announced or awarded manufacturing capacity does not necessarily represent operational production. Look for evidence of actual manufacturing and commercial supply, including <a href="/projects">commissioned field deployments</a>.',
-      },
-      { type: "h3", text: "3. Evaluate Battery Technology and Safety" },
-      {
-        type: "p",
-        html: 'Consider battery chemistry, Battery Management Systems (BMS), thermal management, system protection and performance specifications when evaluating a BESS solution. Explore how <a href="/how-it-works">UnityESS integrates 314Ah LFP cells, 3-tier BMS, and EMS</a> across our <a href="/products">product range</a>.',
-      },
-      { type: "h3", text: "4. Assess Long-Term Support" },
-      {
-        type: "p",
-        html: 'Evaluate the manufacturer\'s technical capabilities, product warranties, <a href="/contact" title="Talk to UnityESS engineering and support">system monitoring, service network</a> and availability of replacement components. As India\'s energy storage market develops, domestic manufacturing and reliable system integration will become increasingly important considerations for businesses.',
-      },
-      { type: "h2", text: "Frequently Asked Questions" },
-      { type: "h3", text: "1. What is the PLI scheme for battery storage in India?" },
-      {
-        type: "p",
-        text: "The PLI ACC scheme is a ₹18,100 crore government initiative approved in May 2021 to establish 50 GWh of domestic Advanced Chemistry Cell manufacturing capacity. It provides production-linked incentives to eligible battery manufacturers.",
-      },
-      { type: "h3", text: "2. What is the difference between PLI and VGF?" },
-      {
-        type: "p",
-        text: "PLI supports battery manufacturing through production-linked incentives, while VGF provides financial assistance to improve the viability of energy storage projects. PLI supports supply, whereas VGF supports deployment.",
-      },
-      { type: "h3", text: "3. How much battery manufacturing capacity has been awarded under PLI?" },
-      {
-        type: "p",
-        text: "The government has awarded 40 GWh of manufacturing capacity to four beneficiary companies against the overall target of 50 GWh. The Ministry of Heavy Industries reported one 1 GWh plant in pilot production in February 2026.",
-      },
-      { type: "h3", text: "4. How much battery storage capacity has received VGF support?" },
-      {
-        type: "p",
-        text: "The earlier BESS VGF programme supports approximately 43,850 MWh across its Market, CPSU, State and PSDF components. A separate 92 GWh grid-scale energy storage scheme was approved in November 2026, including 30 GWh of battery storage.",
-      },
-      { type: "h3", text: "5. Can commercial and industrial businesses apply for PLI or VGF funding?" },
-      {
-        type: "p",
-        text: "Generally, C&I businesses cannot directly apply for these schemes as ordinary BESS buyers. PLI targets eligible battery manufacturers, while VGF supports eligible grid-scale energy storage projects through the prescribed implementation and bidding mechanisms.",
-      },
-      { type: "h2", text: "Energy with Intelligence" },
-      {
-        type: "p",
-        html: 'India\'s <a href="/">energy storage solution</a> growth depends on two important developments: building domestic battery manufacturing capacity and accelerating the deployment of reliable energy storage systems.',
-      },
-      {
-        type: "p",
-        html: 'PLI and VGF address these requirements from different directions, helping strengthen the country\'s energy storage ecosystem. Explore how <a href="/products">UnityESS\'s Made-in-India BESS lineup</a> supports commercial, industrial and utility-scale deployments, or <a href="/contact">talk to our engineering team</a>.',
-      },
-      { type: "h2", text: "Related reading" },
-      {
-        type: "ul",
-        items: [
-          '<a href="/blog/what-is-a-battery-energy-storage-system-bess">What Is a Battery Energy Storage System (BESS)? A Complete Guide for Beginners</a>',
-          '<a href="/blog/rajasthan-battery-energy-storage-policy">Rajasthan\'s Battery Storage Push: Policy, Incentives and What It Means for BESS Buyers</a>',
-          '<a href="/blog/why-bess-is-no-longer-optional-for-india">Why BESS Is No Longer Optional for India\'s Renewable Energy Growth</a>',
-          '<a href="/blog/battery-energy-storage-system-for-industries-in-india">Battery Energy Storage System for 20 Indian Industries That Need to Quit Diesel</a>',
-          '<a href="/blog/unityess-aqua-liquid-cooled-battery-storage-system">UnityESS Aqua: Liquid-Cooled Battery Storage for India’s C&amp;I and Open Access</a>',
-        ],
-      },
-    ],
-  },
-  {
-    slug: "unityess-aqua-liquid-cooled-battery-storage-system",
-    title: "UnityESS Aqua: Liquid-Cooled Battery Storage for India’s C&I and Open Access",
-    metaTitle: "UnityESS Aqua: Liquid-Cooled Battery Storage System India",
-    metaDescription:
-      "UnityESS Aqua is a liquid-cooled battery storage system built for Indian open access and C&I sites.",
-    keyword: "liquid cooled battery storage system",
-    secondaryKeywords: [
-      "UnityESS Aqua battery storage system",
-      "commercial and industrial battery storage India",
-      "open access battery storage India",
-      "BESS for open access consumers",
-    ],
-    category: "Product Spotlight",
-    date: "2026-12-02",
-    dateLabel: "December 2, 2026",
-    readTime: "6 min read",
-    coverImage: "/assets/img/aqua.webp",
-    coverAlt: "UnityESS Aqua liquid-cooled battery energy storage system for C&I and open access",
-    sidebarAds: [
-      {
-        src: "/blogs/aura%20blog.jpeg",
-        alt: "Unity Aura — air cooled, commercial & industrial, 100 kWh to 260 kWh",
-        href: "/aura",
-      },
-      {
-        src: "/blogs/aqua%20blog.jpeg",
-        alt: "Unity Aqua — liquid cooled, open access & industrial, 269 kWh to 3000 kWh",
-        href: "/aqua",
-      },
-      {
-        src: "/blogs/ultima%20bolg.jpeg",
-        alt: "Unity Ultima — containerised, utility scale, 3 MWh to 6.25 MWh",
-        href: "/ultima",
-      },
-    ],
-    excerpt:
-      "UnityESS Aqua brings liquid-cooled LFP battery storage (269 kWh to 3,000 kWh across 415V, 690V and 800V tiers) built specifically for India's open access consumers and heavy C&I sites.",
-    ctaText: "Looking for the right Aqua voltage tier for your open access or industrial site?",
-    ctaLabel: "Talk to Our BESS Experts",
-    ctaHref: "/contact",
-    faqs: [
-      {
-        q: "What is UnityESS Aqua?",
-        a: "UnityESS Aqua is a liquid-cooled battery energy storage system for India's commercial, industrial and open access consumers, available in three voltage tiers — Aqua 4 (415V), Aqua 6 (690V) and Aqua 8 (800V) — with capacity from 269 kWh per unit up to 3,000 kWh (3 MWh) per site.",
-      },
-      {
-        q: "How is Aqua different from UnityESS Aura?",
-        a: "Aura is an air-cooled line for standard C&I sites such as factories, hospitals and campuses. Aqua is liquid-cooled and purpose-built for open access applications and larger industrial sites that need higher discharge rates and tighter thermal control.",
-      },
-      {
-        q: "Why does liquid cooling matter for battery storage in India?",
-        a: "It keeps cell temperatures far more uniform than air cooling, which matters in Indian heat — extending system life by 20–23%, cutting cooling energy use by 40–60%, and containing thermal faults more effectively.",
-      },
-      {
-        q: "What is open access, and why does it need storage?",
-        a: "Under India's Green Energy Open Access Rules, 2022, C&I consumers above 100 kW contracted demand can buy renewable power directly from a generator. Since that power arrives at midday but is needed in the evening, storage like Aqua is what makes the contract usable in full.",
-      },
-      {
-        q: "How long does an Aqua system last?",
-        a: "Aqua is rated for 10,000 charge-discharge cycles — roughly 27 years if used once a day — and carries the key international safety certifications for battery storage systems.",
-      },
-    ],
-    body: [
-      { type: "h2", text: "Quick overview" },
-      {
-        type: "p",
-        html: 'UnityESS <a href="/aqua">Aqua</a> is liquid-cooled battery energy storage built for India’s open access consumers and large commercial and industrial (C&amp;I) sites. It comes in three voltage tiers — Aqua 4 (415V), Aqua 6 (690V) and Aqua 8 (800V) along with single-unit capacity from 269 kWh up to 836 kWh, paralleling to a total system capacity of up to 3,000 kWh (3 MWh) per installation. Liquid cooling keeps cell temperatures uniform across the pack, which is what lets Aqua hold a 10,000-cycle lifespan and discharge reliably even in Indian summer heat. Aqua exists for one specific Indian problem. Open access and captive consumers who buy renewable power directly from a generator now often have to install storage to make that power usable on their own schedule.',
-      },
-      { type: "h2", text: "What Is UnityESS Aqua?" },
-      {
-        type: "p",
-        html: '<a href="/aqua">Aqua</a> is a liquid-cooled energy storage system, sitting alongside the air-cooled <a href="/aura">Aura</a> (for standard C&amp;I sites) and the larger <a href="/ultima">Ultima</a> (for utility-scale projects). Aqua is built specifically for open access and <a href="/applications/industrial">large industrial sites</a>, storing renewable energy bought through open access or captive arrangements, then delivering it whenever the site needs it instead of letting it go to waste.',
-      },
-      {
-        type: "p",
-        html: 'Each unit combines a liquid cooling system with a <a href="/how-it-works">smart battery management system</a> and built-in fire and flood detection, so it can run safely in temperatures from -30°C to 55°C — covering everything from Indian winters to peak summer heat.',
-      },
-      { type: "h2", text: "Why Liquid Cooling Matters for Indian Sites" },
-      {
-        type: "p",
-        text: "Most small-site batteries in India still use air cooling systems that are cheap, but struggle with uneven temperatures across a big pack and poor performance once ambient temperatures climb past 40°C, which is routine across much of India for months.",
-      },
-      {
-        type: "p",
-        text: "Liquid cooling circulates a coolant mix directly around each module, holding cell-to-cell temperature far more uniform than air can. Comparable liquid-cooled systems have shown system life can be extended by up to 23% and cooling energy use cut 50–60% versus air-cooled equivalents, alongside better containment of thermal runaway. For a site cycling Aqua daily for years, that gap compounds into lower lifetime cost per kWh delivered.",
-      },
-      { type: "h2", text: "Aqua 4, 6 and 8: Three Voltage Tiers, Compared" },
-      {
-        type: "table",
-        headers: ["Model", "Output voltage", "Single-unit capacity", "AC rated power", "Best for"],
-        rows: [
-          ["Aqua 4", "415V", "269 kWh / 430 kWh / 539 kWh", "125 / 250 kW", "Mid-size factories and businesses"],
-          ["Aqua 6", "690V", "430 kWh / 860 kWh", "215 kW", "Larger industrial plants"],
-          ["Aqua 8", "800V", "430 kWh / 860 kWh", "215 kW", "Large open access and heavy-industry sites"],
-        ],
-      },
-      {
-        type: "p",
-        html: 'All three tiers share the same battery cells, liquid cooling, over 94% round-trip efficiency, and 10,000-cycle lifespan, and multiple units can be connected together on one site to reach a total capacity of up to 3,000 kWh. How long a system backs up a site for typically 2 to 4 hours depends on how it’s configured, so the same hardware can be tuned to a site’s load pattern instead of forcing a buyer into one fixed runtime. For the engineering reasoning behind splitting one product into three voltage tiers rather than one, see the UnityESS <a href="/white-paper/voltage-levels-bess">white paper on why voltage levels matter in BESS design</a>.',
-      },
-      { type: "h2", text: "Built for India’s Open Access Boom" },
-      {
-        type: "p",
-        html: '<a href="/blog/rajasthan-battery-energy-storage-policy" title="Green energy open access storage policy in India">Green energy open access</a> lets a C&amp;I consumer with contracted demand above 100 kW buy renewable power directly from a generator, bypassing the local DISCOM. It has grown quickly, surpassing 30 GW nationally as of 2025, delivering 20–30% savings over grid tariffs in states like Karnataka, Tamil Nadu and Gujarat.',
-      },
-      {
-        type: "p",
-        html: 'The catch is timing in <a href="/applications/solar-hybrid">open access solar</a> typically over-produces between 11 AM and 3 PM, while C&amp;I grid tariffs during the evening peak run 25–40% higher than daytime rates. <a href="/aqua">Aqua</a> closes that gap by storing the midday surplus and discharging it through the expensive evening hours, so the contract gets used in full instead of wasting part of its value.',
-      },
-      {
-        type: "p",
-        text: "Maharashtra has gone further still: a revised 2026 MERC tariff order now restricts solar banking and consumption to the same 9 AM–5 PM window the power was generated in, so energy that isn’t consumed or stored within those hours can no longer be drawn back later. For open access sites in the state, on-site storage is no longer a margin play. It is what lets a solar contract keep its value at all.",
-      },
-      { type: "h2", text: "Where Aqua Fits in a Fast-Filling Market" },
-      {
-        type: "p",
-        html: '<a href="/aqua">Liquid-cooled C&amp;I storage</a> is quickly becoming the norm in India rather than a niche option, with several new suppliers entering the market over the past year or two — most offering just one fixed size and voltage option.',
-      },
-      {
-        type: "p",
-        text: "Aqua’s advantage is choice within one family: three power tiers under a single product line, so a site doesn’t need to switch suppliers as it grows — it simply adds another Aqua unit in the tier that already matches its connection.",
-      },
-      {
-        type: "p",
-        html: 'See which Aqua tier fits your site’s voltage class — explore the full range at <a href="/products">unityess.ai</a>.',
-      },
-      { type: "h2", text: "What This Means If You’re Buying for a C&I or Open Access Site" },
-      {
-        type: "ul",
-        items: [
-          'Match the tier to your site’s electrical connection, not just how much power you need — <a href="/contact">our team can confirm which Aqua tier fits your site</a>.',
-          "Size for your solar surplus, not your peak demand — what matters is how much midday power you need to store, not your maximum draw.",
-          "Liquid cooling pays off most for sites that run their storage hard every day — frequent cycling and hot climates are exactly where it earns its keep.",
-        ],
-      },
-      { type: "h2", text: "Frequently Asked Questions" },
-      { type: "h3", text: "What is UnityESS Aqua?" },
-      {
-        type: "p",
-        html: 'UnityESS Aqua is a <a href="/aqua">liquid-cooled battery energy storage system</a> for India’s commercial, industrial and open access consumers, available in three voltage tiers — Aqua 4 (415V), Aqua 6 (690V) and Aqua 8 (800V) — with capacity from 269 kWh per unit up to 3,000 kWh (3 MWh) per site.',
-      },
-      { type: "h3", text: "How is Aqua different from UnityESS Aura?" },
-      {
-        type: "p",
-        html: '<a href="/aura">Aura</a> is our air-cooled line for standard C&amp;I sites such as factories, hospitals and campuses (read our <a href="/blog/unityess-aura-commercial-industrial-battery-storage">UnityESS Aura product spotlight</a>). Aqua is liquid-cooled and purpose-built for open access applications and larger industrial sites that need higher discharge rates and tighter thermal control.',
-      },
-      { type: "h3", text: "Why does liquid cooling matter for battery storage in India?" },
-      {
-        type: "p",
-        text: "It keeps cell temperatures far more uniform than air cooling, which matters in Indian heat — extending system life by 20–23%, cutting cooling energy use 40–60%, and containing thermal faults more effectively.",
-      },
-      { type: "h3", text: "What is open access, and why does it need storage?" },
-      {
-        type: "p",
-        text: "Under India’s Green Energy Open Access Rules, 2022, C&I consumers above 100 kW contracted demand can buy renewable power directly from a generator. Since that power arrives at midday but is needed in the evening, storage like Aqua is what makes the contract usable in full.",
-      },
-      { type: "h3", text: "How long does an Aqua system last?" },
-      {
-        type: "p",
-        text: "Aqua is rated for 10,000 charge-discharge cycles — roughly 27 years if used once a day — and carries the key international safety certifications for battery storage systems.",
-      },
-      { type: "h2", text: "Proven before promised" },
-      {
-        type: "p",
-        html: 'Aqua carries the same engineering discipline <a href="/">UnityESS</a> applies across Aura and Ultima into India’s toughest open access and industrial sites. <a href="/contact">Talk to us at 1800 2026 252</a> about which Aqua tier fits your site, or download the <a href="/assets/datasheets/aqua.pdf" target="_blank" rel="noopener noreferrer">UnityESS Aqua datasheet</a>.',
-      },
-      { type: "h2", text: "Related reading" },
-      {
-        type: "ul",
-        items: [
-          '<a href="/white-paper/voltage-levels-bess">Why Voltage Levels Matter in Battery Energy Storage Systems (White Paper)</a>',
-          '<a href="/blog/unityess-aura-commercial-industrial-battery-storage">UnityESS Aura: A Commercial and Industrial Battery Storage System for Business Continuity</a>',
-          '<a href="/blog/battery-energy-storage-system-for-industries-in-india">Battery Energy Storage System for 20 Indian Industries That Need to Quit Diesel</a>',
-          '<a href="/blog/rajasthan-battery-energy-storage-policy">Rajasthan\'s Battery Storage Push: Policy, Incentives and What It Means for BESS Buyers</a>',
-          '<a href="/blog/pli-vs-vgf-scheme-for-battery-storage-india">PLI vs VGF: How India Pays for Battery Storage Growth</a>',
+          '<a href="/blog/bess-cost-in-india">Battery Energy Storage System (BESS) Cost in India 2026: What Drives the Price</a>',
+          '<a href="/blog/why-data-centers-need-bess">Why Data Centers in India Need to Adopt Battery Energy Storage System</a>',
         ],
       },
     ],
@@ -1169,6 +1026,7 @@ const blogPosts = [
         items: [
           '<a href="https://ornatesolar.com/blog/bess-viability-gap-funding-india-2026-14500-crore-scheme-explained" title="BESS VGF scheme India 2026 explained" target="_blank" rel="noopener noreferrer">BESS Viability Gap Funding: India\'s Rs 14,500 crore scheme explained</a>',
           '<a href="/blog/pli-vs-vgf-scheme-for-battery-storage-india">PLI vs VGF: How India Pays for Battery Storage Growth</a>',
+          '<a href="/blog/bess-cost-in-india">Battery Energy Storage System (BESS) Cost in India 2026: What Drives the Price</a>',
           '<a href="/blog/why-bess-is-no-longer-optional-for-india">Why BESS is no longer optional for India\'s renewable growth (Rajasthan curtailment analysis)</a>',
           '<a href="/blog/unityess-aqua-liquid-cooled-battery-storage-system">UnityESS Aqua: Liquid-Cooled Battery Storage for India’s C&amp;I and Open Access</a>',
           '<a href="/blog/what-is-a-battery-energy-storage-system-bess">What Is a Battery Energy Storage System (BESS)? A Complete Guide for Beginners</a>',
@@ -1633,6 +1491,8 @@ const blogPosts = [
           '<a href="/blog/pli-vs-vgf-scheme-for-battery-storage-india">PLI vs VGF: How India Pays for Battery Storage Growth</a>',
           '<a href="/blog/unityess-aqua-liquid-cooled-battery-storage-system">UnityESS Aqua: Liquid-Cooled Battery Storage for India’s C&amp;I and Open Access</a>',
           '<a href="/blog/rajasthan-battery-energy-storage-policy">Rajasthan\'s Battery Storage Push: Policy, Incentives and What It Means for BESS Buyers</a>',
+          '<a href="/blog/bess-cost-in-india">Battery Energy Storage System (BESS) Cost in India 2026: What Drives the Price</a>',
+          '<a href="/blog/why-data-centers-need-bess">Why Data Centers in India Need to Adopt Battery Energy Storage System</a>',
         ],
       },
       { type: "h2", text: "Frequently Asked Questions" },
@@ -2051,7 +1911,7 @@ const blogPosts = [
       },
       {
         type: "p",
-        html: 'Share your facility’s load profile, required backup duration and operating details with the UnityESS team to assess the right configuration. <a href="/aura">Explore UnityESS Aura</a> and <a href="/contact">request a consultation</a>.',
+        html: 'Share your facility’s load profile, required backup duration and operating details with the UnityESS team to assess the right configuration. <a href="/aura">Explore UnityESS Aura</a>, read <a href="/blog/why-data-centers-need-bess">why Indian data centers are adopting BESS</a>, or <a href="/contact">request a consultation</a>.',
       },
     ],
   },
@@ -2648,7 +2508,7 @@ const blogPosts = [
       },
       {
         type: "p",
-        html: '• <a href="/aura">UnityESS Aura</a> suits commercial and industrial sites that need 100–260 kWh of air-cooled backup: <a href="/applications/hospitals">hospitals</a>, telecom towers, malls, hospitality. Read our detailed <a href="/blog/unityess-aura-commercial-industrial-battery-storage">UnityESS Aura product spotlight</a> for complete specifications.<br/>• <a href="/aqua">UnityESS Aqua</a> suits industrial and open-access consumers running 269 kWh to 3,000 kWh, liquid-cooled for continuous duty: cold chain, textiles, pharma, <a href="/applications/data-centres">data centres</a>, <a href="/blog/battery-storage-for-ev-charging-in-india">EV charging</a>. See our <a href="/blog/unityess-aqua-liquid-cooled-battery-storage-system">UnityESS Aqua liquid-cooled BESS guide</a> for voltage tiers and open-access sizing.<br/>• <a href="/ultima">UnityESS Ultima</a> suits the utility-scale load, 3–6.25 MWh per container, built for ports, railways, mining and <a href="/applications/utility-grid">grid-adjacent heavy industry</a>.',
+        html: '• <a href="/aura">UnityESS Aura</a> suits commercial and industrial sites that need 100–260 kWh of air-cooled backup: <a href="/applications/hospitals">hospitals</a>, telecom towers, malls, hospitality. Read our detailed <a href="/blog/unityess-aura-commercial-industrial-battery-storage">UnityESS Aura product spotlight</a> for complete specifications.<br/>• <a href="/aqua">UnityESS Aqua</a> suits industrial and open-access consumers running 269 kWh to 3,000 kWh, liquid-cooled for continuous duty: cold chain, textiles, pharma, <a href="/applications/data-centres">data centres</a> (<a href="/blog/why-data-centers-need-bess">see why Indian data centers need BESS</a>), <a href="/blog/battery-storage-for-ev-charging-in-india">EV charging</a>. See our <a href="/blog/unityess-aqua-liquid-cooled-battery-storage-system">UnityESS Aqua liquid-cooled BESS guide</a> for voltage tiers and <a href="/blog/bess-cost-in-india">2026 BESS cost drivers in India</a>.<br/>• <a href="/ultima">UnityESS Ultima</a> suits the utility-scale load, 3–6.25 MWh per container, built for ports, railways, mining and <a href="/applications/utility-grid">grid-adjacent heavy industry</a>.',
       },
       {
         type: "p",
