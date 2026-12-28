@@ -1,5 +1,6 @@
 import "./kc.css";
 import { getAllPosts } from "./blogPosts";
+import { getPostHref } from "./postUrl";
 import KnowledgeCentreGrid from "./KnowledgeCentreGrid";
 import NewsletterForm from "./NewsletterForm";
 
@@ -34,7 +35,7 @@ export default function BlogIndexPage() {
       <div className="kc">
         <main className="wrap">
           {featured && (
-            <a className="kc-featured" href={`/blog/${featured.slug}`} data-hot>
+            <a className="kc-featured" href={getPostHref(featured)} data-hot>
               <div className="kc-featured-media">
                 <img src={featured.coverImage} alt={featured.coverAlt} />
               </div>

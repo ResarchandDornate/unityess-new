@@ -1,5 +1,6 @@
 "use client";
 import { useState } from "react";
+import { getPostHref } from "./postUrl";
 
 // Fixed taxonomy the site organizes posts under — kept stable regardless of
 // which categories happen to have a published post yet, so the filter bar
@@ -30,7 +31,7 @@ export default function KnowledgeCentreGrid({ posts }) {
       ) : (
         <div className="kc-grid">
           {visible.map((post) => (
-            <a className="kc-card" href={`/blog/${post.slug}`} key={post.slug} data-hot>
+            <a className="kc-card" href={getPostHref(post)} key={post.slug} data-hot>
               <div className="kc-photo">
                 <img src={post.coverImage} alt={post.coverAlt} />
               </div>

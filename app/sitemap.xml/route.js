@@ -1,4 +1,5 @@
 import { getAllPosts } from "../blog/blogPosts";
+import { getPostHref } from "../blog/postUrl";
 import { getAllWhitePapers } from "../white-paper/whitePapers";
 
 export const dynamic = "force-static";
@@ -25,8 +26,9 @@ const routes = [
   { path: "/projects/", priority: "0.8", changeFrequency: "weekly" },
   { path: "/contact/", priority: "0.7", changeFrequency: "yearly" },
   { path: "/blog/", priority: "0.8", changeFrequency: "weekly" },
+  { path: "/news/", priority: "0.7", changeFrequency: "weekly" },
   ...getAllPosts().map((post) => ({
-    path: `/blog/${post.slug}/`,
+    path: getPostHref(post),
     priority: "0.6",
     changeFrequency: "monthly",
   })),

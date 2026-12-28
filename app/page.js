@@ -51,6 +51,7 @@ export default function Home() {
           <div className="hero-cta">
             <a href="/contact" className="btn" data-hot><span>Enquire about your project</span></a>
             <a href="/products" className="btn ghost" data-hot><span>Explore our products</span></a>
+            <a href="/site-designer/" className="btn ghost" data-hot><span>Design your site, free</span></a>
           </div>
         </div>
       </header>
@@ -197,6 +198,25 @@ export default function Home() {
             <div className="hbg"><img src="/assets/img/solar-energy-for-agriculture-applications.webp" alt="" /></div>
             <div className="hcard-body"><div className="idx">06</div><h4>Agriculture </h4><p>Cold storage backup, irrigation power, post-harvest protection.</p></div>
           </a>
+        </div>
+      </section>
+
+      {/* SITE DESIGNER */}
+      <section className="pad sd-promo" id="site-designer">
+        <div className="wrap">
+          <div className="eyebrow fade">Site Designer · Free</div>
+          <h2 className="h2"><span className="line-mask"><span>Plan your BESS site</span></span><span className="line-mask"><span className="grad">in minutes, in your browser.</span></span></h2>
+          <p className="lead reveal" style={{ marginTop: "1.4rem", maxWidth: "60ch" }}>
+            Draw your plot on satellite imagery, enter the capacity you need, and get a UnityESS layout with PCS, transformers and roads placed to standard. View it in 3D and download a site report. No sign-up.
+          </p>
+          <div className="sd-steps">
+            <div className="sd-step reveal"><img src="/site-designer/login-1-plot.jpg" alt="Plot boundary drawn on satellite imagery" /><span>01</span><h4>Draw your plot</h4></div>
+            <div className="sd-step reveal"><img src="/site-designer/login-3-closeup.jpg" alt="BESS yard layout in 3D" /><span>02</span><h4>Get the layout in 3D</h4></div>
+            <div className="sd-step reveal"><img src="/site-designer/login-6-report.jpg" alt="Site report pages" /><span>03</span><h4>Download the report</h4></div>
+          </div>
+          <div className="reveal" style={{ marginTop: "2.2rem" }}>
+            <a href="/site-designer/" className="btn" data-hot><span>Open the Site Designer</span></a>
+          </div>
         </div>
       </section>
 

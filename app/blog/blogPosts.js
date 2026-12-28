@@ -2,7 +2,7 @@
 // object to this array with a unique `slug` — the listing page and
 // /blog/[slug] detail page both read from this file, and generateStaticParams
 // picks up new slugs automatically on the next build.
-const blogPosts = [
+const rawBlogPosts = [
   {
     slug: "bess-cost-in-india",
     title: "Battery Energy Storage System (BESS) Cost in India 2026",
@@ -2537,6 +2537,35 @@ const blogPosts = [
     ],
   },
 ];
+
+const ABOUT_UNITYESS_BLOCKS = [
+  { type: "h2", text: "About UnityESS" },
+  {
+    type: "p",
+    html: '<a href="/">UnityESS</a> is a next generation energy storage system in India, developed by <a href="https://ornatesolar.com/" target="_blank" rel="noopener noreferrer">Ornate Solar</a> in collaboration with Inverted Energy. It is designed to deliver reliable, intelligent, and scalable energy storage solutions for modern power needs.',
+  },
+  {
+    type: "p",
+    text: "By combining solar expertise with advanced battery technology, UnityESS provides a complete solution that ensures energy reliability, cost optimization, and energy independence.",
+  },
+  {
+    type: "p",
+    text: "From commercial and industrial applications to utility scale and residential use, UnityESS enables smarter energy usage through intelligent management and robust design.",
+  },
+  {
+    type: "p",
+    text: "If you are looking for a reliable energy storage solution, call us at 1800 2026 252 to discuss your options.",
+  },
+];
+
+function withAboutUnityEss(post) {
+  const hasAbout = post.body?.some(
+    (block) => block.type === "h2" && /^about unityess$/i.test(block.text || "")
+  );
+  return hasAbout ? post : { ...post, body: [...post.body, ...ABOUT_UNITYESS_BLOCKS] };
+}
+
+const blogPosts = rawBlogPosts.map(withAboutUnityEss);
 
 export default blogPosts;
 
