@@ -78,6 +78,9 @@ export default function Nav() {
             <a href="/contact?datasheet=bess-catalogue-2026.pdf#quote" data-hot>Download Catalogue</a>
           </div>
         </div>
+        <a href="https://design-ur-site.unityess.cloud/" target="_blank" rel="noopener" className="hide-sm nav-designer" data-hot>
+          Design Your Site <span className="nav-badge">New</span>
+        </a>
       </div>
       <a href="/contact" className="btn" data-hot><span>Contact Us</span></a>
     </nav>
