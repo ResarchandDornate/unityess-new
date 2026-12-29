@@ -68,9 +68,6 @@ export default function Nav() {
         <a href="/projects" className="hide-sm" data-hot>Projects</a>
         <a href="/applications" className="hide-sm" data-hot>Applications</a>
         <a href="/about" className="hide-sm" data-hot>About</a>
-        <a href="/site-designer/" className="hide-sm nav-designer" data-hot>
-          Design Your Site <span className="nav-badge">Free</span>
-        </a>
         <div className="nav-item">
           <a href="/blog" className="hide-sm" data-hot>
             Resources
@@ -78,7 +75,7 @@ export default function Nav() {
           <div className="nav-dropdown">
             <a href="/blog" data-hot>Blogs</a>
             <a href="/white-paper" data-hot>White Papers</a>
-            <a href="/site-designer/" data-hot>Site Designer</a>
+            <a href="https://design-ur-site.unityess.cloud/" target="_blank" rel="noopener" data-hot>Site Designer</a>
             <a href="/contact?datasheet=bess-catalogue-2026.pdf#quote" data-hot>Download Catalogue</a>
           </div>
         </div>

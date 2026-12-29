@@ -2,6 +2,7 @@ import "./globals.css";
 import AmbientFX from "@/components/AmbientFX";
 import Nav from "@/components/Nav";
 import Footer from "@/components/Footer";
+import DesignRobot from "@/components/DesignRobot";
 import SiteEffects from "@/components/SiteEffects";
 import SiteScripts from "@/components/SiteScripts";
 
@@ -21,6 +22,7 @@ export default function RootLayout({ children }) {
         <Nav />
         {children}
         <Footer />
+        <DesignRobot />
 
         <SiteScripts />
         <SiteEffects />

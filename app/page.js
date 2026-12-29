@@ -51,7 +51,7 @@ export default function Home() {
           <div className="hero-cta">
             <a href="/contact" className="btn" data-hot><span>Enquire about your project</span></a>
             <a href="/products" className="btn ghost" data-hot><span>Explore our products</span></a>
-            <a href="/site-designer/" className="btn ghost" data-hot><span>Design your site, free</span></a>
+            <a href="https://design-ur-site.unityess.cloud/" target="_blank" rel="noopener" className="btn ghost" data-hot><span>Design your site, free</span></a>
           </div>
         </div>
       </header>
@@ -215,7 +215,7 @@ export default function Home() {
             <div className="sd-step reveal"><img src="/site-designer/login-6-report.jpg" alt="Site report pages" /><span>03</span><h4>Download the report</h4></div>
           </div>
           <div className="reveal" style={{ marginTop: "2.2rem" }}>
-            <a href="/site-designer/" className="btn" data-hot><span>Open the Site Designer</span></a>
+            <a href="https://design-ur-site.unityess.cloud/" target="_blank" rel="noopener" className="btn" data-hot><span>Open the Site Designer</span></a>
           </div>
         </div>
       </section>

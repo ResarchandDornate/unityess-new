@@ -1,0 +1,65 @@
+/* Sits below the nav (z-index 200) and the mobile menu (199). */
+.robo{
+  position:fixed; right:clamp(.6rem,2vw,1.4rem); bottom:clamp(.6rem,2vh,1.4rem); z-index:180;
+  display:flex; flex-direction:column; align-items:center; gap:.45rem;
+  text-decoration:none; color:var(--t-hi);
+}
+.robo-bubble{
+  position:relative; display:flex; flex-direction:column; align-items:center; gap:.1rem;
+  padding:.3rem .6rem .35rem; border-radius:11px; white-space:nowrap;
+  background:#fff; color:#0a1216;
+  border:1px solid var(--orange); box-shadow:0 8px 18px -9px rgba(0,40,46,.55);
+  line-height:1.3; animation:robo-pop .6s var(--ease) 1s both;
+}
+.robo-hi{ font-size:.62rem; font-weight:700; }
+.robo-bubble strong{ font-size:.7rem; font-weight:800; }
+.robo-arrow{ display:inline-block; margin-left:.15rem; animation:robo-arrow 1.4s ease-in-out infinite; }
+.robo-bubble::after{
+  content:""; position:absolute; left:50%; bottom:-4.5px; width:8px; height:8px; margin-left:-4px;
+  background:#fff; border:solid var(--orange); border-width:0 1px 1px 0; transform:rotate(45deg);
+}
+.robo-svg{
+  width:104px; height:auto; overflow:visible;
+  shape-rendering:geometricPrecision;
+  transition:scale .3s var(--ease);
+}
+.robo:hover .robo-svg, .robo:focus-visible .robo-svg{ scale:1.08; }
+
+.robo-shell{ fill:url(#roboShell); stroke:#9fb3ba; stroke-width:1; }
+.robo-shine{ fill:#fff; opacity:.22; }
+.robo-shadow{ fill:rgba(3,22,27,.28); transform-origin:60px 144px; animation:robo-shadow 3.6s ease-in-out infinite; }
+.robo-line{ stroke:var(--orange); stroke-width:3; stroke-linecap:round; }
+.robo-trim{ stroke:var(--orange); stroke-width:2.5; stroke-linecap:round; fill:none; }
+.robo-smile{ stroke:#9ff7ff; stroke-width:2.4; stroke-linecap:round; fill:none; }
+.robo-ring{ fill:none; stroke:#3fd9ea; stroke-width:1.6; opacity:0; transform-origin:60px 129px; animation:robo-ring 1.8s ease-out infinite; }
+.robo-ring-2{ animation-delay:.9s; }
+.robo-beacon{ transform-origin:60px 8px; animation:robo-beacon 1.6s ease-in-out infinite; }
+.robo-body{ animation:robo-float 3.6s ease-in-out infinite; }
+.robo-look{ animation:robo-look 7s ease-in-out infinite; }
+.robo-eyes{ fill:#9ff7ff; transform-origin:60px 41px; animation:robo-blink 4s infinite; }
+.robo-rest{ transform-origin:30px 82px; animation:robo-rest 3.6s ease-in-out infinite; }
+.robo-wave{ transform-origin:89px 87px; animation:robo-wave 2.6s ease-in-out infinite; }
+.robo-hand{ display:inline-block; transform-origin:70% 80%; animation:robo-hand 2.6s ease-in-out infinite; }
+
+@keyframes robo-float{ 50%{ transform:translateY(-7px); } }
+@keyframes robo-shadow{ 50%{ transform:scale(.75); opacity:.6; } }
+@keyframes robo-ring{ 0%{ opacity:.9; transform:translateY(0) scale(.6); } 100%{ opacity:0; transform:translateY(10px) scale(1.4); } }
+@keyframes robo-beacon{ 50%{ opacity:.25; transform:scale(.6); } }
+@keyframes robo-look{ 0%,40%,100%{ transform:translateX(0); } 48%,62%{ transform:translateX(3px); } 70%,84%{ transform:translateX(-3px); } 92%{ transform:translateX(0); } }
+@keyframes robo-blink{ 0%,92%,100%{ transform:scaleY(1); } 95%{ transform:scaleY(.1); } }
+@keyframes robo-rest{ 50%{ transform:rotate(7deg); } }
+@keyframes robo-wave{ 0%,45%,100%{ transform:rotate(0); } 55%,75%{ transform:rotate(-24deg); } 65%,85%{ transform:rotate(8deg); } }
+@keyframes robo-hand{ 0%,45%,100%{ transform:rotate(0); } 55%,75%{ transform:rotate(18deg); } 65%,85%{ transform:rotate(-10deg); } }
+@keyframes robo-arrow{ 50%{ transform:translateX(3px); } }
+@keyframes robo-pop{ from{ opacity:0; transform:translateY(8px) scale(.9); } }
+
+@media (max-width:760px){
+  .robo-svg{ width:78px; }
+  .robo-bubble{ padding:.22rem .45rem .28rem; border-radius:9px; }
+  .robo-hi{ font-size:.56rem; }
+  .robo-bubble strong{ font-size:.62rem; }
+}
+@media (prefers-reduced-motion:reduce){
+  .robo *{ animation:none !important; }
+}
+@media print{ .robo{ display:none; } }
