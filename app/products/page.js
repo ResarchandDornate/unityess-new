@@ -10,17 +10,16 @@ export default function ProductsPage() {
   return (
     <>
       {/* HERO */}
-      <header className="hero centered" id="top">
-        <div className="hero-media" data-parallax="0.14">
-          <img src="/assets/img/unityess-complete-product-range.webp" alt="UnityESS complete battery energy storage product lineup — Terra, Dura, Ultima, Aqua, and Aura" />
-        </div>
-        <div className="hero-scrim"></div>
+      <header className="hero centered products-hero" id="top">
         <div className="hero-inner">
-          <div className="eyebrow line-mask" style={{ marginTop: "1.1rem" }}><span>The Collection</span></div>
+          <div className="eyebrow line-mask" style={{ marginTop: "1.1rem", justifyContent: "center" }}><span>The Collection</span></div>
           <h1 className="display" style={{ marginTop: ".9rem" }}>
             <span className="line-mask"><span>Architecture that scales</span></span>
             <span className="line-mask"><span className="grad">from kilowatt to megawatt.</span></span>
           </h1>
+        </div>
+        <div className="hero-showcase">
+          <img src="/assets/img/unityess-complete-product-range.webp?v=2" alt="UnityESS complete battery energy storage product lineup — Terra, Dura, Ultima, Aqua, and Aura" />
         </div>
       </header>
 

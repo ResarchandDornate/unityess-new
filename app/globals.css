@@ -1375,6 +1375,26 @@ table.spec tr:last-child td,table.spec tr:last-child th{border-bottom:0}
   .hiw2-diagram{ width:60%; }
 }
 
+/* products collection hero — show full 6-product lineup sharply without cropping */
+.hero.products-hero{
+  height: auto; min-height: 0;
+  padding: clamp(6.5rem, 12vh, 8.5rem) var(--gut) clamp(2.5rem, 5vh, 3.5rem);
+  flex-direction: column; align-items: center; justify-content: center; gap: 1.5rem;
+  background: radial-gradient(75% 65% at 50% 42%, #04647a 0%, #03556a 55%, #013c4b 100%);
+}
+.hero.products-hero .hero-inner{ padding: 0; }
+.hero.products-hero .eyebrow::before{ display: none; }
+.hero.products-hero .hero-showcase{
+  width: min(1024px, 100%); margin-inline: auto; position: relative; z-index: 2;
+}
+.hero.products-hero .hero-showcase img{
+  display: block; width: 100%; height: auto;
+  border-radius: 14px;
+  filter: saturate(1.04) contrast(1.03);
+  -webkit-mask-image: radial-gradient(96% 94% at 50% 50%, #000 84%, transparent 100%);
+  mask-image: radial-gradient(96% 94% at 50% 50%, #000 84%, transparent 100%);
+}
+
 /* site designer — nav highlight + homepage promo */
 .nav-links a.nav-designer{ color:var(--orange); font-weight:600; display:inline-flex; align-items:center; gap:.45em; white-space:nowrap; }
 .nav-badge{ font-size:.6rem; letter-spacing:.1em; text-transform:uppercase; padding:.2em .55em; border-radius:999px;
