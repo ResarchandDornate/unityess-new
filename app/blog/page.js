@@ -20,7 +20,7 @@ export default function BlogIndexPage() {
     <>
       <header className="hero centered" id="top">
         <div className="hero-media" data-parallax="0.14">
-          <img src="/assets/img/Gemini_Generated_Image_5qu4215qu4215qu4.png" alt="UnityESS energy storage containers at a solar and wind site at sunset" />
+          <img src="/assets/img/unityess-containers-solar-wind-site-sunset.webp" alt="UnityESS energy storage containers at a solar and wind site at sunset" />
         </div>
         <div className="hero-scrim"></div>
         <div className="hero-inner">

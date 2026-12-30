@@ -11,7 +11,7 @@ export default function SiteDesignerComingSoonPage() {
       <header className="hero centered" id="top">
         <div className="hero-media" data-parallax="0.14">
           <img
-            src="/site-designer/login-2-yard3d.jpg"
+            src="/site-designer/login-2-yard3d.webp"
             alt="3D preview of the UnityESS BESS Site Designer layout"
           />
         </div>
@@ -43,17 +43,17 @@ export default function SiteDesignerComingSoonPage() {
           </h2>
           <div className="sd-steps">
             <div className="sd-step reveal">
-              <img src="/site-designer/login-1-plot.jpg" alt="Plot boundary drawn on satellite imagery" />
+              <img src="/site-designer/login-1-plot.webp" alt="Plot boundary drawn on satellite imagery" />
               <span>01</span>
               <h4>Draw your plot</h4>
             </div>
             <div className="sd-step reveal">
-              <img src="/site-designer/login-3-closeup.jpg" alt="BESS yard layout in 3D" />
+              <img src="/site-designer/login-3-closeup.webp" alt="BESS yard layout in 3D" />
               <span>02</span>
               <h4>Get the layout in 3D</h4>
             </div>
             <div className="sd-step reveal">
-              <img src="/site-designer/login-6-report.jpg" alt="Site report pages" />
+              <img src="/site-designer/login-6-report.webp" alt="Site report pages" />
               <span>03</span>
               <h4>Download the report</h4>
             </div>

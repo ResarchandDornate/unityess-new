@@ -210,9 +210,9 @@ export default function Home() {
             Draw your plot on satellite imagery, enter the capacity you need, and get a UnityESS layout with PCS, transformers and roads placed to standard. View it in 3D and download a site report. No sign-up.
           </p>
           <div className="sd-steps">
-            <div className="sd-step reveal"><img src="/site-designer/login-1-plot.jpg" alt="Plot boundary drawn on satellite imagery" /><span>01</span><h4>Draw your plot</h4></div>
-            <div className="sd-step reveal"><img src="/site-designer/login-3-closeup.jpg" alt="BESS yard layout in 3D" /><span>02</span><h4>Get the layout in 3D</h4></div>
-            <div className="sd-step reveal"><img src="/site-designer/login-6-report.jpg" alt="Site report pages" /><span>03</span><h4>Download the report</h4></div>
+            <div className="sd-step reveal"><img src="/site-designer/login-1-plot.webp" alt="Plot boundary drawn on satellite imagery" /><span>01</span><h4>Draw your plot</h4></div>
+            <div className="sd-step reveal"><img src="/site-designer/login-3-closeup.webp" alt="BESS yard layout in 3D" /><span>02</span><h4>Get the layout in 3D</h4></div>
+            <div className="sd-step reveal"><img src="/site-designer/login-6-report.webp" alt="Site report pages" /><span>03</span><h4>Download the report</h4></div>
           </div>
           <div className="reveal" style={{ marginTop: "2.2rem" }}>
             <a href="https://design-ur-site.unityess.cloud/" target="_blank" rel="noopener" className="btn" data-hot><span>Open the Site Designer</span></a>

@@ -21,6 +21,9 @@ const rawBlogPosts = [
     dateLabel: "December 11, 2026",
     readTime: "4 min read",
     coverImage: "/assets/img/unityess-containers-on-a-utility-solar-site.webp",
+    coverAlt: "UnityESS battery energy storage containers installed on a utility solar site",
+    bannerImage: "/blogs/bess-cost-in-india-2026-banner.webp",
+    bannerAlt: "Battery Energy Storage System (BESS) Cost in India 2026 — UnityESS blog banner",
     excerpt:
       "BESS costs in India have fallen over 70%—from ₹10.18/kWh in 2022–23 to ₹2.1–2.8/kWh in competitive tenders. See what drives battery storage tariffs, VGF support, and true delivered cost per kWh in 2026.",
     highlights: [
@@ -31,17 +34,17 @@ const rawBlogPosts = [
     ],
     sidebarAds: [
       {
-        src: "/blogs/aura%20blog.jpeg",
+        src: "/blogs/aura-blog.webp",
         alt: "Unity Aura — air cooled, commercial & industrial, 100 kWh to 260 kWh",
         href: "/aura",
       },
       {
-        src: "/blogs/aqua%20blog.jpeg",
+        src: "/blogs/aqua-blog.webp",
         alt: "Unity Aqua — liquid cooled, open access & industrial, 269 kWh to 3000 kWh",
         href: "/aqua",
       },
       {
-        src: "/blogs/ultima%20bolg.jpeg",
+        src: "/blogs/ultima-blog.webp",
         alt: "Unity Ultima — containerised, utility scale, 3 MWh to 6.25 MWh",
         href: "/ultima",
       },
@@ -179,6 +182,9 @@ const rawBlogPosts = [
     dateLabel: "December 7, 2026",
     readTime: "5 min read",
     coverImage: "/assets/img/solar-energy-for-data-centers.webp",
+    coverAlt: "Battery energy storage system supporting data center power infrastructure in India",
+    bannerImage: "/blogs/why-data-centers-need-bess-banner.webp",
+    bannerAlt: "Why Data Centers in India Need to Adopt Battery Energy Storage System — UnityESS blog banner",
     excerpt:
       "India's data center boom is outrunning diesel generators and grid capacity. Learn how BESS delivers instant ride-through, peak shaving, and renewable integration across 1.7 to 4.2 GWh of projected demand.",
     highlights: [
@@ -189,17 +195,17 @@ const rawBlogPosts = [
     ],
     sidebarAds: [
       {
-        src: "/blogs/aura%20blog.jpeg",
+        src: "/blogs/aura-blog.webp",
         alt: "Unity Aura — air cooled, commercial & industrial, 100 kWh to 260 kWh",
         href: "/aura",
       },
       {
-        src: "/blogs/aqua%20blog.jpeg",
+        src: "/blogs/aqua-blog.webp",
         alt: "Unity Aqua — liquid cooled, open access & industrial, 269 kWh to 3000 kWh",
         href: "/aqua",
       },
       {
-        src: "/blogs/ultima%20bolg.jpeg",
+        src: "/blogs/ultima-blog.webp",
         alt: "Unity Ultima — containerised, utility scale, 3 MWh to 6.25 MWh",
         href: "/ultima",
       },
@@ -361,19 +367,21 @@ const rawBlogPosts = [
     readTime: "7 min read",
     coverImage: "/assets/img/unityess-manufacturing-facility-ghiloth-rajasthan.webp",
     coverAlt: "UnityESS domestic battery energy storage manufacturing facility in Ghiloth, Rajasthan",
+    bannerImage: "/blogs/pli-vs-vgf-scheme-for-battery-storage-india-banner.webp",
+    bannerAlt: "PLI vs VGF: How India Pays for Battery Storage Growth — UnityESS blog banner",
     sidebarAds: [
       {
-        src: "/blogs/aura%20blog.jpeg",
+        src: "/blogs/aura-blog.webp",
         alt: "Unity Aura — air cooled, commercial & industrial, 100 kWh to 260 kWh",
         href: "/aura",
       },
       {
-        src: "/blogs/aqua%20blog.jpeg",
+        src: "/blogs/aqua-blog.webp",
         alt: "Unity Aqua — liquid cooled, open access & industrial, 269 kWh to 3000 kWh",
         href: "/aqua",
       },
       {
-        src: "/blogs/ultima%20bolg.jpeg",
+        src: "/blogs/ultima-blog.webp",
         alt: "Unity Ultima — containerised, utility scale, 3 MWh to 6.25 MWh",
         href: "/ultima",
       },
@@ -667,19 +675,21 @@ const rawBlogPosts = [
     readTime: "6 min read",
     coverImage: "/assets/img/aqua.webp",
     coverAlt: "UnityESS Aqua liquid-cooled battery energy storage system for C&I and open access",
+    bannerImage: "/blogs/unityess-aqua-liquid-cooled-banner.webp",
+    bannerAlt: "UnityESS Aqua: Liquid-Cooled Battery Storage for India’s C&I and Open Access — UnityESS blog banner",
     sidebarAds: [
       {
-        src: "/blogs/aura%20blog.jpeg",
+        src: "/blogs/aura-blog.webp",
         alt: "Unity Aura — air cooled, commercial & industrial, 100 kWh to 260 kWh",
         href: "/aura",
       },
       {
-        src: "/blogs/aqua%20blog.jpeg",
+        src: "/blogs/aqua-blog.webp",
         alt: "Unity Aqua — liquid cooled, open access & industrial, 269 kWh to 3000 kWh",
         href: "/aqua",
       },
       {
-        src: "/blogs/ultima%20bolg.jpeg",
+        src: "/blogs/ultima-blog.webp",
         alt: "Unity Ultima — containerised, utility scale, 3 MWh to 6.25 MWh",
         href: "/ultima",
       },
@@ -854,17 +864,17 @@ const rawBlogPosts = [
     bannerAlt: "Rajasthan's Battery Storage Push: Policy, Incentives and What It Means for BESS Buyers — UnityESS blog banner",
     sidebarAds: [
       {
-        src: "/blogs/aura%20blog.jpeg",
+        src: "/blogs/aura-blog.webp",
         alt: "Unity Aura — air cooled, commercial & industrial, 100 kWh to 260 kWh",
         href: "/aura",
       },
       {
-        src: "/blogs/aqua%20blog.jpeg",
+        src: "/blogs/aqua-blog.webp",
         alt: "Unity Aqua — liquid cooled, open access & industrial, 269 kWh to 3000 kWh",
         href: "/aqua",
       },
       {
-        src: "/blogs/ultima%20bolg.jpeg",
+        src: "/blogs/ultima-blog.webp",
         alt: "Unity Ultima — containerised, utility scale, 3 MWh to 6.25 MWh",
         href: "/ultima",
       },
@@ -1080,17 +1090,17 @@ const rawBlogPosts = [
     bannerAlt: "How Does a BESS Work? Charging, Discharging and the Technology Inside — UnityESS blog banner",
     sidebarAds: [
       {
-        src: "/blogs/aura%20blog.jpeg",
+        src: "/blogs/aura-blog.webp",
         alt: "Unity Aura — air cooled, commercial & industrial, 100 kWh to 260 kWh",
         href: "/aura",
       },
       {
-        src: "/blogs/aqua%20blog.jpeg",
+        src: "/blogs/aqua-blog.webp",
         alt: "Unity Aqua — liquid cooled, open access & industrial, 269 kWh to 3000 kWh",
         href: "/aqua",
       },
       {
-        src: "/blogs/ultima%20bolg.jpeg",
+        src: "/blogs/ultima-blog.webp",
         alt: "Unity Ultima — containerised, utility scale, 3 MWh to 6.25 MWh",
         href: "/ultima",
       },
@@ -1347,17 +1357,17 @@ const rawBlogPosts = [
     bannerAlt: "What Is a Battery Energy Storage System (BESS)? A Complete Guide for Beginners — UnityESS blog banner",
     sidebarAds: [
       {
-        src: "/blogs/aura%20blog.jpeg",
+        src: "/blogs/aura-blog.webp",
         alt: "Unity Aura — air cooled, commercial & industrial, 100 kWh to 260 kWh",
         href: "/aura",
       },
       {
-        src: "/blogs/aqua%20blog.jpeg",
+        src: "/blogs/aqua-blog.webp",
         alt: "Unity Aqua — liquid cooled, open access & industrial, 269 kWh to 3000 kWh",
         href: "/aqua",
       },
       {
-        src: "/blogs/ultima%20bolg.jpeg",
+        src: "/blogs/ultima-blog.webp",
         alt: "Unity Ultima — containerised, utility scale, 3 MWh to 6.25 MWh",
         href: "/ultima",
       },
@@ -1542,17 +1552,17 @@ const rawBlogPosts = [
     coverAlt: "Made in India UnityESS Battery Energy Storage System featured at major renewable energy exhibitions",
     sidebarAds: [
       {
-        src: "/blogs/aura%20blog.jpeg",
+        src: "/blogs/aura-blog.webp",
         alt: "Unity Aura — air cooled, commercial & industrial, 100 kWh to 260 kWh",
         href: "/aura",
       },
       {
-        src: "/blogs/aqua%20blog.jpeg",
+        src: "/blogs/aqua-blog.webp",
         alt: "Unity Aqua — liquid cooled, open access & industrial, 269 kWh to 3000 kWh",
         href: "/aqua",
       },
       {
-        src: "/blogs/ultima%20bolg.jpeg",
+        src: "/blogs/ultima-blog.webp",
         alt: "Unity Ultima — containerised, utility scale, 3 MWh to 6.25 MWh",
         href: "/ultima",
       },
@@ -1664,17 +1674,17 @@ const rawBlogPosts = [
     bannerAlt: "UnityESS Aura: A Commercial and Industrial Battery Energy Storage System — UnityESS blog banner",
     sidebarAds: [
       {
-        src: "/blogs/aura%20blog.jpeg",
+        src: "/blogs/aura-blog.webp",
         alt: "Unity Aura — air cooled, commercial & industrial, 100 kWh to 260 kWh",
         href: "/aura",
       },
       {
-        src: "/blogs/aqua%20blog.jpeg",
+        src: "/blogs/aqua-blog.webp",
         alt: "Unity Aqua — liquid cooled, open access & industrial, 269 kWh to 3000 kWh",
         href: "/aqua",
       },
       {
-        src: "/blogs/ultima%20bolg.jpeg",
+        src: "/blogs/ultima-blog.webp",
         alt: "Unity Ultima — containerised, utility scale, 3 MWh to 6.25 MWh",
         href: "/ultima",
       },
@@ -1932,17 +1942,17 @@ const rawBlogPosts = [
     bannerAlt: "Why BESS Is No Longer Optional for India — UnityESS blog banner",
     sidebarAds: [
       {
-        src: "/blogs/aura%20blog.jpeg",
+        src: "/blogs/aura-blog.webp",
         alt: "Unity Aura — air cooled, commercial & industrial, 100 kWh to 260 kWh",
         href: "/aura",
       },
       {
-        src: "/blogs/aqua%20blog.jpeg",
+        src: "/blogs/aqua-blog.webp",
         alt: "Unity Aqua — liquid cooled, open access & industrial, 269 kWh to 3000 kWh",
         href: "/aqua",
       },
       {
-        src: "/blogs/ultima%20bolg.jpeg",
+        src: "/blogs/ultima-blog.webp",
         alt: "Unity Ultima — containerised, utility scale, 3 MWh to 6.25 MWh",
         href: "/ultima",
       },
@@ -1964,10 +1974,10 @@ const rawBlogPosts = [
         "March 2026 alone: 8.3 GW curtailed",
         "Peak solar hours (10:30 AM – 2:30 PM): Curtailment reached 30% to 80%",
       ]},
-      { type: "image", src: "/blogs/rajasthan-renewable-curtailment-crisis%20new%20blog.webp", alt: "Rajasthan Renewable Energy Curtailment Q1 2026 — 11.5 GW curtailed cumulatively, with a 2.6x spike in March", caption: "Source: Blog data — unityess.ai" },
+      { type: "image", src: "/blogs/rajasthan-renewable-curtailment-crisis.webp", alt: "Rajasthan Renewable Energy Curtailment Q1 2026 — 11.5 GW curtailed cumulatively, with a 2.6x spike in March", caption: "Source: Blog data — unityess.ai" },
       { type: "p", text: "This directly impacted nearly 34 GW of operational solar capacity, leaving developers unable to dispatch power during peak generation windows." },
       { type: "p", text: "Even more concerning, certain projects reportedly faced near 100% curtailment during midday under T-GNA provisions, especially in March 2026." },
-      { type: "image", src: "/blogs/rajasthan-renewable-curtailment-data-march-2026%20for%20new%20blog.webp", alt: "Rajasthan renewable energy curtailment in March 2026, solar and wind, day by day", caption: "Source: RRVPNL, Mercom India Research" },
+      { type: "image", src: "/blogs/rajasthan-renewable-curtailment-data-march-2026.webp", alt: "Rajasthan renewable energy curtailment in March 2026, solar and wind, day by day", caption: "Source: RRVPNL, Mercom India Research" },
       { type: "p", text: "This is not a generation problem. It’s a grid flexibility problem." },
       { type: "p", text: "This is not a Rajasthan only issue, it is an early indicator of what other renewable heavy states in India will face." },
       { type: "p", text: "States like Gujarat, Tamil Nadu, and Karnataka are already moving in the same direction in terms of renewable penetration." },
@@ -1990,7 +2000,7 @@ const rawBlogPosts = [
         "Peak demand: evening hours",
       ]},
       { type: "p", text: "This mismatch results in excess daytime generation, which the grid is unable to absorb." },
-      { type: "image", src: "/blogs/solar-demand-supply-mismatch-india%20for%20new%20blog.webp", alt: "The daily timing mismatch between solar generation and grid demand — solar peaks midday, demand peaks in the evening", caption: "Solar peaks midday; demand peaks in the evening — BESS bridges this gap." },
+      { type: "image", src: "/blogs/solar-demand-supply-mismatch-india.webp", alt: "The daily timing mismatch between solar generation and grid demand — solar peaks midday, demand peaks in the evening", caption: "Solar peaks midday; demand peaks in the evening — BESS bridges this gap." },
 
       { type: "h3", text: "3. Thermal Generation Inflexibility" },
       { type: "p", text: "Coal-based plants continue to operate due to technical and contractual constraints:" },
@@ -2062,7 +2072,7 @@ const rawBlogPosts = [
         "Stabilizes voltage and grid frequency",
         "Improves transmission utilization (from ~8 hours to ~16 hours)",
       ]},
-      { type: "image", src: "/blogs/india-renewable-energy-policy-shift%20for%20new%20blog.webp", alt: "BESS doubles transmission utilization — from 8 hours a day without storage to 16 hours a day with storage", caption: "Storage shifts solar generation to cover evening demand — filling the idle hours." },
+      { type: "image", src: "/blogs/india-renewable-energy-policy-shift.webp", alt: "BESS doubles transmission utilization — from 8 hours a day without storage to 16 hours a day with storage", caption: "Storage shifts solar generation to cover evening demand — filling the idle hours." },
 
       { type: "h2", text: "What Happens Next?" },
       { type: "p", text: "The next phase of India’s energy transition will depend on how quickly storage is deployed." },
@@ -2105,21 +2115,21 @@ const rawBlogPosts = [
     readTime: "6 min read",
     coverImage: "/assets/img/unityess-storage-system-at-an-ev-charging-site.webp",
     coverAlt: "UnityESS battery energy storage cabinet at an EV charging site",
-    bannerImage: "/blogs/WhatsApp%20Image%202026-09-07%20at%2013.47.05.jpeg",
+    bannerImage: "/blogs/battery-storage-for-ev-charging-banner.webp",
     bannerAlt: "Battery Storage for EV Charging in India — UnityESS blog banner",
     sidebarAds: [
       {
-        src: "/blogs/aura%20blog.jpeg",
+        src: "/blogs/aura-blog.webp",
         alt: "Unity Aura — air cooled, commercial & industrial, 100 kWh to 260 kWh",
         href: "/aura",
       },
       {
-        src: "/blogs/aqua%20blog.jpeg",
+        src: "/blogs/aqua-blog.webp",
         alt: "Unity Aqua — liquid cooled, open access & industrial, 269 kWh to 3000 kWh",
         href: "/aqua",
       },
       {
-        src: "/blogs/ultima%20bolg.jpeg",
+        src: "/blogs/ultima-blog.webp",
         alt: "Unity Ultima — containerised, utility scale, 3 MWh to 6.25 MWh",
         href: "/ultima",
       },
@@ -2228,17 +2238,17 @@ const rawBlogPosts = [
     bannerAlt: "Battery Energy Storage System for 20 Indian Industries That Need to Quit Diesel — UnityESS blog banner",
     sidebarAds: [
       {
-        src: "/blogs/aura%20blog.jpeg",
+        src: "/blogs/aura-blog.webp",
         alt: "Unity Aura — air cooled, commercial & industrial, 100 kWh to 260 kWh",
         href: "/aura",
       },
       {
-        src: "/blogs/aqua%20blog.jpeg",
+        src: "/blogs/aqua-blog.webp",
         alt: "Unity Aqua — liquid cooled, open access & industrial, 269 kWh to 3000 kWh",
         href: "/aqua",
       },
       {
-        src: "/blogs/ultima%20bolg.jpeg",
+        src: "/blogs/ultima-blog.webp",
         alt: "Unity Ultima — containerised, utility scale, 3 MWh to 6.25 MWh",
         href: "/ultima",
       },

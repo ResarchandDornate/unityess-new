@@ -148,11 +148,10 @@ export default function PostDetailView({ post }) {
         <div className="kc-layout">
           <div className="kc-main">
             <div className="kc-post-head">
-              {/* the banner graphic already shows the title visually — keep a real,
-                  visually-hidden H1 so the page still has a proper heading for
-                  accessibility and search engines */}
-              <div className="kc-eyebrow kc-sr-only">{post.category}</div>
-              <h1 className="kc-sr-only">{post.title}</h1>
+              {/* the banner graphic already shows the title visually — keep H1 visually
+                  hidden only when a banner image is present */}
+              <div className={post.bannerImage ? "kc-eyebrow kc-sr-only" : "kc-eyebrow"}>{post.category}</div>
+              <h1 className={post.bannerImage ? "kc-sr-only" : undefined}>{post.title}</h1>
               <div className="kc-post-meta">
                 <span>{post.dateLabel}</span>
                 <span className="dot"></span>
