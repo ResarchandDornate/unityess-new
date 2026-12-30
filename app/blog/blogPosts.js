@@ -2400,11 +2400,6 @@ const DEFAULT_SIDEBAR_ADS = [
     alt: "UnityESS Terra Max — Hybrid plug-and-play single-phase, 5–10 kW inverter, 15.36 kWh",
     href: "/terra",
   },
-  {
-    src: "/blogs/unityess-complete-range-sidebar-banner.webp",
-    alt: "UnityESS — Energy, when you need it. Complete BESS range from 2.64 kWh to 6.25 MWh — Get a Quote",
-    href: "/contact",
-  },
 ];
 
 function withPostDefaults(post) {

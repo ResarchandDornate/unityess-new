@@ -125,9 +125,9 @@ body:has(.kc) .fx-grain{ display: none; }
   gap: 1.2rem; margin-bottom: clamp(2rem,6vh,4rem); }
 .kc-ad-list{ display: flex; flex-direction: column; gap: 1rem; }
 .kc-ad{ display: block; border-radius: var(--kc-radius); overflow: hidden; border: 1px solid var(--kc-line);
-  background: #12606a; transition: border-color 0.2s ease, transform 0.2s ease; }
+  transition: border-color 0.2s ease, transform 0.2s ease; }
 .kc-ad:hover{ border-color: var(--kc-teal); transform: translateY(-2px); }
-.kc-ad img{ display: block; width: auto; max-width: 100%; max-height: 300px; height: auto; margin: 0 auto; }
+.kc-ad img{ display: block; width: 100%; height: auto; }
 
 /* small lead-capture form, shown at the top of the sidebar */
 .kc-lead-form{ border: 1px solid var(--kc-line); border-radius: var(--kc-radius-lg); background: #fff;
