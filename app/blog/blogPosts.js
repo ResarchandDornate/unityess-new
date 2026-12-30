@@ -32,23 +32,6 @@ const rawBlogPosts = [
       "₹14,500 Cr Cabinet VGF scheme",
       "40% domestic-content rule",
     ],
-    sidebarAds: [
-      {
-        src: "/blogs/aura-blog.webp",
-        alt: "Unity Aura — air cooled, commercial & industrial, 100 kWh to 260 kWh",
-        href: "/aura",
-      },
-      {
-        src: "/blogs/aqua-blog.webp",
-        alt: "Unity Aqua — liquid cooled, open access & industrial, 269 kWh to 3000 kWh",
-        href: "/aqua",
-      },
-      {
-        src: "/blogs/ultima-blog.webp",
-        alt: "Unity Ultima — containerised, utility scale, 3 MWh to 6.25 MWh",
-        href: "/ultima",
-      },
-    ],
     faqs: [
       {
         q: "How much does a BESS cost in India?",
@@ -192,23 +175,6 @@ const rawBlogPosts = [
       "Instant sub-20 ms ride-through",
       "Chennai 1.04 MWh deployment",
       "Peak shaving & RE integration",
-    ],
-    sidebarAds: [
-      {
-        src: "/blogs/aura-blog.webp",
-        alt: "Unity Aura — air cooled, commercial & industrial, 100 kWh to 260 kWh",
-        href: "/aura",
-      },
-      {
-        src: "/blogs/aqua-blog.webp",
-        alt: "Unity Aqua — liquid cooled, open access & industrial, 269 kWh to 3000 kWh",
-        href: "/aqua",
-      },
-      {
-        src: "/blogs/ultima-blog.webp",
-        alt: "Unity Ultima — containerised, utility scale, 3 MWh to 6.25 MWh",
-        href: "/ultima",
-      },
     ],
     faqs: [
       {
@@ -369,23 +335,6 @@ const rawBlogPosts = [
     coverAlt: "UnityESS domestic battery energy storage manufacturing facility in Ghiloth, Rajasthan",
     bannerImage: "/blogs/pli-vs-vgf-scheme-for-battery-storage-india-banner.webp",
     bannerAlt: "PLI vs VGF: How India Pays for Battery Storage Growth — UnityESS blog banner",
-    sidebarAds: [
-      {
-        src: "/blogs/aura-blog.webp",
-        alt: "Unity Aura — air cooled, commercial & industrial, 100 kWh to 260 kWh",
-        href: "/aura",
-      },
-      {
-        src: "/blogs/aqua-blog.webp",
-        alt: "Unity Aqua — liquid cooled, open access & industrial, 269 kWh to 3000 kWh",
-        href: "/aqua",
-      },
-      {
-        src: "/blogs/ultima-blog.webp",
-        alt: "Unity Ultima — containerised, utility scale, 3 MWh to 6.25 MWh",
-        href: "/ultima",
-      },
-    ],
     excerpt:
       "India uses two distinct government schemes to accelerate battery storage: PLI ACC for domestic cell manufacturing and Viability Gap Funding (VGF) for grid-scale projects. Here is what each funds and why C&I buyers should track both.",
     ctaText: "Looking for domestically manufactured, proven BESS hardware for your site?",
@@ -677,23 +626,6 @@ const rawBlogPosts = [
     coverAlt: "UnityESS Aqua liquid-cooled battery energy storage system for C&I and open access",
     bannerImage: "/blogs/unityess-aqua-liquid-cooled-banner.webp",
     bannerAlt: "UnityESS Aqua: Liquid-Cooled Battery Storage for India’s C&I and Open Access — UnityESS blog banner",
-    sidebarAds: [
-      {
-        src: "/blogs/aura-blog.webp",
-        alt: "Unity Aura — air cooled, commercial & industrial, 100 kWh to 260 kWh",
-        href: "/aura",
-      },
-      {
-        src: "/blogs/aqua-blog.webp",
-        alt: "Unity Aqua — liquid cooled, open access & industrial, 269 kWh to 3000 kWh",
-        href: "/aqua",
-      },
-      {
-        src: "/blogs/ultima-blog.webp",
-        alt: "Unity Ultima — containerised, utility scale, 3 MWh to 6.25 MWh",
-        href: "/ultima",
-      },
-    ],
     excerpt:
       "UnityESS Aqua brings liquid-cooled LFP battery storage (269 kWh to 3,000 kWh across 415V, 690V and 800V tiers) built specifically for India's open access consumers and heavy C&I sites.",
     ctaText: "Looking for the right Aqua voltage tier for your open access or industrial site?",
@@ -862,23 +794,6 @@ const rawBlogPosts = [
     coverAlt: "UnityESS battery energy storage substation at a desert solar site in Rajasthan",
     bannerImage: "/blogs/rajasthan-battery-energy-storage-policy-banner.webp",
     bannerAlt: "Rajasthan's Battery Storage Push: Policy, Incentives and What It Means for BESS Buyers — UnityESS blog banner",
-    sidebarAds: [
-      {
-        src: "/blogs/aura-blog.webp",
-        alt: "Unity Aura — air cooled, commercial & industrial, 100 kWh to 260 kWh",
-        href: "/aura",
-      },
-      {
-        src: "/blogs/aqua-blog.webp",
-        alt: "Unity Aqua — liquid cooled, open access & industrial, 269 kWh to 3000 kWh",
-        href: "/aqua",
-      },
-      {
-        src: "/blogs/ultima-blog.webp",
-        alt: "Unity Ultima — containerised, utility scale, 3 MWh to 6.25 MWh",
-        href: "/ultima",
-      },
-    ],
     excerpt:
       "Rajasthan's battery energy storage policy is in force: RERC BESS Regulations 2026, mandatory open-access storage above 5 MW, RIPS 2024 incentives and record-low standalone tariffs.",
     ctaText: "Planning a commercial, open-access or utility-scale BESS project in Rajasthan?",
@@ -1088,23 +1003,6 @@ const rawBlogPosts = [
     coverAlt: "UnityESS hybrid solar, grid and battery energy storage architecture",
     bannerImage: "/blogs/how-does-a-bess-work-banner.webp",
     bannerAlt: "How Does a BESS Work? Charging, Discharging and the Technology Inside — UnityESS blog banner",
-    sidebarAds: [
-      {
-        src: "/blogs/aura-blog.webp",
-        alt: "Unity Aura — air cooled, commercial & industrial, 100 kWh to 260 kWh",
-        href: "/aura",
-      },
-      {
-        src: "/blogs/aqua-blog.webp",
-        alt: "Unity Aqua — liquid cooled, open access & industrial, 269 kWh to 3000 kWh",
-        href: "/aqua",
-      },
-      {
-        src: "/blogs/ultima-blog.webp",
-        alt: "Unity Ultima — containerised, utility scale, 3 MWh to 6.25 MWh",
-        href: "/ultima",
-      },
-    ],
     excerpt:
       "A BESS charges when power is cheap and supplies stored energy when needed. Understand how PCS, BMS, EMS, thermal management and cycle degradation work together.",
     ctaText: "Want to see how UnityESS integrates BMS, PCS and EMS for your site?",
@@ -1355,23 +1253,6 @@ const rawBlogPosts = [
     coverAlt: "UnityESS battery energy storage system cabinets installed on site",
     bannerImage: "/blogs/what-is-a-bess-banner.webp",
     bannerAlt: "What Is a Battery Energy Storage System (BESS)? A Complete Guide for Beginners — UnityESS blog banner",
-    sidebarAds: [
-      {
-        src: "/blogs/aura-blog.webp",
-        alt: "Unity Aura — air cooled, commercial & industrial, 100 kWh to 260 kWh",
-        href: "/aura",
-      },
-      {
-        src: "/blogs/aqua-blog.webp",
-        alt: "Unity Aqua — liquid cooled, open access & industrial, 269 kWh to 3000 kWh",
-        href: "/aqua",
-      },
-      {
-        src: "/blogs/ultima-blog.webp",
-        alt: "Unity Ultima — containerised, utility scale, 3 MWh to 6.25 MWh",
-        href: "/ultima",
-      },
-    ],
     excerpt:
       "A battery energy storage system (BESS) is an integrated package of LFP cells, power electronics and software that stores electricity and releases it on demand. Learn what is inside, how it compares with a UPS and diesel, and where it is used.",
     ctaText: "Need help sizing a BESS for backup, solar storage or peak shaving?",
@@ -1550,23 +1431,6 @@ const rawBlogPosts = [
     readTime: "4 min read",
     coverImage: "/assets/img/unityess-container-and-cabinet-systems-on-site.webp",
     coverAlt: "Made in India UnityESS Battery Energy Storage System featured at major renewable energy exhibitions",
-    sidebarAds: [
-      {
-        src: "/blogs/aura-blog.webp",
-        alt: "Unity Aura — air cooled, commercial & industrial, 100 kWh to 260 kWh",
-        href: "/aura",
-      },
-      {
-        src: "/blogs/aqua-blog.webp",
-        alt: "Unity Aqua — liquid cooled, open access & industrial, 269 kWh to 3000 kWh",
-        href: "/aqua",
-      },
-      {
-        src: "/blogs/ultima-blog.webp",
-        alt: "Unity Ultima — containerised, utility scale, 3 MWh to 6.25 MWh",
-        href: "/ultima",
-      },
-    ],
     excerpt:
       "UnityESS made its debut at REI 2025 and has since expanded its presence across India's premier renewable energy and energy storage exhibitions, demonstrating indigenous BESS capabilities.",
     ctaText: "Connect with our engineering team for your energy storage project.",
@@ -1672,23 +1536,6 @@ const rawBlogPosts = [
     coverAlt: "UnityESS Aura commercial and industrial battery storage system cabinet",
     bannerImage: "/blogs/unityess-aura-commercial-industrial-banner.webp",
     bannerAlt: "UnityESS Aura: A Commercial and Industrial Battery Energy Storage System — UnityESS blog banner",
-    sidebarAds: [
-      {
-        src: "/blogs/aura-blog.webp",
-        alt: "Unity Aura — air cooled, commercial & industrial, 100 kWh to 260 kWh",
-        href: "/aura",
-      },
-      {
-        src: "/blogs/aqua-blog.webp",
-        alt: "Unity Aqua — liquid cooled, open access & industrial, 269 kWh to 3000 kWh",
-        href: "/aqua",
-      },
-      {
-        src: "/blogs/ultima-blog.webp",
-        alt: "Unity Ultima — containerised, utility scale, 3 MWh to 6.25 MWh",
-        href: "/ultima",
-      },
-    ],
     excerpt:
       "UnityESS Aura is a cabinet-based commercial and industrial battery energy storage system (100–260 kWh, 50–100 kW) with sub-20ms switchover, engineered for factories, hospitals, warehouses and cold storage across India.",
     ctaText: "Evaluating a commercial and industrial battery storage system for your business?",
@@ -1940,23 +1787,6 @@ const rawBlogPosts = [
     coverAlt: "Solar field at dusk in Rajasthan",
     bannerImage: "/blogs/why-bess-is-no-longer-optional-banner.webp",
     bannerAlt: "Why BESS Is No Longer Optional for India — UnityESS blog banner",
-    sidebarAds: [
-      {
-        src: "/blogs/aura-blog.webp",
-        alt: "Unity Aura — air cooled, commercial & industrial, 100 kWh to 260 kWh",
-        href: "/aura",
-      },
-      {
-        src: "/blogs/aqua-blog.webp",
-        alt: "Unity Aqua — liquid cooled, open access & industrial, 269 kWh to 3000 kWh",
-        href: "/aqua",
-      },
-      {
-        src: "/blogs/ultima-blog.webp",
-        alt: "Unity Ultima — containerised, utility scale, 3 MWh to 6.25 MWh",
-        href: "/ultima",
-      },
-    ],
     excerpt:
       "Rajasthan curtailed 11.5 GW of renewable energy in Q1 2026 alone — a grid flexibility problem, not a generation one. Here's why storage, not transmission, is the only scalable fix.",
     ctaText: "Setting up solar with BESS in Rajasthan?",
@@ -2117,23 +1947,6 @@ const rawBlogPosts = [
     coverAlt: "UnityESS battery energy storage cabinet at an EV charging site",
     bannerImage: "/blogs/battery-storage-for-ev-charging-banner.webp",
     bannerAlt: "Battery Storage for EV Charging in India — UnityESS blog banner",
-    sidebarAds: [
-      {
-        src: "/blogs/aura-blog.webp",
-        alt: "Unity Aura — air cooled, commercial & industrial, 100 kWh to 260 kWh",
-        href: "/aura",
-      },
-      {
-        src: "/blogs/aqua-blog.webp",
-        alt: "Unity Aqua — liquid cooled, open access & industrial, 269 kWh to 3000 kWh",
-        href: "/aqua",
-      },
-      {
-        src: "/blogs/ultima-blog.webp",
-        alt: "Unity Ultima — containerised, utility scale, 3 MWh to 6.25 MWh",
-        href: "/ultima",
-      },
-    ],
     excerpt:
       "India's EV charging bottleneck isn't charger availability — it's grid capacity. Here's how battery storage decouples charging demand from real-time grid limitations, with a live 125 kW / 261 kWh case study.",
     ctaText: "Talk to our engineering team about a BESS-integrated EV charging deployment.",
@@ -2236,23 +2049,6 @@ const rawBlogPosts = [
     coverAlt: "Battery energy storage supporting an industrial manufacturing facility",
     bannerImage: "/blogs/bess-for-20-indian-industries-banner.webp",
     bannerAlt: "Battery Energy Storage System for 20 Indian Industries That Need to Quit Diesel — UnityESS blog banner",
-    sidebarAds: [
-      {
-        src: "/blogs/aura-blog.webp",
-        alt: "Unity Aura — air cooled, commercial & industrial, 100 kWh to 260 kWh",
-        href: "/aura",
-      },
-      {
-        src: "/blogs/aqua-blog.webp",
-        alt: "Unity Aqua — liquid cooled, open access & industrial, 269 kWh to 3000 kWh",
-        href: "/aqua",
-      },
-      {
-        src: "/blogs/ultima-blog.webp",
-        alt: "Unity Ultima — containerised, utility scale, 3 MWh to 6.25 MWh",
-        href: "/ultima",
-      },
-    ],
     excerpt: "Diesel generators still power industrial backup across India, but battery storage can switch in milliseconds, reduce fuel costs and emissions, and support peak shaving. Here are 20 sectors where BESS can make a difference.",
     ctaText: "Looking to replace diesel backup at your site?",
     ctaLabel: "Talk to Our BESS Experts",
@@ -2568,14 +2364,61 @@ const ABOUT_UNITYESS_BLOCKS = [
   },
 ];
 
-function withAboutUnityEss(post) {
+const DEFAULT_SIDEBAR_ADS = [
+  {
+    src: "/blogs/aura-blog.webp",
+    alt: "Unity Aura — air cooled, commercial & industrial, 100 kWh to 260 kWh",
+    href: "/aura",
+  },
+  {
+    src: "/blogs/aqua-blog.webp",
+    alt: "Unity Aqua — liquid cooled, open access & industrial, 269 kWh to 3000 kWh",
+    href: "/aqua",
+  },
+  {
+    src: "/blogs/ultima-blog.webp",
+    alt: "Unity Ultima — containerised, utility scale, 3 MWh to 6.25 MWh",
+    href: "/ultima",
+  },
+  {
+    src: "/blogs/unityess-terra-family-sidebar-banner.webp",
+    alt: "UnityESS Terra — Three systems, one family, 2.6 to 48 kW",
+    href: "/terra",
+  },
+  {
+    src: "/blogs/unityess-terra-mini-sidebar-banner.webp",
+    alt: "UnityESS Terra Mini — Hybrid plug-and-play single-phase, 0.6–2.4 kW inverter, 2.64–7.92 kWh",
+    href: "/terra",
+  },
+  {
+    src: "/blogs/unityess-terra-plus-pro-sidebar-banner.webp",
+    alt: "UnityESS Terra Plus & Pro — Hybrid plug-and-play single-phase, 3–10 kW inverter, 10.24 kWh",
+    href: "/terra",
+  },
+  {
+    src: "/blogs/unityess-terra-max-sidebar-banner.webp",
+    alt: "UnityESS Terra Max — Hybrid plug-and-play single-phase, 5–10 kW inverter, 15.36 kWh",
+    href: "/terra",
+  },
+  {
+    src: "/blogs/unityess-complete-range-sidebar-banner.webp",
+    alt: "UnityESS — Energy, when you need it. Complete BESS range from 2.64 kWh to 6.25 MWh — Get a Quote",
+    href: "/contact",
+  },
+];
+
+function withPostDefaults(post) {
   const hasAbout = post.body?.some(
     (block) => block.type === "h2" && /^about unityess$/i.test(block.text || "")
   );
-  return hasAbout ? post : { ...post, body: [...post.body, ...ABOUT_UNITYESS_BLOCKS] };
+  return {
+    ...post,
+    sidebarAds: post.sidebarAds?.length ? post.sidebarAds : DEFAULT_SIDEBAR_ADS,
+    body: hasAbout ? post.body : [...post.body, ...ABOUT_UNITYESS_BLOCKS],
+  };
 }
 
-const blogPosts = rawBlogPosts.map(withAboutUnityEss);
+const blogPosts = rawBlogPosts.map(withPostDefaults);
 
 export default blogPosts;
 
