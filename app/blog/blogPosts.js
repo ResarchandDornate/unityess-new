@@ -4,6 +4,407 @@
 // picks up new slugs automatically on the next build.
 const rawBlogPosts = [
   {
+    slug: "bess-battery-management-system-in-bess",
+    title: "Inside the 3-Tier Battery Management System in BESS",
+    metaTitle: "Battery Management System in BESS: 3-Tier Safety Explained",
+    metaDescription:
+      "Understand how a battery management system in BESS protects cells, modules and racks while addressing battery safety challenges in Indian conditions.",
+    keyword: "battery management system in BESS",
+    secondaryKeywords: [
+      "BESS battery management system explained",
+      "what is a BMS in battery storage",
+      "3-level battery management system",
+      "battery storage safety in India",
+      "BESS fire safety",
+      "lithium-ion battery management system",
+    ],
+    category: "Industry Insights",
+    date: "2026-12-18",
+    dateLabel: "December 18, 2026",
+    readTime: "6 min read",
+    coverImage: "/assets/img/unityess-storage-system-beside-a-solar-field.webp",
+    coverAlt: "UnityESS battery energy storage system with 3-tier BMS architecture beside a solar field",
+    bannerImage: "/blogs/inside-3-tier-bms-banner.webp",
+    bannerAlt: "Inside the 3-Tier Battery Management System in BESS — UnityESS blog banner",
+    excerpt:
+      "A 3-tier battery management system in BESS monitors cells, racks, and system assemblies to catch faults early—meeting India's CEA Chapter XA safety mandate across extreme ambient heat, grid swings, and monsoon conditions.",
+    highlights: [
+      "Pack, rack & system 3-tier BMS",
+      "CEA 2026 Chapter XA compliance (>650 Vdc)",
+      "Cell-level voltage, current & temp monitoring",
+      "Thermal runaway & fire safety coordination",
+    ],
+    faqs: [
+      {
+        q: "What is a battery management system in BESS?",
+        a: "A Battery Management System (BMS) is an electronic monitoring and control system that protects a battery energy storage system. It monitors parameters such as voltage, current and temperature, estimates the battery's state of charge and coordinates protective actions when operating conditions move outside specified limits.",
+      },
+      {
+        q: "What are the three levels of a battery management system?",
+        a: "A three-level BMS architecture includes cell-level monitoring, module or pack-level monitoring and rack-level monitoring. These levels work together to monitor individual battery cells, coordinate groups of cells and manage the complete battery assembly.",
+      },
+      {
+        q: "Why is temperature monitoring important in lithium-ion batteries?",
+        a: "High battery temperatures can accelerate degradation and increase the risk of thermal runaway under certain fault conditions. Temperature monitoring helps the BMS identify abnormal heating and coordinate protective responses to keep the battery within its specified operating limits.",
+      },
+      {
+        q: "What is the difference between BMS and EMS in battery storage?",
+        a: "A BMS monitors and protects the battery by managing cell and battery operating parameters. An Energy Management System (EMS) manages how the energy storage system operates, including charging, discharging and energy utilisation based on operational requirements.",
+      },
+      {
+        q: "Is LFP battery chemistry completely fireproof?",
+        a: "No. Lithium Iron Phosphate (LFP) batteries generally offer better thermal stability than several other lithium-ion chemistries, but they are not fireproof. Proper battery monitoring, thermal management, electrical protection and fire-safety measures remain essential.",
+      },
+    ],
+    body: [
+      { type: "h2", text: "Quick overview" },
+      {
+        type: "p",
+        text: "A battery management system (BMS) in a BESS monitors and protects the battery at the cell, module and rack level, tracking voltage, current, temperature and state of charge to catch faults before they escalate. India's Central Electricity Authority has made this a legal requirement: its 2026 safety amendment adds Chapter XA, in force from 1 April 2027, requiring continuous multi-level monitoring, two-fault tolerance and fire and explosion protection from cell to site for systems above 650 Vdc.",
+      },
+      { type: "h2", text: "What Is a Battery Management System in BESS?" },
+      {
+        type: "p",
+        html: 'A Battery Management System is the combination of electronic hardware and software that monitors, controls and protects a <a href="/blog/what-is-a-battery-energy-storage-system-bess">battery energy storage system</a>. Its primary responsibility is to ensure that batteries operate within their specified safety limits during charging, discharging and standby conditions.',
+      },
+      {
+        type: "p",
+        text: "A BMS typically performs five important functions:",
+      },
+      {
+        type: "ul",
+        items: [
+          "<strong>Voltage monitoring:</strong> Tracks individual cell and battery voltage to identify overvoltage and undervoltage conditions.",
+          "<strong>Temperature monitoring:</strong> Measures battery temperatures to identify abnormal heating.",
+          "<strong>Current monitoring:</strong> Tracks charging and discharging current to detect excessive electrical loads.",
+          "<strong>State of charge (SoC) estimation:</strong> Calculates how much usable energy remains in the battery.",
+          "<strong>Cell balancing:</strong> Helps maintain consistent charge levels across cells to improve battery performance and utilisation.",
+        ],
+      },
+      {
+        type: "p",
+        html: "For lithium-ion batteries, these functions are especially important. <strong>Operating outside manufacturer-defined limits can accelerate battery degradation and, under certain fault conditions, contribute to thermal runaway.</strong>",
+      },
+      {
+        type: "p",
+        text: "A well-designed BMS does not simply display battery information. It continuously evaluates operating conditions and initiates protective responses when required.",
+      },
+      { type: "h2", text: "Why Does a BESS Need a 3-Level Battery Management System?" },
+      {
+        type: "p",
+        html: 'A large <a href="/blog/what-is-a-battery-energy-storage-system-bess">battery energy storage system</a> contains multiple cells connected to form modules, packs and larger battery assemblies.',
+      },
+      {
+        type: "p",
+        text: "Monitoring only the overall battery voltage or temperature may not reveal a problem developing inside an individual cell. One cell may experience abnormal heating or voltage variation while the overall battery pack continues to operate within its normal range.",
+      },
+      {
+        type: "p",
+        html: 'A three-level battery management system addresses this challenge by monitoring battery conditions at different levels — see <a href="/how-it-works">how a UnityESS system works</a> end to end. The three levels are:',
+      },
+      {
+        type: "ul",
+        items: [
+          "<strong>1. Pack level:</strong> Monitoring individual battery cells.",
+          "<strong>2. Rack level:</strong> Managing groups of interconnected cells.",
+          "<strong>3. System level:</strong> Coordinating multiple battery modules and packs.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Each level has a different responsibility, but all three work together to support battery monitoring, protection and operational control.",
+      },
+      { type: "h2", text: "Understanding the Three Levels of a BESS Battery Management System" },
+      { type: "h3", text: "1. Pack-Level BMS: Monitoring Individual Battery Cells" },
+      {
+        type: "p",
+        text: "The cell is the smallest monitored unit within a lithium-ion battery system.",
+      },
+      {
+        type: "p",
+        text: "At this level, the BMS monitors individual cell parameters, including:",
+      },
+      {
+        type: "ul",
+        items: [
+          "Cell voltage.",
+          "Cell temperature.",
+          "Voltage variations between cells.",
+          "Individual cell state of charge, where supported by the system architecture.",
+        ],
+      },
+      {
+        type: "p",
+        text: "This information helps identify abnormal cell behavior before it affects the wider battery assembly.",
+      },
+      {
+        type: "p",
+        text: "For example, if one cell develops an unusually high temperature or its voltage moves outside the permitted operating range, the BMS can flag the condition and initiate the appropriate protective response.",
+      },
+      {
+        type: "p",
+        text: "Cell balancing is also important at this level. It helps prevent differences in cell charge levels from limiting the usable capacity of the battery pack.",
+      },
+      {
+        type: "p",
+        html: "<strong>Why it matters:</strong> Cell-level monitoring helps identify problems at their source instead of relying only on average battery measurements.",
+      },
+      { type: "h3", text: "2. Rack-Level BMS: Managing Groups of Battery Cells" },
+      {
+        type: "p",
+        text: "Multiple battery cells are connected to form a module or battery pack, and multiple packs form a rack.",
+      },
+      {
+        type: "p",
+        text: "At this level, the BMS collects and processes information from individual cells to evaluate the overall condition of the module.",
+      },
+      {
+        type: "p",
+        text: "Its responsibilities may include:",
+      },
+      {
+        type: "ul",
+        items: [
+          "Monitoring module voltage and temperature.",
+          "Coordinating cell-balancing operations.",
+          "Identifying abnormal cell behaviors.",
+          "Managing module-level protection.",
+          "Communicating battery information to the higher-level controller.",
+        ],
+      },
+      {
+        type: "p",
+        text: "If a module develops an abnormal operating condition, the system can initiate protective actions according to its design, including restricting charging or discharging, activating alarms or disconnecting the affected battery section where the architecture supports isolation.",
+      },
+      {
+        type: "p",
+        html: "<strong>Why it matters:</strong> Module-level monitoring helps manage groups of cells while preventing a localized fault from escalating into a larger battery-system problem.",
+      },
+      { type: "h3", text: "3. System-Level BMS: Coordinating Multiple Systems" },
+      {
+        type: "p",
+        text: "The rack-level controller operates at a higher level, coordinating multiple battery modules or packs within a battery rack.",
+      },
+      {
+        type: "p",
+        text: "It collects information from lower-level battery controllers and monitors the overall operating condition of the battery assembly.",
+      },
+      {
+        type: "p",
+        text: "Its functions can include:",
+      },
+      {
+        type: "ul",
+        items: [
+          "Monitoring rack/system-level voltage and current.",
+          "Collecting temperature and fault information.",
+          "Coordinating charging and discharging limits.",
+          "Communicating with the Power Conversion System (PCS).",
+          "Initiating protective shutdown or isolation sequences.",
+          "Sharing operational information with the Energy Management System (EMS).",
+        ],
+      },
+      {
+        type: "p",
+        text: "In larger BESS installations, the system controller also coordinates communication with other equipment, including thermal management, alarms and fire-protection systems. The exact responsibilities depend on the system architecture: the BMS, PCS, EMS and fire-safety controller perform different but interconnected functions.",
+      },
+      {
+        type: "p",
+        html: "<strong>Why it matters:</strong> Rack-level coordination helps manage multiple battery modules as one integrated energy storage system while enabling appropriate responses to abnormal operating conditions.",
+      },
+      { type: "h2", text: "How Does a 3-Level Battery Management System Work?" },
+      {
+        type: "p",
+        text: "The three levels create a layered monitoring and protection approach.",
+      },
+      {
+        type: "p",
+        text: "Consider a situation where one battery cell begins showing an abnormal temperature reading:",
+      },
+      {
+        type: "ul",
+        items: [
+          "<strong>1. Pack level:</strong> The monitoring electronics identify the abnormal temperature.",
+          "<strong>2. Rack level:</strong> The module controller evaluates the condition and communicates the fault.",
+          "<strong>3. System level:</strong> The higher-level controller assesses the system condition and coordinates the appropriate protective response.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Depending on the severity of the fault and system design, the response may involve an alarm, charging or discharging restrictions, or electrical isolation.",
+      },
+      {
+        type: "p",
+        text: "This coordinated approach helps identify and manage faults at the appropriate level. However, a BMS cannot eliminate every battery failure or replace dedicated fire-detection and protection equipment — it must work as part of a broader battery safety architecture.",
+      },
+      { type: "h2", text: "Why Is Battery Storage Safety Important in Indian Conditions?" },
+      {
+        type: "p",
+        text: "Battery storage systems installed in India must be designed for the environmental and electrical conditions of their actual installation sites. Three factors deserve particular attention.",
+      },
+      { type: "h3", text: "1. High Ambient Temperatures" },
+      {
+        type: "p",
+        text: "India experiences significant temperature variations across regions, with some locations facing prolonged periods of extreme summer heat. High ambient temperatures can increase the cooling requirements of battery storage systems, and if battery temperatures exceed their specified operating limits, degradation can accelerate and safety risks may increase.",
+      },
+      {
+        type: "p",
+        text: "A suitable BMS must continuously monitor battery temperatures and coordinate with the thermal management system to maintain the required operating conditions.",
+      },
+      {
+        type: "p",
+        html: "<strong>What to evaluate:</strong> Check the manufacturer's specified operating temperature range, cooling-system performance and temperature protection settings.",
+      },
+      { type: "h3", text: "2. Grid Voltage Fluctuations and Electrical Disturbances" },
+      {
+        type: "p",
+        text: "Industrial facilities may experience voltage fluctuations, power interruptions and other electrical disturbances, which can affect how a BESS interacts with the electrical network.",
+      },
+      {
+        type: "p",
+        text: "The BMS monitors battery-side electrical parameters and communicates permissible charging and discharging limits. The PCS manages power conversion and grid interaction, while the EMS coordinates overall energy operations — these systems must work together so electrical disturbances never expose the battery to operation outside its permitted limits.",
+      },
+      {
+        type: "p",
+        html: "<strong>What to evaluate:</strong> Understand the BMS protection functions, PCS protection features, electrical isolation arrangements and communication between system controllers.",
+      },
+      { type: "h3", text: "3. Dust, Humidity and Monsoon Exposure" },
+      {
+        type: "p",
+        text: "Outdoor battery installations can be exposed to dust, moisture and changing environmental conditions, which can affect electrical connections, enclosure integrity, cooling equipment and electronic components.",
+      },
+      {
+        type: "p",
+        text: "An appropriate enclosure ingress protection (IP) rating helps protect equipment against specified levels of dust and water ingress. However, an IP rating alone does not guarantee long-term reliability — installation quality, ventilation or cooling design, inspection and maintenance are equally important.",
+      },
+      {
+        type: "p",
+        html: "<strong>What to evaluate:</strong> Check the enclosure IP rating, environmental operating specifications, corrosion protection and maintenance requirements.",
+      },
+      { type: "h2", text: "How Does a BMS Improve BESS Fire Safety?" },
+      {
+        type: "p",
+        text: "A battery management system plays an important role in battery safety, but it should never be considered the only fire-protection mechanism. A comprehensive BESS safety architecture may include:",
+      },
+      {
+        type: "ul",
+        items: [
+          "<strong>Battery monitoring:</strong> Continuous monitoring of cell voltage, current and temperature.",
+          "<strong>Thermal management:</strong> Shutting off of pack or rack to avoid thermal runaway.",
+          "<strong>Electrical protection:</strong> Protection against overcurrent, short circuits, overvoltage and undervoltage.",
+          "<strong>Fire and gas detection:</strong> Responding to fire/gas sensors to shut the system off.",
+          "<strong>Fire protection:</strong> Appropriate fire-suppression and containment arrangements based on system design and applicable standards.",
+          "<strong>System isolation:</strong> Protective mechanisms to disconnect affected electrical sections when necessary.",
+        ],
+      },
+      {
+        type: "p",
+        text: "India's Central Electricity Authority has gone further than general guidance here: its 2026 safety amendment adds a new Chapter XA for battery storage, in force from 1 April 2027. For systems above 650 Vdc, it requires continuous monitoring of voltage, temperature and thermal-runaway conditions at multiple levels, two-fault tolerance — the system must operate safely, or shut down safely, even after two independent failures — and fire and explosion protection from the cell up to the site.",
+      },
+      {
+        type: "p",
+        text: "This makes it important to evaluate the complete safety architecture rather than relying on a single BMS specification.",
+      },
+      { type: "h2", text: "What Should You Check When Choosing a Battery Management System for BESS?" },
+      {
+        type: "p",
+        text: "If you are evaluating a commercial or industrial battery storage system, understanding its BMS architecture can help you make a more informed decision. Here are five questions worth asking your BESS manufacturer.",
+      },
+      { type: "h3", text: "1. Does the BMS monitor individual battery cells?" },
+      {
+        type: "p",
+        text: "Check whether the system monitors individual cell voltage and temperature or relies mainly on pack-level measurements.",
+      },
+      { type: "h3", text: "2. How does the system respond to abnormal temperatures?" },
+      {
+        type: "p",
+        text: "Understand the temperature monitoring thresholds, cooling arrangements, alarms and automatic protective actions.",
+      },
+      { type: "h3", text: "3. What electrical protection features are integrated?" },
+      {
+        type: "p",
+        text: "Ask about overvoltage, undervoltage, overcurrent, short-circuit protection and electrical isolation.",
+      },
+      { type: "h3", text: "4. What enclosure protection is provided?" },
+      {
+        type: "p",
+        text: "Check the IP rating and whether the system is suitable for the dust, humidity and temperature conditions at your installation site.",
+      },
+      { type: "h3", text: "5. What independent safety testing has been conducted?" },
+      {
+        type: "p",
+        text: "Review relevant battery, system and thermal-runaway propagation test reports. Cell-level safety certification and system-level propagation testing address different aspects of safety.",
+      },
+      {
+        type: "p",
+        text: "A good evaluation should consider the battery chemistry, BMS architecture, PCS, thermal management, enclosure and fire-protection arrangements together.",
+      },
+      { type: "h2", text: "How UnityESS Supports Battery Storage for Indian Conditions" },
+      {
+        type: "p",
+        text: "Battery safety requires more than monitoring a battery's charge level. It requires coordinated protection, thermal management and intelligent system control.",
+      },
+      {
+        type: "p",
+        html: '<a href="/">UnityESS</a> by Ornate is designed for commercial and industrial energy storage applications, combining battery storage technology with integrated system controls and thermal management. Depending on the product configuration, <a href="/products">UnityESS</a> solutions offer:',
+      },
+      {
+        type: "ul",
+        items: [
+          "Lithium Iron Phosphate (LFP) battery technology.",
+          "Liquid and air-cooling options across product configurations.",
+          "Integrated PCS or hybrid inverter options.",
+          "Intelligent battery management system.",
+          "Modular battery storage architecture.",
+          "UnityESS Energy Management System (EMS) for intelligent energy management.",
+        ],
+      },
+      { type: "h2", text: "Related reading" },
+      {
+        type: "ul",
+        items: [
+          '<a href="/how-it-works">How UnityESS Systems Are Engineered (314Ah LFP, 3-Tier BMS &amp; EMS)</a>',
+          '<a href="/blog/how-does-a-bess-work">How Does a BESS Work? Charging, Discharging and the Technology Inside</a>',
+          '<a href="/blog/what-is-a-battery-energy-storage-system-bess">What Is a Battery Energy Storage System (BESS)? A Complete Guide for Beginners</a>',
+          '<a href="/white-paper/voltage-levels-bess">Why Voltage Levels Matter in Battery Energy Storage Systems (White Paper)</a>',
+          '<a href="/blog/unityess-aqua-liquid-cooled-battery-storage-system">UnityESS Aqua: Liquid-Cooled Battery Storage for India’s C&amp;I and Open Access</a>',
+          '<a href="/blog/unityess-aura-commercial-industrial-battery-storage">UnityESS Aura: A Commercial and Industrial Battery Storage System for Business Continuity</a>',
+        ],
+      },
+      { type: "h2", text: "Frequently asked questions" },
+      { type: "h3", text: "What is a battery management system in BESS?" },
+      {
+        type: "p",
+        text: "A Battery Management System (BMS) is an electronic monitoring and control system that protects a battery energy storage system. It monitors parameters such as voltage, current and temperature, estimates the battery's state of charge and coordinates protective actions when operating conditions move outside specified limits.",
+      },
+      { type: "h3", text: "What are the three levels of a battery management system?" },
+      {
+        type: "p",
+        text: "A three-level BMS architecture includes cell-level monitoring, module or pack-level monitoring and rack-level monitoring. These levels work together to monitor individual battery cells, coordinate groups of cells and manage the complete battery assembly.",
+      },
+      { type: "h3", text: "Why is temperature monitoring important in lithium-ion batteries?" },
+      {
+        type: "p",
+        text: "High battery temperatures can accelerate degradation and increase the risk of thermal runaway under certain fault conditions. Temperature monitoring helps the BMS identify abnormal heating and coordinate protective responses to keep the battery within its specified operating limits.",
+      },
+      { type: "h3", text: "What is the difference between BMS and EMS in battery storage?" },
+      {
+        type: "p",
+        text: "A BMS monitors and protects the battery by managing cell and battery operating parameters. An Energy Management System (EMS) manages how the energy storage system operates, including charging, discharging and energy utilisation based on operational requirements.",
+      },
+      { type: "h3", text: "Is LFP battery chemistry completely fireproof?" },
+      {
+        type: "p",
+        text: "No. Lithium Iron Phosphate (LFP) batteries generally offer better thermal stability than several other lithium-ion chemistries, but they are not fireproof. Proper battery monitoring, thermal management, electrical protection and fire-safety measures remain essential.",
+      },
+      { type: "h2", text: "Energy with intelligence" },
+      {
+        type: "p",
+        html: 'A reliable battery energy storage system needs more than battery capacity. It needs an intelligent battery management system in BESS, coordinated protection and thermal management designed around real operating conditions. <a href="/">UnityESS</a> brings together battery technology, intelligent controls and integrated energy management to support the evolving <a href="/blog/battery-energy-storage-system-for-industries-in-india">energy storage system</a> requirements of Indian industries.',
+      },
+    ],
+  },
+  {
     slug: "bess-cost-in-india",
     title: "Battery Energy Storage System (BESS) Cost in India 2026",
     metaTitle: "BESS Cost in India 2026: What Drives the Price",
@@ -122,6 +523,7 @@ const rawBlogPosts = [
           '<a href="/blog/why-data-centers-need-bess">Why Data Centers in India Need to Adopt Battery Energy Storage System</a>',
           '<a href="/blog/why-bess-is-no-longer-optional-for-india">Why BESS Is No Longer Optional for India\'s Renewable Energy Growth</a>',
           '<a href="/blog/battery-energy-storage-system-for-industries-in-india">Battery Energy Storage System for 20 Indian Industries That Need to Quit Diesel</a>',
+          '<a href="/blog/bess-battery-management-system-in-bess">Inside the 3-Tier Battery Management System in BESS</a>',
         ],
       },
       { type: "h2", text: "Frequently asked questions" },
@@ -1233,6 +1635,7 @@ const rawBlogPosts = [
           '<a href="/blog/unityess-aura-commercial-industrial-battery-storage">UnityESS Aura: A Commercial and Industrial Battery Storage System for Business Continuity</a>',
           '<a href="/blog/unityess-aqua-liquid-cooled-battery-storage-system">UnityESS Aqua: Liquid-Cooled Battery Storage for India’s C&amp;I and Open Access</a>',
           '<a href="/blog/rajasthan-battery-energy-storage-policy">Rajasthan\'s Battery Storage Push: Policy, Incentives and What It Means for BESS Buyers</a>',
+          '<a href="/blog/bess-battery-management-system-in-bess">Inside the 3-Tier Battery Management System in BESS</a>',
         ],
       },
     ],
@@ -1384,6 +1787,7 @@ const rawBlogPosts = [
           '<a href="/blog/rajasthan-battery-energy-storage-policy">Rajasthan\'s Battery Storage Push: Policy, Incentives and What It Means for BESS Buyers</a>',
           '<a href="/blog/bess-cost-in-india">Battery Energy Storage System (BESS) Cost in India 2026: What Drives the Price</a>',
           '<a href="/blog/why-data-centers-need-bess">Why Data Centers in India Need to Adopt Battery Energy Storage System</a>',
+          '<a href="/blog/bess-battery-management-system-in-bess">Inside the 3-Tier Battery Management System in BESS</a>',
         ],
       },
       { type: "h2", text: "Frequently Asked Questions" },
