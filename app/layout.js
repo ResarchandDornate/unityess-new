@@ -26,6 +26,14 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en" className={chivo.variable}>
       <head>
+        <script async src="https://www.googletagmanager.com/gtm.js?id=G-B6Z6KT0BET" />
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());`,
+          }}
+        />
         <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossOrigin="anonymous" />
         <link rel="preconnect" href="https://cdn.jsdelivr.net" crossOrigin="anonymous" />
       </head>
