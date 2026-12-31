@@ -20,7 +20,15 @@ export default function YouVideo() {
   }, []);
 
   return (
-    <video className="you-video" ref={videoRef} autoPlay muted playsInline preload="auto">
+    <video
+      className="you-video"
+      ref={videoRef}
+      autoPlay
+      muted
+      playsInline
+      preload="metadata"
+      poster="/assets/img/hero-scene-1-poster.webp"
+    >
       <source src={clips[0]} type="video/mp4" />
     </video>
   );

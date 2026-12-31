@@ -3,8 +3,6 @@
    Unity ESS — silver white + deep teal + brushed-silver glass
    ============================================================ */
 
-@import url('https://fonts.googleapis.com/css2?family=Chivo:ital,wght@0,200;0,300;0,400;0,500;0,700;0,900;1,300&display=swap');
-
 /* ---------- Tokens ---------- */
 :root{
   /* light base */
@@ -114,7 +112,7 @@ a{color:inherit;text-decoration:none}
   background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
   background-size:140px 140px; }
 @media (prefers-reduced-motion:reduce){ .fx-aurora .orb{ animation:none; } }
-@media (max-width:760px){ .fx-aurora .orb{ filter:blur(50px);opacity:.5; } }
+@media (max-width:760px){ .fx-aurora,.fx-grain{ display:none; } }
 
 /* ---------- Type scale ---------- */
 /* light weight throughout — size carries the hierarchy, not boldness */
@@ -1103,7 +1101,7 @@ table.spec tr:last-child td,table.spec tr:last-child th{border-bottom:0}
        url('/assets/fonts/Magistral-Bold.woff') format('woff');
   font-weight:700; font-style:normal; font-display:swap;
 }
-:root{ --brandfont:'Magistral','Chivo',system-ui,sans-serif; }
+:root{ --brandfont:'Magistral',var(--font-chivo),'Chivo',system-ui,sans-serif; }
 
 
 

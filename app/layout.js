@@ -1,3 +1,4 @@
+import { Chivo } from "next/font/google";
 import "./globals.css";
 import AmbientFX from "@/components/AmbientFX";
 import Nav from "@/components/Nav";
@@ -5,6 +6,13 @@ import Footer from "@/components/Footer";
 import DesignRobot from "@/components/DesignRobot";
 import SiteEffects from "@/components/SiteEffects";
 import SiteScripts from "@/components/SiteScripts";
+
+const chivo = Chivo({
+  subsets: ["latin"],
+  weight: ["300", "400", "500", "700"],
+  display: "swap",
+  variable: "--font-chivo",
+});
 
 export const metadata = {
   metadataBase: new URL("https://unityess.ai"),
@@ -16,7 +24,11 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en">
+    <html lang="en" className={chivo.variable}>
+      <head>
+        <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossOrigin="anonymous" />
+        <link rel="preconnect" href="https://cdn.jsdelivr.net" crossOrigin="anonymous" />
+      </head>
       <body>
         <AmbientFX />
         <Nav />

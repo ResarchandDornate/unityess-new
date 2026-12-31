@@ -131,19 +131,27 @@ function initYouIntro(gsap, prefersReduced) {
     return null;
   }
 
-  const fs = () => parseFloat(getComputedStyle(line).fontSize);
-  const px = (i) => (prefixes[i].offsetWidth + fs() * 0.3) / 2;
-  const uScale = () => word.offsetHeight / (img.offsetHeight * U_H);
+  // Measure all geometry once before any gsap.set() writes to avoid forced reflows
+  const baseFontSize = parseFloat(getComputedStyle(line).fontSize);
+  const prefixOffsets = prefixes.map((p) => (p.offsetWidth + baseFontSize * 0.3) / 2);
+  const wordH = word.offsetHeight;
+  const imgW = img.offsetWidth;
+  const imgH = img.offsetHeight;
+  const imgLeft = img.offsetLeft;
+  const imgTop = img.offsetTop;
+  const logoLeft = logo.offsetLeft;
+  const logoTop = logo.offsetTop;
+  const targetDX = line.offsetLeft + anchor.offsetLeft + word.offsetLeft + word.offsetWidth / 2 - (logoLeft + imgLeft + imgW * U_CX);
+  const targetDY = line.offsetTop + anchor.offsetTop + word.offsetTop + wordH / 2 - (logoTop + imgTop + imgH * U_CY);
+  const targetScale = imgH ? wordH / (imgH * U_H) : 1;
 
-  const dx = () =>
-    line.offsetLeft + anchor.offsetLeft + word.offsetLeft + word.offsetWidth / 2 -
-    (logo.offsetLeft + img.offsetLeft + img.offsetWidth * U_CX);
-  const dy = () =>
-    line.offsetTop + anchor.offsetTop + word.offsetTop + word.offsetHeight / 2 -
-    (logo.offsetTop + img.offsetTop + img.offsetHeight * U_CY);
+  const px = (i) => prefixOffsets[i];
+  const uScale = () => targetScale;
+  const dx = () => targetDX;
+  const dy = () => targetDY;
   const setOrigin = () => {
-    const ox = img.offsetLeft + img.offsetWidth * U_CX;
-    const oy = img.offsetTop + img.offsetHeight * U_CY;
+    const ox = imgLeft + imgW * U_CX;
+    const oy = imgTop + imgH * U_CY;
     gsap.set(logo, { transformOrigin: ox + "px " + oy + "px" });
   };
 

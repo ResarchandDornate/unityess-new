@@ -5,7 +5,7 @@ export default function Footer() {
       <div className="wrap foot-grid">
         <div className="foot-brand">
           <a className="brand" href="/" data-hot>
-            <img className="logo-img" src="/assets/img/unity-ess-logo.webp?v=4" alt="UNITY ESS" />
+            <img className="logo-img" src="/assets/img/unity-ess-logo.webp?v=4" alt="UNITY ESS" width={2212} height={354} loading="lazy" decoding="async" />
           </a>
           <p>Energy, when you need it. Battery energy storage built for India&rsquo;s grid by Ornate Solar and Inverted Energy, working as one.</p>
         </div>

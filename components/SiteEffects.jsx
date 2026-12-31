@@ -28,25 +28,34 @@ export default function SiteEffects() {
 
       if ("scrollRestoration" in history) history.scrollRestoration = "manual";
       const prefersReduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      const isCoarsePointer = window.matchMedia("(pointer: coarse)").matches;
 
-      /* 1 · Lenis smooth scroll */
-      lenis = new Lenis({
-        duration: 1.25,
-        easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
-        smoothWheel: true,
-        touchMultiplier: 1.4,
-      });
-      window.lenis = lenis;
-      lenis.on("scroll", ScrollTrigger.update);
-      gsap.ticker.add((time) => lenis.raf(time * 1000));
-      gsap.ticker.lagSmoothing(0);
+      /* 1 · Lenis smooth scroll (desktop wheel only — avoid constant RAF overhead on touch mobile) */
+      if (!isCoarsePointer && !prefersReduced) {
+        lenis = new Lenis({
+          duration: 1.25,
+          easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
+          smoothWheel: true,
+          touchMultiplier: 1.4,
+        });
+        window.lenis = lenis;
+        lenis.on("scroll", ScrollTrigger.update);
+        gsap.ticker.add((time) => lenis.raf(time * 1000));
+        gsap.ticker.lagSmoothing(0);
+      } else {
+        window.lenis = null;
+      }
 
       document.querySelectorAll('a[href^="#"]').forEach((a) => {
         a.addEventListener("click", (e) => {
           const id = a.getAttribute("href");
           if (id.length > 1 && document.querySelector(id)) {
             e.preventDefault();
-            lenis.scrollTo(id, { offset: -10, duration: 1.6 });
+            if (lenis) {
+              lenis.scrollTo(id, { offset: -10, duration: 1.6 });
+            } else {
+              document.querySelector(id).scrollIntoView({ behavior: "smooth" });
+            }
           }
         });
       });
